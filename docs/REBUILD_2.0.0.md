@@ -54,5 +54,5 @@ SENGEN_FINAL_APP_SHA256="<本次重建的64位SHA-256>" make final-setup
 
 - 私有成品與對應來源完整性已有收據；本工具 Linux 合成案例 10/10 通過及 Python 語法驗證通過，並非本機真實 ZIP 測試。
 - 2026-12-05 本機集中驗收：固定真實 ZIP 六項輸入擷取 PASS；782 檔來源副本的 2.0.0／15 App 與 Setup 雙架構重建、Ad Hoc、雙 payload、影片、959 組功能索引及定向自檢 PASS；第二份來源副本修改 LGPL LibVanguard 後雙架構重編與重新連結 PASS，arm64 實際載入修改庫並通過詞庫驗證。Intel 實際載入 NOT_RUN。環境為 Apple silicon、macOS 27.2.1、Xcode 27.2。接收者實際取得來源仍待完成；不宣稱已履約或已放行。
-- 預設 Gatekeeper 拒絕帶下載隔離屬性的 Setup 及未簽 PKG；個別允許後的實際生命週期 NOT_RUN。這不是來源重建失敗。
+- 預設 Gatekeeper 拒絕帶下載隔離屬性的 Setup 及未簽 PKG；2026-12-05 維護者另回報隔離帳號安裝程式及輸入法基本功能通過（OWNER_ACCEPTED_INSTALL_AND_BASIC_IME）；個別允許操作、移除及資料處置等未取得分項確認，系統 PKG 部署 NOT_RUN。預設安全評估 FAIL 不等於實際安裝失敗，也不是來源重建失敗。
 - TBCL 2026 官方明示 CC BY 但版號未決；LibTaBE／小麥明示 BSD／MIT，較早 IOME／Xcin 未有獨立來源權利證明。保留上游聲明與權利不確定性，不逐詞追查、不冒列完整散布 PASS。正式散布與來源交付仍待裁定，不因採 Ad Hoc 而免除。
