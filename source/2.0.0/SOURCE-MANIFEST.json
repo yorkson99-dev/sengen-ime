@@ -1,0 +1,3915 @@
+{
+  "source_head": "22dad19fd230fe097c93d56eb39379b0dc0e1d24",
+  "files": [
+    {
+      "path": "AUTHORS",
+      "bytes": 755,
+      "sha256": "943a911499c8b43d03fa65b37f539ea025c8035423625dfcd4573813aea0e676"
+    },
+    {
+      "path": "BuildVersionSpecifier.swift",
+      "bytes": 2354,
+      "sha256": "74818548d3156fdc88c1e5fe65f42d0904b7b89079cb39c1e76db5c5416f8282"
+    },
+    {
+      "path": "CHANGELOG",
+      "bytes": 305,
+      "sha256": "acac43c53ef1e836439e774f0b36d295aa1a83181ae844aa93f3f3509c8ec519"
+    },
+    {
+      "path": "COPYING",
+      "bytes": 297,
+      "sha256": "7f1545650c4fe7fa8b4c7385f9f4fa5473c509c62b3b789ce0e8f22366f5ce6d"
+    },
+    {
+      "path": "CREDITS",
+      "bytes": 297,
+      "sha256": "7f1545650c4fe7fa8b4c7385f9f4fa5473c509c62b3b789ce0e8f22366f5ce6d"
+    },
+    {
+      "path": "LICENSE-CHS.txt",
+      "bytes": 3959,
+      "sha256": "4778c16aeac841466ef796e5e97e76b8c58f0d59a4b3d0a823584bb40d24636f"
+    },
+    {
+      "path": "LICENSE-CHT.txt",
+      "bytes": 4182,
+      "sha256": "89321ab6f4d438d54f15bfaff491f96a7d1cb524ac71a7d9d90cd57ab5a6bb2a"
+    },
+    {
+      "path": "LICENSE-JPN.txt",
+      "bytes": 6489,
+      "sha256": "a9764b5c379c88ac43718028bcfab4e49dd0af485068268dd9aaa861257ba6a7"
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 4553,
+      "sha256": "e5207648e8ed6a0734573912bad83394226a0c3278a90b4bd8903a05127c859c"
+    },
+    {
+      "path": "LexiconZone/LexiconBuildTrigger/Package.swift",
+      "bytes": 2029,
+      "sha256": "5c406844c12b1c47f080c18ea3d3647cc01976dfd1b07e5874aea76950214cc7"
+    },
+    {
+      "path": "LexiconZone/LexiconBuildTrigger/Sources/LexiconBuildTrigger/LexiconBuildTrigger.swift",
+      "bytes": 240,
+      "sha256": "91f6ba31a5ae3758f877edabe737b70ba1f0fb23a1abed5e3c151a86142af280"
+    },
+    {
+      "path": "LexiconZone/LexiconBuildTrigger/makefile",
+      "bytes": 7518,
+      "sha256": "234b7c4c672c23349a1f25ef116855934d099b272edef9db3054adf4fed8e66d"
+    },
+    {
+      "path": "Makefile",
+      "bytes": 4537,
+      "sha256": "29e76f0171457ed1402a88e26ed807f78c3f07f30155b7074e25dbdf6c8755e9"
+    },
+    {
+      "path": "Package.swift",
+      "bytes": 1327,
+      "sha256": "0314d7d28f47dc145e27ebd3687e6234efdb0fb72c28bb3cf1f8d0354619ca8c"
+    },
+    {
+      "path": "Package@swift-5.10.swift",
+      "bytes": 285,
+      "sha256": "5b9257005f1ee5195be80115b14b52744ded7cfed416f3c457a36dc8c7806099"
+    },
+    {
+      "path": "Package@swift-6.2.swift",
+      "bytes": 1548,
+      "sha256": "33801b13b808a0534a254fa74c8090a14786a690eb719565ade3e248ad22c617"
+    },
+    {
+      "path": "Package@swift-6.3.swift",
+      "bytes": 908,
+      "sha256": "e9c89d4717c832e65dee21a60aff3b7751208abf4dbd86b345e8817b98df6315"
+    },
+    {
+      "path": "Packages/.clang-format",
+      "bytes": 21,
+      "sha256": "51977317b1771c3789febc994d1072092996de145e0f588a9ed6fe8deac2cbea"
+    },
+    {
+      "path": "Packages/.swiftformat",
+      "bytes": 3286,
+      "sha256": "754581e3052020d1b503556261d00337e951afa71df7cbf2f53d71c49008ea7a"
+    },
+    {
+      "path": "Packages/.swiftlint.yml",
+      "bytes": 2162,
+      "sha256": "a52c0982e5dbf83b42239dbaca7fe72e0be85c7da994f2b3cb99af951904dd50"
+    },
+    {
+      "path": "Packages/HangarRash_SwiftyCapsLockToggler/Framework/CapsLockToggler.c",
+      "bytes": 1691,
+      "sha256": "1b4e1bc07f6f7018cb5deaa8222c2e1c3c9daa95ef3fa5b74cb87a9553fdcd16"
+    },
+    {
+      "path": "Packages/HangarRash_SwiftyCapsLockToggler/Framework/include/CapsLockToggler.h",
+      "bytes": 265,
+      "sha256": "6429cc7e808e2db760cff5a8e20d745dd711a8455e2078a2e73e5c3c4898e59e"
+    },
+    {
+      "path": "Packages/HangarRash_SwiftyCapsLockToggler/Package.swift",
+      "bytes": 1260,
+      "sha256": "406afdce4eef641524bf797cbf1609b16ef166a829cba94a86c4cdffd50f71b4"
+    },
+    {
+      "path": "Packages/HangarRash_SwiftyCapsLockToggler/Package@swift-5.10.swift",
+      "bytes": 2589,
+      "sha256": "06b238dd1428f21ed51302f4321eb7aa0e9393489d4762230b25af001018c357"
+    },
+    {
+      "path": "Packages/HangarRash_SwiftyCapsLockToggler/Package@swift-6.0.swift",
+      "bytes": 1270,
+      "sha256": "bd7716a60c7f92949564b547516161c61478c917675d1eea9048c1af19bf5edb"
+    },
+    {
+      "path": "Packages/HangarRash_SwiftyCapsLockToggler/Package@swift-6.1.swift",
+      "bytes": 702,
+      "sha256": "3ae81af92f0744a8aa62d614b8f38e24f252bcfe397710e27545459da154dcca"
+    },
+    {
+      "path": "Packages/HangarRash_SwiftyCapsLockToggler/Package@swift-6.2.swift",
+      "bytes": 1610,
+      "sha256": "ab509570fd599e1c1da2eb65a69a2ef1f6d8877762a17819b04012e3faa2c8ff"
+    },
+    {
+      "path": "Packages/HangarRash_SwiftyCapsLockToggler/Package@swift-6.3.swift",
+      "bytes": 960,
+      "sha256": "5678861f9c3880772c42297be9cbcd4f7296b75b128b12a6980aa847d99d1f84"
+    },
+    {
+      "path": "Packages/HangarRash_SwiftyCapsLockToggler/Sources/SwiftyCapsLockToggler/SwiftyCapsLockToggler.swift",
+      "bytes": 394,
+      "sha256": "35dabb4b714d4c66d245e40bab36efdd48b906d63ff567cfb1eb495f79ad5b54"
+    },
+    {
+      "path": "Packages/HangarRash_SwiftyCapsLockToggler/makefile",
+      "bytes": 2808,
+      "sha256": "15a95c4cd79b0f484191e019008566c5f59e4a93be10edddcdc0c532c4a8b653"
+    },
+    {
+      "path": "Packages/Jad_BookmarkManager/.gitignore",
+      "bytes": 165,
+      "sha256": "4b958e2b4dd57319aadef2551153c74b9cb5ffe9f89d6e3e491122a94913f016"
+    },
+    {
+      "path": "Packages/Jad_BookmarkManager/Package.swift",
+      "bytes": 1484,
+      "sha256": "84ecec58f287e3d6aec87ed3703b687967a90ff16f1b77805a89dbc073e8db98"
+    },
+    {
+      "path": "Packages/Jad_BookmarkManager/Package@swift-5.10.swift",
+      "bytes": 2649,
+      "sha256": "122fe504b78d989b55af10db558e757a163590894335a32bbf1025ef085a1921"
+    },
+    {
+      "path": "Packages/Jad_BookmarkManager/Package@swift-6.0.swift",
+      "bytes": 1264,
+      "sha256": "71071cb6ee2567096088881bdb7d03e91f8233437f075295597953b0b5cacd47"
+    },
+    {
+      "path": "Packages/Jad_BookmarkManager/Package@swift-6.1.swift",
+      "bytes": 696,
+      "sha256": "fb9bb25c75fbf60e945afff6eb1f28976a07b0bf9e991cd79da4aa4f912d7df9"
+    },
+    {
+      "path": "Packages/Jad_BookmarkManager/Package@swift-6.2.swift",
+      "bytes": 1604,
+      "sha256": "ffd5662987d8b62bb205904f6165cf6c0be41606e2577cd51f22f5a2bd92f505"
+    },
+    {
+      "path": "Packages/Jad_BookmarkManager/Package@swift-6.3.swift",
+      "bytes": 954,
+      "sha256": "89165e6c89c9be40356b721190cd5c592d022d6238e6fedb2540101425051865"
+    },
+    {
+      "path": "Packages/Jad_BookmarkManager/Sources/BookmarkManager/BookmarkManager.swift",
+      "bytes": 6593,
+      "sha256": "0f561a6bdfabe52f98b0bb054f73ff4e44af4ea77dfcd4f70c1371f5f9e5be11"
+    },
+    {
+      "path": "Packages/Jad_BookmarkManager/Sources/BookmarkManager/SengenBookmarkArchive.swift",
+      "bytes": 3659,
+      "sha256": "0d19d4bd200363f738aa3e5cfb8068b73b49d9a221a5798c4c7deea87a34488c"
+    },
+    {
+      "path": "Packages/Jad_BookmarkManager/Tests/BookmarkManagerTests/BookmarkManagerTests.swift",
+      "bytes": 12547,
+      "sha256": "0d619b5455888336120db171068497a0d7e03ad130e277dd432f3b7e9c858d21"
+    },
+    {
+      "path": "Packages/Jad_BookmarkManager/makefile",
+      "bytes": 2808,
+      "sha256": "15a95c4cd79b0f484191e019008566c5f59e4a93be10edddcdc0c532c4a8b653"
+    },
+    {
+      "path": "Packages/Makefile",
+      "bytes": 3636,
+      "sha256": "c1b869c0c4df76363a70408f794dc318aaa844ad96f12355ac1dc692775fb222"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Package.swift",
+      "bytes": 1446,
+      "sha256": "0b8a4ec82b7ab1f001739a270a63897eb1d7145b79435a2bf2cf8dce4f7ad00a"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/SengenPlatformContract.swift",
+      "bytes": 5985,
+      "sha256": "7a7f4c2cae60cc2f4be5efd8189f6c24796e34433207ed167b26ff60dee028b3"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaR0.swift",
+      "bytes": 6321,
+      "sha256": "356a49625b7c30afc666f21d9802a1fa956bd946be9f90c1f0ad480f1b9d43f4"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaR1Lattice.swift",
+      "bytes": 4069,
+      "sha256": "7e1740b301f151289eb4c9b604bb0bd70373d3d2239457547fa80806fe7663e7"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaR2Decoder.swift",
+      "bytes": 4384,
+      "sha256": "5539b1d190e6884e9b1accfa002530894c132ea37f33e76bf3ae8e9512a49375"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaR3Session.swift",
+      "bytes": 11187,
+      "sha256": "c32836aeccd5bdadbcda5da582005f961b3578306a723378383bcfb3581c4906"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaR6DirectReuse.swift",
+      "bytes": 3937,
+      "sha256": "54d306057669074f44c75601baca82367157a399802756c572b7d9faa49c20aa"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaS0Lexicon.swift",
+      "bytes": 7840,
+      "sha256": "25cad1bf4a5793befeb5cc826a00de8f9f9470e6c4c480ae17ab2dc18150b001"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaS0Retention.swift",
+      "bytes": 6024,
+      "sha256": "40195b7c42edf2d72b3b8a25a0d445acb458b916fb054999f01a63663258a7f1"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaS1Decoder.swift",
+      "bytes": 32336,
+      "sha256": "db7086aad4d445a7bfa0a6333db32636b105f88c85ea45df00bbd71946d751dd"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaS1LanguageModel.swift",
+      "bytes": 6566,
+      "sha256": "06124ddc706b1f35c564af1d6b0b14ce6ecedd5e1ae2c1c9e9370d58ef541ba9"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaS1Lattice.swift",
+      "bytes": 22375,
+      "sha256": "db4d04e9672a91b40498bfd428892f2db264c37d5a6ab5c62a844e0a2061c85f"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaS2FiniteSyntax.swift",
+      "bytes": 3536,
+      "sha256": "604acb3bdbcba834e009ff2c33a4f9b6ed76b4264443c3d3a076331ff3df6d1f"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaS3Semantic.swift",
+      "bytes": 7801,
+      "sha256": "50e49b461c5a88746b668b7d69a0ce3d93a16b3c1114510af0492bd0d0d804b6"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaS62Decoder.swift",
+      "bytes": 3905,
+      "sha256": "8c8ac8b87dc0d17ba7e2dc53789a69d3044bd9a33504d5a3a68597fbbb1aa547"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaS6GlyphContext.swift",
+      "bytes": 8315,
+      "sha256": "91c7eccda74b1fc159d11f4fea80d66bd47ef5a974c4699cf24874a1c58b8626"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaS7DualContext.swift",
+      "bytes": 12964,
+      "sha256": "cf3fd2892982167a1f0401be831ea1f83d10ad4459fec31a0b0dbd5713ebfdf5"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaS7GlyphArtifact.swift",
+      "bytes": 4194,
+      "sha256": "6c4fefd34ef106450f6213317ec8c3e4460c0bb4db5c911528ebe4c31cb28613"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaS86CompactGlyphModel.swift",
+      "bytes": 6586,
+      "sha256": "5246b2907b9eb4932787fa065580340cc7ee0b3b40ffab53bcecda3331540511"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaS87ClassifierCompatibility.swift",
+      "bytes": 3486,
+      "sha256": "4d43a8779b82bd33448338ba8a768454a30387dff2d3b21fe433a450e47ade36"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaS87NativePlan.swift",
+      "bytes": 1476,
+      "sha256": "d8b51fd1f5721e1775a281a0088241cf163dced3e6dfefa5a9dfd6a731ab42cf"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaS87ObservationPolicy.swift",
+      "bytes": 1121,
+      "sha256": "0d47067925d763681b07f625c3843605397a8f701ef0f8e3a600c55e3d34efed"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaS87RuleSelection.swift",
+      "bytes": 6463,
+      "sha256": "423fbefed588e407773b38292f7185cb172d16cb6775d9fe80e1ea46924938da"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaS88ContextResearch.swift",
+      "bytes": 4626,
+      "sha256": "020980524c6dc1a21a6071765f675460664fbc6dd84aecb0574b18dc8c1da100"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaS88DiverseBeam.swift",
+      "bytes": 4719,
+      "sha256": "2c828fa45289068115e1ad9af35c6fd7ee6d7ee8c0c3ecc534000aa6acdbbcb3"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaS88GRU.swift",
+      "bytes": 6470,
+      "sha256": "ed5314dc2b2e77fda32a7b55da9ec766f85d43447ec454d6cd4d046967e2c31a"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaS88GRUPathResearch.swift",
+      "bytes": 6258,
+      "sha256": "f97691a175de13f9155234c733fdedf1e699b2b0e79e3caf56153097ef8bcae1"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaS88GRUSample.swift",
+      "bytes": 2664,
+      "sha256": "5a457f2f53cb354e1d9ed402a3ebdf5db9d1342c7aa0969dcccdc84d969f11f6"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaS88PathResearch.swift",
+      "bytes": 5687,
+      "sha256": "8f751d6dd9afb92a1511ac6796b29622817b09caf427debbd5b30467501f144a"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaS88StateBeam.swift",
+      "bytes": 3314,
+      "sha256": "a71c491f0e8246cd7733cfb9ac79d3f4fd82fd525cf1c0633d5ec87c8312292c"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaS8Coordinator.swift",
+      "bytes": 5046,
+      "sha256": "2ccb34aa1aa6cf8066dc15a867573cd9b13a5936d8d35ab12b197c3c1956b3c7"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaS8Inspection.swift",
+      "bytes": 7110,
+      "sha256": "122a1318a9b387c18b4fcc3df0de961b7f4714137960526c9e68a1375298f18e"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaS8RawSession.swift",
+      "bytes": 2410,
+      "sha256": "b2f15c8d6f9b352afd3f77ffb0cb474fa1ab2a99ea05bd1f4cfe71d629f71277"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaS8RawSnapshot.swift",
+      "bytes": 3212,
+      "sha256": "ca95c3a4f78f7cdb9e6dfd19398c061f39d9fdad208742422182c844729e9467"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaS8Rescue.swift",
+      "bytes": 9197,
+      "sha256": "2c3b2f364fd7c605e97d8fcea1e81c4b964e8bbd4ce466c0096805f5b5a6d6a4"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/SengenPlatformContract/YukibaS8TargetDiagnostic.swift",
+      "bytes": 2616,
+      "sha256": "5fb461c98567e42a663e3bbec191a7c3f88c82b7fcad379fcaef0a5b6eb10c2e"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/YukibaR4Benchmark/main.swift",
+      "bytes": 4935,
+      "sha256": "7d9e083577358d5cc4ea673f3b0b30ad1e2419ad09c707b0bce8233960f5eef2"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/YukibaS0Benchmark/Benchmark.swift",
+      "bytes": 4768,
+      "sha256": "0e17afa841021f8f7dd3113a93d86a5aad418a7e69abbf6e7c7428908c6ce523"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/YukibaS1Benchmark/Benchmark.swift",
+      "bytes": 9174,
+      "sha256": "1c80ab274cbd7c4b4babd01fff64d668c2934b88bab4567b9b4c11d1e4a973c9"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/YukibaS2Benchmark/Benchmark.swift",
+      "bytes": 7071,
+      "sha256": "d287322eaebe0d233b5f3e1fbd816e7e22809982548c1c3fd0193048c36858ed"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/YukibaS3Benchmark/Benchmark.swift",
+      "bytes": 8976,
+      "sha256": "fcbe346617b2fbc98e4e67278f6b70690be309c23e2b5ff901933eae381e48ff"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Sources/YukibaS4Replay/Replay.swift",
+      "bytes": 13033,
+      "sha256": "3980999856e80875b4fbd312a949401ac3f0fccff4a0eddb9b57e7c904abc06b"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/SengenPlatformContractTests.swift",
+      "bytes": 3669,
+      "sha256": "d5690ded61818b176e14bb7abc5595502d27b8fad50c04166c01b0fababc4f61"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaNativeUnifiedTests.swift",
+      "bytes": 10905,
+      "sha256": "0d0861a1b82ae704e931dc970474a8d0edd3e3b59c15891da857e5dc9a94d99e"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaR0Tests.swift",
+      "bytes": 7465,
+      "sha256": "ba77c3566ff9d1366a382587dbe264157b352e32ae88c2aac0eab55385c569f2"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaR1Tests.swift",
+      "bytes": 4222,
+      "sha256": "5e29c79eb44c9ffd25c73ffa7e6943aa73fc15a4af280f9184feb46dfc548e46"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaR2Tests.swift",
+      "bytes": 6561,
+      "sha256": "eb13b02d18efed452d17448620b13c49b1236210325acf97307b02fad8a84ae9"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaR3Tests.swift",
+      "bytes": 13168,
+      "sha256": "8cef2a81e66af2c578669d81f643d31121c2e914438b5a4be62f757018895596"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaR6Tests.swift",
+      "bytes": 8488,
+      "sha256": "35c3d5118c6ef076e047176bc6bc5ce8efe8598f106ea7697f089dea52c970e1"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaR7Tests.swift",
+      "bytes": 2104,
+      "sha256": "26c905be4f39c9cb644a098393fd53cc0bd84259492f0c76e6e0b9e1e360a196"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaS0Tests.swift",
+      "bytes": 11432,
+      "sha256": "001245d52309530665f27cf219c08b350013b33d5b8d0ab210c767b3c823f39d"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaS1Tests.swift",
+      "bytes": 30802,
+      "sha256": "b8a29cb8b1cda66f49cf2780221abe3c45e2bab3bbcd6d7cf99ea111a0f85ab6"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaS2Tests.swift",
+      "bytes": 18878,
+      "sha256": "d5b1c27c888b34eb412287865ba7d765d861254c43f24361398d4ae7e1d71e52"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaS3Tests.swift",
+      "bytes": 26572,
+      "sha256": "d4e54f4c3cf87fa92004c0944418a406d08d1e5a3d483c6f2a6cfc99cc45bb9f"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaS4Tests.swift",
+      "bytes": 7483,
+      "sha256": "78d2abbe7411cff2c02accf20b322fd5f8618069dd998ce69f911394b292c137"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaS62DecoderTests.swift",
+      "bytes": 4458,
+      "sha256": "64395ccc74be541e523857783569532ede5ae2788e334522d946981331652b59"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaS6GlyphContextTests.swift",
+      "bytes": 5744,
+      "sha256": "828c9b4c03da396af0656d3238341c930c01cd36b3f416e5302c8ea3e94c0264"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaS7DualContextTests.swift",
+      "bytes": 8516,
+      "sha256": "8cf5485987df09b75d6c51e850dfac4a06844a7adf7097b66e321402f1d71327"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaS7GlyphArtifactTests.swift",
+      "bytes": 3127,
+      "sha256": "28f07aa38f8385217b5ae22bdf15ff6117aad93948012e12eed999bcebb67033"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaS86CompactGlyphTests.swift",
+      "bytes": 5962,
+      "sha256": "1d51ad848d3afbe244f7113e9b8d179bed2834cac60ad20c47ef43f3594f3130"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaS87ClassifierTests.swift",
+      "bytes": 6951,
+      "sha256": "cd65829d20fe67143bdf64bddb8d38f41ae3b57de2fad3e8821329c4d6d9e2c0"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaS87ContextCoverageTests.swift",
+      "bytes": 2415,
+      "sha256": "de9de88ddf330e67e9936d09c5d615a8c63e5d615755cbd8dcd4a8c2bc955fb9"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaS87NativePlanTests.swift",
+      "bytes": 2850,
+      "sha256": "f59fe498157d14110d83c1f53bc0774eaa77c76d1c4b182e7240c5a477f39156"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaS87ObservationPolicyTests.swift",
+      "bytes": 1289,
+      "sha256": "00bbf7075ead4e5b7993cb62dd9a7b0bf7dd75522fcc4a5aef077a17f5932a16"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaS87RuleSelectionTests.swift",
+      "bytes": 5943,
+      "sha256": "eace61460d14266742519f49e50b929e65acbf027416d19438c18a4d76aea989"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaS88GRUAutomaticTests.swift",
+      "bytes": 1798,
+      "sha256": "b31a34585b19c7cd7f761a5f1d2cfef8afcb563e35a9388a2d2a0e84ebfe120a"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaS88GRUSampleTests.swift",
+      "bytes": 1533,
+      "sha256": "7aaf820c52713b309db07586ca24f0b0a666379515a25c2e8791d526838fb460"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaS88GRUTests.swift",
+      "bytes": 2075,
+      "sha256": "f066411dfa68b84b9bbd6817dd640b6a3556cf509a2c63c68fd13c61e8b85df0"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaS88PathResearchTests.swift",
+      "bytes": 4033,
+      "sha256": "79359ab0553c746f2d75cdee35220d192dc812e1dc7e353680f8de51e91d0f4a"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaS88StateBeamTests.swift",
+      "bytes": 4500,
+      "sha256": "1b0b0adb339a64bc2047c04f2010f43f0aef8ef8f41fa496ce1613bab7b4eca2"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaS8CoordinatorTests.swift",
+      "bytes": 5488,
+      "sha256": "6c8f8b3324e34615425e51a31bfae9cf941ec659672b925a56529ec3de22226d"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaS8RawSessionTests.swift",
+      "bytes": 4074,
+      "sha256": "2c2955b9b478129e63ab2fe350a4997ef3421b5f78d0a890cae9bd596e2ebc0d"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaS8RawSnapshotTests.swift",
+      "bytes": 4859,
+      "sha256": "a78d44c088c5c2d36977466780ec58ef034729346536c0b2269361b0ce41ccc5"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaS8RescueTests.swift",
+      "bytes": 7132,
+      "sha256": "9a4f0c3785eced9e9bb3554a90929696a133a0d71e21300b5469965b472a6f69"
+    },
+    {
+      "path": "Packages/SengenPlatformContract/Tests/SengenPlatformContractTests/YukibaS8Tests.swift",
+      "bytes": 4661,
+      "sha256": "64a08527305ea01ec80f1de3ce33bc594ad2cd5226bdc98c74038596a197eb3e"
+    },
+    {
+      "path": "Packages/SengenYukibaBridge/Package.swift",
+      "bytes": 2468,
+      "sha256": "1dd1e378a2037096483f52bddabf8e5f3b924034375a0de95edb7f2eff0a2a93"
+    },
+    {
+      "path": "Packages/SengenYukibaBridge/Sources/SengenYukibaBridge/YukibaExistingLexiconBridge.swift",
+      "bytes": 10412,
+      "sha256": "5c9f39b5b06fc473c9be62817bbb78549d4d97277e7f90d78cd7438c3a1697ba"
+    },
+    {
+      "path": "Packages/SengenYukibaBridge/Sources/SengenYukibaBridge/YukibaNativePrimaryPrototype.swift",
+      "bytes": 8874,
+      "sha256": "8758a3157cfb0b8b050091aa6eca25ed6bfc72fec6756d045c853be1f1a5f096"
+    },
+    {
+      "path": "Packages/SengenYukibaBridge/Sources/YukibaR5Benchmark/Benchmark.swift",
+      "bytes": 9056,
+      "sha256": "9b9131a8f75bf9499ccd0edd6463419134955a831a9cb25e2f3077ad10ca543d"
+    },
+    {
+      "path": "Packages/SengenYukibaBridge/Sources/YukibaR7FactoryReplay/Replay.swift",
+      "bytes": 11017,
+      "sha256": "d49db7e0c696e6bc9d9f602e0b01cb8b3e97882458c0b0ef22c6f1c60dee4ac1"
+    },
+    {
+      "path": "Packages/SengenYukibaBridge/Sources/YukibaR8StratifiedReplay/StratifiedReplay.swift",
+      "bytes": 11623,
+      "sha256": "7daa9cd1b870afae4ca5fa57d1a27f7d63c4feabbfab9b5d61995990da1d5a56"
+    },
+    {
+      "path": "Packages/SengenYukibaBridge/Sources/YukibaS5AReachability/GlyphIntake.swift",
+      "bytes": 7715,
+      "sha256": "5f5d90d10f84ed9e87454c2af86f0068d0fa584942b06fd1d1a4216139ff7255"
+    },
+    {
+      "path": "Packages/SengenYukibaBridge/Sources/YukibaS5AReachability/PilotPublicAudit.swift",
+      "bytes": 4438,
+      "sha256": "07e009cdac301c1b2e53078881528b64c4bdbb4278ef3a6dca7c41c029ba00d2"
+    },
+    {
+      "path": "Packages/SengenYukibaBridge/Sources/YukibaS5AReachability/R1CauseTrace.swift",
+      "bytes": 21785,
+      "sha256": "06ab6ae26b2fa6efc1772f40f20912b3d375d6f641a4a6a19fcf6ad67e411878"
+    },
+    {
+      "path": "Packages/SengenYukibaBridge/Sources/YukibaS5AReachability/Reachability.swift",
+      "bytes": 18680,
+      "sha256": "e7cadb3596a7cd4b1c707bff1d4a6182b098ec8934488eb1c4bf9faaa47e0ad0"
+    },
+    {
+      "path": "Packages/SengenYukibaBridge/Sources/YukibaS5AReachability/S62Acceptance.swift",
+      "bytes": 12148,
+      "sha256": "4d030f09c8d72660b601aa40d34eba8c39f1638df5368e1d0db9bd26b1e379af"
+    },
+    {
+      "path": "Packages/SengenYukibaBridge/Sources/YukibaS5AReachability/S6Acceptance.swift",
+      "bytes": 10174,
+      "sha256": "cba8cb66a1322cccaee9e04763d46773c68dc168202da79d6eeec619e5d902e5"
+    },
+    {
+      "path": "Packages/SengenYukibaBridge/Sources/YukibaS5AReachability/S7Acceptance.swift",
+      "bytes": 6247,
+      "sha256": "f03c3a1e9ae2d97f43a451f3c31b522cddb1ff2c1119e11b2d4ee58a81954b41"
+    },
+    {
+      "path": "Packages/SengenYukibaBridge/Sources/YukibaS5AReachability/S7DualAcceptance.swift",
+      "bytes": 5409,
+      "sha256": "a0bc1139fd6cda12c5575b25849710636978aa984ae61df9a97992957214e2fd"
+    },
+    {
+      "path": "Packages/SengenYukibaBridge/Sources/YukibaS5AReachability/S86StorageAcceptance.swift",
+      "bytes": 5148,
+      "sha256": "d31612c437dbeb5901414bd933465f0a26d88f632214ca19667e632f5b8e2bf0"
+    },
+    {
+      "path": "Packages/SengenYukibaBridge/Sources/YukibaS5AReachability/S87ContextAcceptance.swift",
+      "bytes": 27278,
+      "sha256": "b46453f438d57f177266d0f7b6983a7be97e8dc59e625ff681cddbc8b133c6ae"
+    },
+    {
+      "path": "Packages/SengenYukibaBridge/Sources/YukibaS5AReachability/S88GRUAcceptance.swift",
+      "bytes": 2812,
+      "sha256": "f9383c659e4b5f1a120afafcbc5786160c5afaf5721c149039738ecd6d2f6098"
+    },
+    {
+      "path": "Packages/SengenYukibaBridge/Sources/YukibaS5AReachability/S88PathAcceptance.swift",
+      "bytes": 6016,
+      "sha256": "5f5d2151ba9df08b243b228b108f997b40b6edc62c652e00ab5636daf3107880"
+    },
+    {
+      "path": "Packages/SengenYukibaBridge/Sources/YukibaS5AReachability/S8Acceptance.swift",
+      "bytes": 18566,
+      "sha256": "45297e5d06f0d42a98ca8ca13c3456a99df2868f3f29f1c34e69da1cfdbc2bd3"
+    },
+    {
+      "path": "Packages/SengenYukibaBridge/Tests/SengenYukibaBridgeTests/YukibaExistingLexiconBridgeTests.swift",
+      "bytes": 32374,
+      "sha256": "d73438bdb4d98e5510360e7cddb721bd65c6de935eee5d3d01c47efe4b64af57"
+    },
+    {
+      "path": "Packages/SengenYukibaBridge/Tests/SengenYukibaBridgeTests/YukibaNativePrimaryPrototypeTests.swift",
+      "bytes": 17084,
+      "sha256": "0d7959e99fbd1701d8a12c26b615246dacdbb0d1e6849f46d673300ae8f5c345"
+    },
+    {
+      "path": "Packages/vChewing_CandidateWindow/.gitignore",
+      "bytes": 165,
+      "sha256": "4b958e2b4dd57319aadef2551153c74b9cb5ffe9f89d6e3e491122a94913f016"
+    },
+    {
+      "path": "Packages/vChewing_CandidateWindow/Package.swift",
+      "bytes": 2704,
+      "sha256": "54174bd600fe6fda49e1e2b4f18a6d2bd1fca0df13fd5f9d8cc1e8cc8c4d7bdb"
+    },
+    {
+      "path": "Packages/vChewing_CandidateWindow/Package@swift-5.10.swift",
+      "bytes": 2653,
+      "sha256": "267b1dbc59a5cf9e7fbaf4c24212d35540121b553ad921710df99cd3af223884"
+    },
+    {
+      "path": "Packages/vChewing_CandidateWindow/Package@swift-6.0.swift",
+      "bytes": 1264,
+      "sha256": "64b03c3f16e5bf3ee371e0788e509fefd045cc0be271b63078db13919034668b"
+    },
+    {
+      "path": "Packages/vChewing_CandidateWindow/Package@swift-6.1.swift",
+      "bytes": 696,
+      "sha256": "0f0e9543a081d4a5182746e7fd460854b47680ae75e0652a37d8bbef2c9b6de7"
+    },
+    {
+      "path": "Packages/vChewing_CandidateWindow/Package@swift-6.2.swift",
+      "bytes": 1604,
+      "sha256": "a674f0e2afc6ac0ca5dcaa144f8f50af43ebbe2b1b6e9192890c28abd0ad81ff"
+    },
+    {
+      "path": "Packages/vChewing_CandidateWindow/Package@swift-6.3.swift",
+      "bytes": 954,
+      "sha256": "66a4926565d9ac74ec815c6a525b325f07d70ac4e1bbd710de2897ff286a230b"
+    },
+    {
+      "path": "Packages/vChewing_CandidateWindow/Sources/CandidateWindow/TDKCandidates.swift",
+      "bytes": 376,
+      "sha256": "b9dce75fea9bf635b6ff05a88e7d5a4ca4eac0e0b3923624aa1ef67b9e83110d"
+    },
+    {
+      "path": "Packages/vChewing_CandidateWindow/Sources/TDK4AppKit/CandidateCellData4AppKit.swift",
+      "bytes": 16509,
+      "sha256": "702e138139f1cbde1216583ad1f8a159dd4d9abb85a8214bdffce758e3153da6"
+    },
+    {
+      "path": "Packages/vChewing_CandidateWindow/Sources/TDK4AppKit/CandidatePool4AppKit.swift",
+      "bytes": 67170,
+      "sha256": "61f62f504927f06e43d17ed908e65698ef0e253fa53f64fc1e902cbb4dfd0394"
+    },
+    {
+      "path": "Packages/vChewing_CandidateWindow/Sources/TDK4AppKit/CtlCandidateGSI4AppKit.swift",
+      "bytes": 23598,
+      "sha256": "29fb97132fef01ba64d6c38b7b2399237cd260caef812a26b21854e79756a291"
+    },
+    {
+      "path": "Packages/vChewing_CandidateWindow/Sources/TDK4AppKit/CtlCandidateTDK4AppKit.swift",
+      "bytes": 22340,
+      "sha256": "cc922645d0857ef0fb6e287ac88034895643be4df7a17e8011d524a033c59a55"
+    },
+    {
+      "path": "Packages/vChewing_CandidateWindow/Sources/TDK4AppKit/SengenCandidateGlyphCoverage.swift",
+      "bytes": 2747,
+      "sha256": "dc1d7641520b7a29dd551963d52c6f21a5325c7f9127e75ddd93196c4e6e0fee"
+    },
+    {
+      "path": "Packages/vChewing_CandidateWindow/Sources/TDK4AppKit/VwrCandidateGSI4AppKit.swift",
+      "bytes": 31368,
+      "sha256": "e2c06d06319e5b67dee063a0e8fe7249ce63e6bdfd8d587f9ccab051b4ebacc2"
+    },
+    {
+      "path": "Packages/vChewing_CandidateWindow/Sources/TDK4AppKit/VwrCandidateTDK4AppKit.swift",
+      "bytes": 12011,
+      "sha256": "dc1a112f1be86e9a6803d49702d293b15a3061ba6006509466debe9fe4be3dab"
+    },
+    {
+      "path": "Packages/vChewing_CandidateWindow/Sources/TDK4AppKit/_GSI4AppKit_Previews.swift",
+      "bytes": 5619,
+      "sha256": "d236d296b734234401d45678ee9e28a1ddcab3d70ce34c23de307a2c88a9fb3f"
+    },
+    {
+      "path": "Packages/vChewing_CandidateWindow/Sources/TDK4AppKit/_TDK4AppKit.swift",
+      "bytes": 2412,
+      "sha256": "1bd76a9f08aeba2d40fe2e64f2d08a5b1c9599e77afdbbef0dd8e042771386a5"
+    },
+    {
+      "path": "Packages/vChewing_CandidateWindow/Sources/TDK4AppKit/_TDK4AppKit_Previews.swift",
+      "bytes": 5619,
+      "sha256": "95ae440f212782492abf8fdb908e00a196478df18da7aa40e94537c2d6a11e53"
+    },
+    {
+      "path": "Packages/vChewing_CandidateWindow/Tests/TDK4AppKitTests/SengenCandidateExpansionTests.swift",
+      "bytes": 2204,
+      "sha256": "4d9e4285f83911d739fb89779381a5448ec56a02ac7322a0b69e88a7a014d4e7"
+    },
+    {
+      "path": "Packages/vChewing_CandidateWindow/Tests/TDK4AppKitTests/SengenCandidateGlyphCoverageTests.swift",
+      "bytes": 2235,
+      "sha256": "696479360ea5ea151665d9d46f81d11e667eb1fcdaf60492d9b77e9b3000b8d1"
+    },
+    {
+      "path": "Packages/vChewing_CandidateWindow/Tests/TDK4AppKitTests/TDK4AppKitTests.swift",
+      "bytes": 52268,
+      "sha256": "19b06d9f9497eab00297ea77b67bd28900d0fd6eda1eee907531131b07476c7f"
+    },
+    {
+      "path": "Packages/vChewing_CandidateWindow/makefile",
+      "bytes": 2808,
+      "sha256": "15a95c4cd79b0f484191e019008566c5f59e4a93be10edddcdc0c532c4a8b653"
+    },
+    {
+      "path": "Packages/vChewing_FolderMonitor/.gitignore",
+      "bytes": 165,
+      "sha256": "4b958e2b4dd57319aadef2551153c74b9cb5ffe9f89d6e3e491122a94913f016"
+    },
+    {
+      "path": "Packages/vChewing_FolderMonitor/Package.swift",
+      "bytes": 1011,
+      "sha256": "45518ad84781751c83d45a92e3c1b679f09c96cf739e54e90de39d75209b9fda"
+    },
+    {
+      "path": "Packages/vChewing_FolderMonitor/Package@swift-5.10.swift",
+      "bytes": 2578,
+      "sha256": "42626e25b49c143100557681a8ec7117cd1247032683f8dbd2f1386a91b7f23d"
+    },
+    {
+      "path": "Packages/vChewing_FolderMonitor/Package@swift-6.0.swift",
+      "bytes": 1262,
+      "sha256": "ef29c87c67b8f95fedd6f412268eeaf32842722b61679b00a7e7944d4ec1b1cd"
+    },
+    {
+      "path": "Packages/vChewing_FolderMonitor/Package@swift-6.1.swift",
+      "bytes": 694,
+      "sha256": "a73805def13ddb4b8b5f39bff500d074f67fe6dd12581b21b6af897b2990218e"
+    },
+    {
+      "path": "Packages/vChewing_FolderMonitor/Package@swift-6.2.swift",
+      "bytes": 1602,
+      "sha256": "52bbad1a620bfa63f7ab0faa6980c35d9b5959e87dea78db8b58900fbaa96a66"
+    },
+    {
+      "path": "Packages/vChewing_FolderMonitor/Package@swift-6.3.swift",
+      "bytes": 952,
+      "sha256": "cc546d5e7cfd7695fad6f6cc60761d25660d2a26a6c691789a1845df5ee65d96"
+    },
+    {
+      "path": "Packages/vChewing_FolderMonitor/Sources/FolderMonitor/FolderMonitor.swift",
+      "bytes": 5087,
+      "sha256": "3834440598b6679b6bcb2dafdccc56fd6293cec120d1928be04e1aa7cddfe948"
+    },
+    {
+      "path": "Packages/vChewing_FolderMonitor/makefile",
+      "bytes": 2808,
+      "sha256": "15a95c4cd79b0f484191e019008566c5f59e4a93be10edddcdc0c532c4a8b653"
+    },
+    {
+      "path": "Packages/vChewing_Hotenka/LICENSE",
+      "bytes": 1203,
+      "sha256": "e7e756cad85e3c22d4058e596171a942cc62f78239a053520be43c77484a441a"
+    },
+    {
+      "path": "Packages/vChewing_Hotenka/Package.swift",
+      "bytes": 643,
+      "sha256": "6467a212c6979cf8258ef258d982bb4504b4d42373c82372d746a781fd42d329"
+    },
+    {
+      "path": "Packages/vChewing_Hotenka/Package@swift-5.10.swift",
+      "bytes": 1994,
+      "sha256": "a1c45a2e2a6dc12688e8f2ae75fa91bc788c917df129e7f17f20dbe7def95aee"
+    },
+    {
+      "path": "Packages/vChewing_Hotenka/Package@swift-6.0.swift",
+      "bytes": 1256,
+      "sha256": "49e7d8b393606f04c9dcbefef47ab6929d9e1aa362b1126f74557fc8d15ae137"
+    },
+    {
+      "path": "Packages/vChewing_Hotenka/Package@swift-6.1.swift",
+      "bytes": 688,
+      "sha256": "186e2f763d8d5dae1374e3bf65a0dc44fdd7d132037b9bbf47700b0c41d92b42"
+    },
+    {
+      "path": "Packages/vChewing_Hotenka/Package@swift-6.2.swift",
+      "bytes": 1596,
+      "sha256": "b09bf508e19b8476bfdb537813aeb94da87f4082ec729ea1a0c56e0bfb27056e"
+    },
+    {
+      "path": "Packages/vChewing_Hotenka/Package@swift-6.3.swift",
+      "bytes": 946,
+      "sha256": "780f1494ee951ab39037380e38670c95c4aff5e6747bdfc09e5173014ada3c38"
+    },
+    {
+      "path": "Packages/vChewing_Hotenka/Sources/Hotenka/HotenkaChineseConverter.swift",
+      "bytes": 3736,
+      "sha256": "f28eda9420087b2068787e3bd53556d40a80c7465d7eaee5afd346358f4debfa"
+    },
+    {
+      "path": "Packages/vChewing_Hotenka/Sources/Hotenka/HotenkaStringMap.swift",
+      "bytes": 20222,
+      "sha256": "db7e49849f0269e9d225611ff453c36d3af1eb81e72943bd7e95044f6f4efb86"
+    },
+    {
+      "path": "Packages/vChewing_Hotenka/Tests/HotenkaTestDictData/convdict.stringmap",
+      "bytes": 1452905,
+      "sha256": "1cd1637df2b1b6d577cccc8c2684274889bfd98a4c9edbef93509e0dcd840cf9"
+    },
+    {
+      "path": "Packages/vChewing_Hotenka/Tests/HotenkaTestDictData/zh2CN.txt",
+      "bytes": 38744,
+      "sha256": "aeb7ed42d4ffb82395c764b1c9ac3797c43adf52fe33220ca27095c8c8f474dc"
+    },
+    {
+      "path": "Packages/vChewing_Hotenka/Tests/HotenkaTestDictData/zh2HK.txt",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "Packages/vChewing_Hotenka/Tests/HotenkaTestDictData/zh2JP.txt",
+      "bytes": 5528,
+      "sha256": "9d562bc8641a379d31698e72a75f6ef1be360a6317d550e7eb7968d5c92eca5f"
+    },
+    {
+      "path": "Packages/vChewing_Hotenka/Tests/HotenkaTestDictData/zh2KX.txt",
+      "bytes": 1957,
+      "sha256": "dc9402c54c0ae844c2268b5a0a80aa778ec024fdae22758f86b0172816e769f1"
+    },
+    {
+      "path": "Packages/vChewing_Hotenka/Tests/HotenkaTestDictData/zh2SG.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "Packages/vChewing_Hotenka/Tests/HotenkaTestDictData/zh2TW.txt",
+      "bytes": 913769,
+      "sha256": "50b812bf141bfe7fce29a971fc57e392b7cab3d63a99e2611f698957cb6bffe5"
+    },
+    {
+      "path": "Packages/vChewing_Hotenka/Tests/HotenkaTests/HotenkaTestSupport.swift",
+      "bytes": 3183,
+      "sha256": "af2814b181715f5a2d6101c8846d79e5c27b1a431738077c70388e262ba92422"
+    },
+    {
+      "path": "Packages/vChewing_Hotenka/Tests/HotenkaTests/HotenkaTests_StringMap.swift",
+      "bytes": 3235,
+      "sha256": "f26dd6c75571aed4a0a560e34bca5b38f26c61517b2fee5716220335cc639a71"
+    },
+    {
+      "path": "Packages/vChewing_Hotenka/makefile",
+      "bytes": 2880,
+      "sha256": "7749a5134eab84f9ba51e97f483b869ce51ed37b2d1fbdaee401db9765178f14"
+    },
+    {
+      "path": "Packages/vChewing_IMKUtils/.gitignore",
+      "bytes": 165,
+      "sha256": "4b958e2b4dd57319aadef2551153c74b9cb5ffe9f89d6e3e491122a94913f016"
+    },
+    {
+      "path": "Packages/vChewing_IMKUtils/Package.swift",
+      "bytes": 1072,
+      "sha256": "c6136b100dfb6b1a4c5facd83e8270ae17d28babad526ac53c40889e16595898"
+    },
+    {
+      "path": "Packages/vChewing_IMKUtils/Package@swift-5.10.swift",
+      "bytes": 2735,
+      "sha256": "07143b2477377813bad6721b00567030bca52bc30cc67ba1b44346ee7b65f9ee"
+    },
+    {
+      "path": "Packages/vChewing_IMKUtils/Package@swift-6.0.swift",
+      "bytes": 1257,
+      "sha256": "55b998da5461094ad4e0cfeb7d9a1a345ab451a63b980426727d9ee378e0ce8f"
+    },
+    {
+      "path": "Packages/vChewing_IMKUtils/Package@swift-6.1.swift",
+      "bytes": 689,
+      "sha256": "2a5c64716251126c72106e9eb25caff2a5e9373b0e531d0b9f0b906a9ffa4b6d"
+    },
+    {
+      "path": "Packages/vChewing_IMKUtils/Package@swift-6.2.swift",
+      "bytes": 1597,
+      "sha256": "8e24704b7a90dc85f50b1b613e56a1958caef0220f9d6468da060c1836e9a9bd"
+    },
+    {
+      "path": "Packages/vChewing_IMKUtils/Package@swift-6.3.swift",
+      "bytes": 947,
+      "sha256": "469188bf58e1edcd2bb36bd59de68c49547d9b2f4555c02aaa15cb92393404a0"
+    },
+    {
+      "path": "Packages/vChewing_IMKUtils/Sources/IMKSwift/IMKClientProxyProtocol.swift",
+      "bytes": 1880,
+      "sha256": "5b987a16113bbcbf09f66dda40423c5a6308febfd520b35d03e7d58efc5ad34e"
+    },
+    {
+      "path": "Packages/vChewing_IMKUtils/Sources/IMKSwift/IMKInputSessionControllerProtocol.swift",
+      "bytes": 3955,
+      "sha256": "fa72195bc8d2e31ab7fc899a9ec208f22b81e7a022e4ede40df5e7c3c3b30e58"
+    },
+    {
+      "path": "Packages/vChewing_IMKUtils/Sources/IMKSwiftModernHeaders/IMKControllerLifetimeTracker.m",
+      "bytes": 3493,
+      "sha256": "806d61479f6ac0944bdbd5ec828d131a16db1f945ccf17b76263cdcc0f0c6ef8"
+    },
+    {
+      "path": "Packages/vChewing_IMKUtils/Sources/IMKSwiftModernHeaders/IMKSwift.m",
+      "bytes": 27140,
+      "sha256": "968b754feffe705b01ac10d5bb90a03b82a055e6d9fe9bf35bd3089879aca483"
+    },
+    {
+      "path": "Packages/vChewing_IMKUtils/Sources/IMKSwiftModernHeaders/include/IMKControllerLifetimeTracker.h",
+      "bytes": 2002,
+      "sha256": "980e9b1bcb9b1e19d6c389467e884f1173f19f058b92a9c26dfc0a19560f789f"
+    },
+    {
+      "path": "Packages/vChewing_IMKUtils/Sources/IMKSwiftModernHeaders/include/IMKSwift.h",
+      "bytes": 49006,
+      "sha256": "dbd699a436c73f47aae3d136743ecc81d054176bda77b34a38a7390687ec9bba"
+    },
+    {
+      "path": "Packages/vChewing_IMKUtils/Sources/IMKUtils/IMKHelper.swift",
+      "bytes": 3296,
+      "sha256": "fd72347fbe5247fa996b699ded13010a9472b7b57a52ee5915162a7101a19bcf"
+    },
+    {
+      "path": "Packages/vChewing_IMKUtils/Sources/IMKUtils/TISInputSourceExtension.swift",
+      "bytes": 8108,
+      "sha256": "aed5eb107923fe849ecbccb4c25b37b01b5fa04a8e459650ebc1f0a201a01a20"
+    },
+    {
+      "path": "Packages/vChewing_IMKUtils/makefile",
+      "bytes": 2808,
+      "sha256": "15a95c4cd79b0f484191e019008566c5f59e4a93be10edddcdc0c532c4a8b653"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/.gitignore",
+      "bytes": 165,
+      "sha256": "4b958e2b4dd57319aadef2551153c74b9cb5ffe9f89d6e3e491122a94913f016"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Package.swift",
+      "bytes": 3606,
+      "sha256": "909024567f8b883ebe0c0c18df86dd1c1d2ec02d93bb2ff7c3737eab7071b3f0"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Package@swift-5.10.swift",
+      "bytes": 5791,
+      "sha256": "829bf192f194e7a9065496b3e163632c1502b4b7a4447144ebcecce918b87ada"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Package@swift-6.0.swift",
+      "bytes": 1268,
+      "sha256": "4a1398354300c4ccb580a91616e9ca3f8e910129e780663212b6e9bf9514f90a"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Package@swift-6.1.swift",
+      "bytes": 700,
+      "sha256": "6d99612a1ddf390fe6c2031421e3e66ad65c9e9a7fdc61605e10e20021ef6a17"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Package@swift-6.2.swift",
+      "bytes": 1608,
+      "sha256": "9448491367dc56039add5bc4c8920fb6701b4761f305fe3c1c323b6c196201bb"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Package@swift-6.3.swift",
+      "bytes": 958,
+      "sha256": "20d7b054830d43a05039699357141c49c48617bb54c4536e876b1b9b6191b151"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Plugins/LexiconAssetRelay/plugin.swift",
+      "bytes": 2086,
+      "sha256": "c913c8cbaa40536a6b408c76aca9ff4e1adfdbbbcc7c92e176c214c157a1154a"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/AppDelegate.swift",
+      "bytes": 10806,
+      "sha256": "de5fe706b05e8b2f82534af813b18a82244c2bb59e88cb8952b563f6f0682e4d"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/CandidateTextService_SelectorImpl.swift",
+      "bytes": 7469,
+      "sha256": "084afb9f4f16ce77acb706918acbc9d3e8b376c604156e55ce4b70ca08cbf6ec"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/ChineseConverterBridge.swift",
+      "bytes": 5153,
+      "sha256": "fcfc10c99db59d34a28a1697f52f1ab5774c941509b1be9b6e97e81c14037ff9"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/LXManager/BundleAccessor.swift",
+      "bytes": 1284,
+      "sha256": "beeb6f4c31e4a3302b5754ab5840dce742c1678d69bd729bce29087e2a0ade23"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/LXManager/LXMgr_Core.swift",
+      "bytes": 21388,
+      "sha256": "eea96b8fbf451cbb0e8b722a84638036256475be2ce394f565e53285f7f1d5ab"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/LXManager/LXMgr_KimoDataParser.swift",
+      "bytes": 7678,
+      "sha256": "ae76f29eefdf9265df49732229a679d9a6ec04e886532af989935fb04d2f8f0b"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/LXManager/LXMgr_UserDataOperations.swift",
+      "bytes": 4506,
+      "sha256": "fb8b773a970978d97a10fa456f55c9fde50d4e7fb815b29431a5bc582334d73c"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/LXManager/LXMgr_Utilities.swift",
+      "bytes": 32222,
+      "sha256": "1b9d694034b39f960cdcc86be3ee5624b0a3a533aaa372e64da4ddc22ceefb5c"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/LXManager/UserPhraseImpl.swift",
+      "bytes": 12072,
+      "sha256": "35a5820e08219a91fbf9f7f772f2fbfcd61cfb6e05e78a2ca1e272fc47e55d65"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/MainSputnik.swift",
+      "bytes": 21812,
+      "sha256": "156606ae4360ba62029e416968462ecf8fb91c7b462eaf7a25f7cbb6313dd8d9"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/Resources/ChihaneBrand.webp",
+      "bytes": 5548,
+      "sha256": "37bee00c396318dcb4c1dfa92b427c3c1cc1ce08a4d0b52849dd11549380b942"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/Resources/SengenBrand.png",
+      "bytes": 1626862,
+      "sha256": "7ddaa014ba4d92641a861e56a097847f84d76e276f229398402b4654d27402a9"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/Resources/YukibaBrand.webp",
+      "bytes": 44878,
+      "sha256": "568c518ac0682ed00b65a2da0c5838b003cbd21a2e69050d7f3545efd72f91f7"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/Resources/convdict.stringmap",
+      "bytes": 1452905,
+      "sha256": "1cd1637df2b1b6d577cccc8c2684274889bfd98a4c9edbef93509e0dcd840cf9"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/RevLookupUI/CtlRevLookupWindow.swift",
+      "bytes": 6657,
+      "sha256": "bc7506fcce9d58935070246e51a4b1741a18be64d6d34a8770a969f5e1d1f89d"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/SecurityAgentHelper.swift",
+      "bytes": 4400,
+      "sha256": "249a8ec6306658edeb2dda88b524fa00436294a0476536aebaef6a9489c0f81c"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/SengenAppearanceSettings.swift",
+      "bytes": 2091,
+      "sha256": "f209d4685c9331193f26f2785052b6f20a6d93f114527b0598f580115ea5ab54"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/SengenBrandMark.swift",
+      "bytes": 514,
+      "sha256": "b6860d58c2645f82efaefe14dd2afa9cda35ece2e86b208523eaffd8a2365982"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/SengenCorpusAnalyzer.swift",
+      "bytes": 3708,
+      "sha256": "6f2656e14666f820981ee919ab873c14d2ff83804a17f9967871cd105e82015d"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/SengenCorpusImporter.swift",
+      "bytes": 18234,
+      "sha256": "b5d8d8d43494d668f34bacaaf94fdc5afbaabf81ab2d81dbbdef4dbe9076e2d3"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/SengenCorpusPilotSettings.swift",
+      "bytes": 6986,
+      "sha256": "988725e12f74cc1522d14de9366233346b6b4a49ce3bd75c8ff888be675a45e8"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/SengenJSONVocabulary.swift",
+      "bytes": 7712,
+      "sha256": "549fd248eb5ac123841c91ffd591dc03a358d815fd98baecd7b23d67bc7595c9"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/SengenLexiconManagement.swift",
+      "bytes": 9350,
+      "sha256": "cb71e8e525052f75d7b81f820a4665058cc7372d06353674b6cd20df9c1effba"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/SengenMoeController.swift",
+      "bytes": 1605,
+      "sha256": "1ac2391301ea9d521e087b88947302e72e0ec6293b5def3855c6053083f9c4b3"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/SengenPreferenceWiring.swift",
+      "bytes": 700,
+      "sha256": "5f95fa72141a1e123fbb88eb7fe57c3afab9a18460519683916acca544eb1c9c"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/SengenPreferences.swift",
+      "bytes": 73419,
+      "sha256": "6f90579f06524502f5784656580cccb83abb332ce7b8b942a8bff63e22ada4fb"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/SengenProfileController.swift",
+      "bytes": 1720,
+      "sha256": "d157813360367d68ae4d2fb81be4b4a3eac693df6a8e72f010bce33a267b2f10"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/SengenS8Trial.swift",
+      "bytes": 45890,
+      "sha256": "411a06f18123e70f5f6597b15d862b09dc123087af26d91ea99dc26df24ecf9b"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/SengenSTGRuntimeDataProbe.swift",
+      "bytes": 4517,
+      "sha256": "83430af9b97b3f4bd037f837829328324665e4598fc5ac509369c49c6d4a130b"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/SengenUserLexiconEditor.swift",
+      "bytes": 33821,
+      "sha256": "fa487bd38dcc0646aab177f1477d6364d3891d45732985b9814b98aff7b45fec"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/SengenVChewingLexiconImport.swift",
+      "bytes": 2929,
+      "sha256": "4b31724a57f68ac4876f6567ef983a96a4f5e98062492a43193ac7214af9c3ab"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/SengenWordReading.swift",
+      "bytes": 4216,
+      "sha256": "628ba21bb53d777f610403cd0a3a06b44998603653e9bc49ac28e4fd02e43b2e"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/SessionController/IMEMenuSputnik.swift",
+      "bytes": 2745,
+      "sha256": "4112b66cad41bcf195d670571153666b39d20908a0e50121abb642a77dfceff9"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/SessionController/InputSession_DarwinSurface.swift",
+      "bytes": 14428,
+      "sha256": "9181d6fc17e5a1585471e2071e5057dc54af6712ed3ffed3fe58aeb48bf1eca8"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/SessionController/SessionControllerSputnik.swift",
+      "bytes": 17380,
+      "sha256": "23a141e4699266b05968022c19f018714d3a9141c674805a1ac6939b2ceafef5"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/SessionController/SessionUI.swift",
+      "bytes": 2551,
+      "sha256": "a7c9ed3b3d45cccb4d1a501298700120d0ecba8f412b590fd5c951f15cfd8110"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/SessionHostWiring.swift",
+      "bytes": 4579,
+      "sha256": "fa1d904790014b79cbad0d645f7fa68be6ebebda9152009e69c9c6768a60cf69"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Sources/MainAssembly4Darwin/_ModuleReexport.swift",
+      "bytes": 728,
+      "sha256": "18f89d3c88da9bcb8876d2ddec6d019e1757a14ccf8fd14e23c739adfab6c896"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Tests/MainAssembly4DarwinTests/CCBridgeTests.swift",
+      "bytes": 2652,
+      "sha256": "01ada4a2833d7077f8be0e5da70f5191c09eca921a91f348c38c4b69028ec11e"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Tests/MainAssembly4DarwinTests/CandidateServiceCoordinatorTests.swift",
+      "bytes": 7694,
+      "sha256": "58f65302a31d488f2fc5d7c98333c67033ebd7a0c1eef7bedba28235162513ce"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Tests/MainAssembly4DarwinTests/KeyLayoutCommandStateTests.swift",
+      "bytes": 6952,
+      "sha256": "7f009068a1a1ccb5bf7fbc3e29903d81c8127ba94cd59426300625019eadeddc"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Tests/MainAssembly4DarwinTests/LXMgrTests.swift",
+      "bytes": 15295,
+      "sha256": "39e2068d8ec049c723e84baf7e169482c45651425aad8133d279d050d7f1f3b6"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Tests/MainAssembly4DarwinTests/PerformSelectorScanTests.swift",
+      "bytes": 2575,
+      "sha256": "c2fa424fd916b4c8f9185da75b652a029edf6ac5b3d718ab7315f04b3a8cf5dc"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Tests/MainAssembly4DarwinTests/SengenCorpusAnalyzerTests.swift",
+      "bytes": 3034,
+      "sha256": "b48baf9101cc1c532e3df439389325a12740d22662b01035e3277a48729be83e"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Tests/MainAssembly4DarwinTests/SengenCorpusPreviewSelectionTests.swift",
+      "bytes": 5885,
+      "sha256": "00f5199a900ba4cdb18387f721ffedae4894292247ac5e81025452aebe5fd427"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Tests/MainAssembly4DarwinTests/SengenJSONVocabularyTests.swift",
+      "bytes": 4669,
+      "sha256": "cb0c03fcb18abc8f353be946200c9736d3b55b0e56578761c8c9c883f33d506c"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Tests/MainAssembly4DarwinTests/SengenMoeResourcesTests.swift",
+      "bytes": 444,
+      "sha256": "f38da1660eea889f219f632e7f2aa357af47959bfe93bcd1c7d32b618bdf36f0"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Tests/MainAssembly4DarwinTests/SengenP1RetirementTests.swift",
+      "bytes": 3366,
+      "sha256": "7fb271d02fa6e80060d8aed84e2722731407afe06b195aba31e536e607eb0cec"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Tests/MainAssembly4DarwinTests/SengenPhraseDocumentTests.swift",
+      "bytes": 3333,
+      "sha256": "37ad321182a6027d3ec517b0edf862131d08b390418a995802149fb8e1daab5b"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Tests/MainAssembly4DarwinTests/SengenS8WorkerTests.swift",
+      "bytes": 6216,
+      "sha256": "9d627cbd86233afbf3e8de8c223439b4a74d7a12c0133b6644a722be20c0b871"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Tests/MainAssembly4DarwinTests/SengenVChewingLexiconImportTests.swift",
+      "bytes": 1511,
+      "sha256": "cd5805674464c54e92e4a7b7b71fc129c3814c805fed6bf72b87a1f867fe3000"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/Tests/MainAssembly4DarwinTests/SengenWordReadingTests.swift",
+      "bytes": 1319,
+      "sha256": "2cd05e7d912aaf24b16ceac928eea01ecf3da9a249701ac6dd5eb38b00cdb1e4"
+    },
+    {
+      "path": "Packages/vChewing_MainAssembly4Darwin/makefile",
+      "bytes": 2808,
+      "sha256": "15a95c4cd79b0f484191e019008566c5f59e4a93be10edddcdc0c532c4a8b653"
+    },
+    {
+      "path": "Packages/vChewing_ModifierKeyHitChecker/.gitignore",
+      "bytes": 165,
+      "sha256": "4b958e2b4dd57319aadef2551153c74b9cb5ffe9f89d6e3e491122a94913f016"
+    },
+    {
+      "path": "Packages/vChewing_ModifierKeyHitChecker/Package.swift",
+      "bytes": 638,
+      "sha256": "65bdd1c41cdcc34d3f074ea80eeadd9cb6f77051e9ea897b10e6c618834dfc95"
+    },
+    {
+      "path": "Packages/vChewing_ModifierKeyHitChecker/Package@swift-5.10.swift",
+      "bytes": 2190,
+      "sha256": "9ef19774fdfb651c2f39328cc105d1aa91c9478c1e3359ba76600fd7e5e6dba0"
+    },
+    {
+      "path": "Packages/vChewing_ModifierKeyHitChecker/Package@swift-6.0.swift",
+      "bytes": 1270,
+      "sha256": "760ea844d07334fe20625dda8b651ac9509d457eca0ff6e07f012e68dee19826"
+    },
+    {
+      "path": "Packages/vChewing_ModifierKeyHitChecker/Package@swift-6.1.swift",
+      "bytes": 702,
+      "sha256": "317fc474184cb1e02b9fd88ce4c35595e262c0e568e54d8bb6f3c3248509b303"
+    },
+    {
+      "path": "Packages/vChewing_ModifierKeyHitChecker/Package@swift-6.2.swift",
+      "bytes": 1610,
+      "sha256": "2c462c0e5302c77e4fb88069d07cea151d3f49791fb042f91a091ac84a7eb93d"
+    },
+    {
+      "path": "Packages/vChewing_ModifierKeyHitChecker/Package@swift-6.3.swift",
+      "bytes": 960,
+      "sha256": "1c22a45c6821a3079d34babf2fa8b959941286453592dc453b10e8005573cd19"
+    },
+    {
+      "path": "Packages/vChewing_ModifierKeyHitChecker/Sources/ModifierKeyHitChecker/CpLkHitChecker.swift",
+      "bytes": 1411,
+      "sha256": "5a20e76126d878222dc76c69d2b9b1a270c1d0af19e63e81f7f7f0a158c98040"
+    },
+    {
+      "path": "Packages/vChewing_ModifierKeyHitChecker/Sources/ModifierKeyHitChecker/ShiftKeyUpChecker.swift",
+      "bytes": 3961,
+      "sha256": "7a5a70802fc232b4166e87025357f583be3830bfbdc041f7af1feddd9b5e0eae"
+    },
+    {
+      "path": "Packages/vChewing_ModifierKeyHitChecker/makefile",
+      "bytes": 2808,
+      "sha256": "15a95c4cd79b0f484191e019008566c5f59e4a93be10edddcdc0c532c4a8b653"
+    },
+    {
+      "path": "Packages/vChewing_NotifierUI/.gitignore",
+      "bytes": 165,
+      "sha256": "4b958e2b4dd57319aadef2551153c74b9cb5ffe9f89d6e3e491122a94913f016"
+    },
+    {
+      "path": "Packages/vChewing_NotifierUI/Package.swift",
+      "bytes": 907,
+      "sha256": "996823e4398b8b35a692f4465e18a7918cedb795c48f521d675c25836c13b9e6"
+    },
+    {
+      "path": "Packages/vChewing_NotifierUI/Package@swift-5.10.swift",
+      "bytes": 2156,
+      "sha256": "fea151877941aa4498c5c571ea323a1f6c5e3b7c33a8241c21dcf7bede920dec"
+    },
+    {
+      "path": "Packages/vChewing_NotifierUI/Package@swift-6.0.swift",
+      "bytes": 1259,
+      "sha256": "615deca1af2c524169d6e759c3bb739f6a6a2ac24454edaed176897a0c555199"
+    },
+    {
+      "path": "Packages/vChewing_NotifierUI/Package@swift-6.1.swift",
+      "bytes": 691,
+      "sha256": "4003ee9126d3cdcb7dd8cda6f90856d2a142c667c4c49d1b36d62b4111f2fccc"
+    },
+    {
+      "path": "Packages/vChewing_NotifierUI/Package@swift-6.2.swift",
+      "bytes": 1599,
+      "sha256": "da9f5d9d278507eed0a2bc4bb23b17459f7672c3fc89056d770063893b2dea72"
+    },
+    {
+      "path": "Packages/vChewing_NotifierUI/Package@swift-6.3.swift",
+      "bytes": 949,
+      "sha256": "0582e74c1ecf2fc5afef7788e47856469d8e51bd59f4e814d3a2603594059012"
+    },
+    {
+      "path": "Packages/vChewing_NotifierUI/Sources/NotifierUI/NotifierUI.swift",
+      "bytes": 20034,
+      "sha256": "1110bcbf8a91ecfe1e046155dfb9b4262db7bee6a727a28da4ca9a4d0ffebcfa"
+    },
+    {
+      "path": "Packages/vChewing_NotifierUI/Sources/NotifierUI/NotifierViewModel.swift",
+      "bytes": 7563,
+      "sha256": "ba4c8e6cc07d1881c42962cda49fd3854febcfca73dccdee51419d50f946bc2e"
+    },
+    {
+      "path": "Packages/vChewing_NotifierUI/Tests/NotifierUITests/NotifierViewModelTests.swift",
+      "bytes": 12805,
+      "sha256": "76b6236e08a0932dbc685ac2e307818f51d6c7fb83129321c689842f08bf151a"
+    },
+    {
+      "path": "Packages/vChewing_NotifierUI/makefile",
+      "bytes": 2808,
+      "sha256": "15a95c4cd79b0f484191e019008566c5f59e4a93be10edddcdc0c532c4a8b653"
+    },
+    {
+      "path": "Packages/vChewing_OSFrameworkImpl/.gitignore",
+      "bytes": 165,
+      "sha256": "4b958e2b4dd57319aadef2551153c74b9cb5ffe9f89d6e3e491122a94913f016"
+    },
+    {
+      "path": "Packages/vChewing_OSFrameworkImpl/Package.swift",
+      "bytes": 1014,
+      "sha256": "e1e6a605092d62f507f677c33e0f6e17c197c51a5323b55f0b0af53c3b637b5e"
+    },
+    {
+      "path": "Packages/vChewing_OSFrameworkImpl/Package@swift-5.10.swift",
+      "bytes": 2548,
+      "sha256": "4885fd64725c258fe88b8def201a2c1a17f61acbfd889e5862e08687c58ae358"
+    },
+    {
+      "path": "Packages/vChewing_OSFrameworkImpl/Package@swift-6.0.swift",
+      "bytes": 1264,
+      "sha256": "bf7ced85823f99851eafd09ccf95202efa5a53e2aaec16c4ea25057ad7f609d2"
+    },
+    {
+      "path": "Packages/vChewing_OSFrameworkImpl/Package@swift-6.1.swift",
+      "bytes": 696,
+      "sha256": "58e20bde8736d2ac0b600f3656a24f415f1528a543c93ddeec9ba6db9bbdf0ff"
+    },
+    {
+      "path": "Packages/vChewing_OSFrameworkImpl/Package@swift-6.2.swift",
+      "bytes": 1604,
+      "sha256": "05a3888ad4ef48682da78a8de0b7d173044e75ed9e8d306a5fccf5ac27452ae2"
+    },
+    {
+      "path": "Packages/vChewing_OSFrameworkImpl/Package@swift-6.3.swift",
+      "bytes": 954,
+      "sha256": "aa9c21faffc90d0ccec9595e168de408bc9f1d9f3ee30f026d827e28da1cc5de"
+    },
+    {
+      "path": "Packages/vChewing_OSFrameworkImpl/Sources/OSFrameworkImpl/AppKitImpl/AppKitImpl_Misc.swift",
+      "bytes": 24835,
+      "sha256": "1bb260540b35bdd965ba41370905c75c8268b9ae556322b5f39f8e17016f5ece"
+    },
+    {
+      "path": "Packages/vChewing_OSFrameworkImpl/Sources/OSFrameworkImpl/AppKitImpl/AppKitImpl_NSSound.swift",
+      "bytes": 658,
+      "sha256": "cf2cfa5cfe4f7b5884d9b5ad6b7eaca3330d7a026019744d26ae7eed1ac70a45"
+    },
+    {
+      "path": "Packages/vChewing_OSFrameworkImpl/Sources/OSFrameworkImpl/AppKitImpl/AppKitImpl_NSView.swift",
+      "bytes": 29191,
+      "sha256": "102d3e83ccfe2c75b0fe9d6564d67fc600f3052a5b170aa942b397257072ea8c"
+    },
+    {
+      "path": "Packages/vChewing_OSFrameworkImpl/Sources/OSFrameworkImpl/AppKitImpl/AppKitImpl_NSWindowController.swift",
+      "bytes": 2947,
+      "sha256": "8a6791d699d9c6649fc2569b06eb3aacb882b8df1c3333064f2b0c653eafcff3"
+    },
+    {
+      "path": "Packages/vChewing_OSFrameworkImpl/Sources/OSFrameworkImpl/AppKitImpl/AppKitImpl_NSWindowPositioner.swift",
+      "bytes": 4359,
+      "sha256": "7ea3830d975aba8d9671bb09c8c03c6ee13e23c8301d3d07b1c8115d1d2268c3"
+    },
+    {
+      "path": "Packages/vChewing_OSFrameworkImpl/Sources/OSFrameworkImpl/OSFrameworkImpl.swift",
+      "bytes": 203,
+      "sha256": "957a99c4057ef3224397f8cfbef3598954798a0c48330cef03912c1cdbfbbe02"
+    },
+    {
+      "path": "Packages/vChewing_OSFrameworkImpl/Sources/OSFrameworkImpl/SecureEventInputSputnik.swift",
+      "bytes": 12606,
+      "sha256": "c21c7d2345cc6284382bfe88db2e5cd52e62de195f9a90ac22f28be4b38ea93a"
+    },
+    {
+      "path": "Packages/vChewing_OSFrameworkImpl/Sources/OSFrameworkImpl/SwiftUIImpl.swift",
+      "bytes": 8012,
+      "sha256": "a93c8f67acd19aee95916b0e3d004b4aaeec2a8bcbb206711b809b364d0831d2"
+    },
+    {
+      "path": "Packages/vChewing_OSFrameworkImpl/Sources/OSFrameworkImplViaObjC/MenuActionTrampoline.m",
+      "bytes": 654,
+      "sha256": "8b91dc75e403c4b767d432b9c990f0fc8cc2a98776a6f2900c426ca1940bf5fb"
+    },
+    {
+      "path": "Packages/vChewing_OSFrameworkImpl/Sources/OSFrameworkImplViaObjC/include/MenuActionTrampoline.h",
+      "bytes": 875,
+      "sha256": "c2371abea7208c0c47357971f7170e96d581f01a752d058eac926d0c699b1b89"
+    },
+    {
+      "path": "Packages/vChewing_OSFrameworkImpl/Tests/OSFrameworkImplTests/ExecTests.swift",
+      "bytes": 1820,
+      "sha256": "05ce6fa9ab7075c7ed6846a9c12c3e37e0084e4b072acace635c00d3512219f8"
+    },
+    {
+      "path": "Packages/vChewing_OSFrameworkImpl/Tests/OSFrameworkImplTests/ShellArgumentsScanTests.swift",
+      "bytes": 2962,
+      "sha256": "885ed8eada1ef7e1c14d6d025ae1a80eebc1798f4be4a0cd8667d3fe0ada5ec1"
+    },
+    {
+      "path": "Packages/vChewing_OSFrameworkImpl/makefile",
+      "bytes": 2808,
+      "sha256": "15a95c4cd79b0f484191e019008566c5f59e4a93be10edddcdc0c532c4a8b653"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/.gitignore",
+      "bytes": 159,
+      "sha256": "835a922c21f2f2c481698793aec2bbcb1f9723889b93f1928be851af9ec2e6f7"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Deps/VanguardSwiftExtension/LICENSE",
+      "bytes": 3793,
+      "sha256": "4d693fd2e292e524992a86fbac28a055cdd5895b4a713eecaf4623d48454645e"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Deps/VanguardSwiftExtension/Package.swift",
+      "bytes": 2176,
+      "sha256": "21c01fb48753953829e74630491ce64efa1b24c9e012bd44bb81179101d8061a"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Deps/VanguardSwiftExtension/Package@swift-5.10.swift",
+      "bytes": 2011,
+      "sha256": "8cea11dfb1e609f1ecb3cc1d11dae4c05cb2d60ee353c03aebeeda637b0b78b5"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Deps/VanguardSwiftExtension/Package@swift-6.0.swift",
+      "bytes": 592,
+      "sha256": "176cdca0bdc75635e2a56c323536b9b52023066b7ec6bc37463896db02e1240a"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Deps/VanguardSwiftExtension/Package@swift-6.1.swift",
+      "bytes": 607,
+      "sha256": "3d6da2fc8b08123046a08b790854011fb0ce1e7a43ad701ef474e4e23a4f75c6"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Deps/VanguardSwiftExtension/Package@swift-6.2.swift",
+      "bytes": 1017,
+      "sha256": "8b6a0ee6a7493c92cd570e73ebe35387225835bd397b846cbb52faf89214b32e"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Deps/VanguardSwiftExtension/Package@swift-6.3.swift",
+      "bytes": 967,
+      "sha256": "246dafa8f0db0ba062472b58f968a28fb34abb293fb305a4acead965b68f4d47"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Deps/VanguardSwiftExtension/Sources/SwiftExtension/DefaultsStore.swift",
+      "bytes": 5306,
+      "sha256": "df162cf6ac71023c6e6a9d6b290afe99ce54331d023c025d6d6fbf60005c9724"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Deps/VanguardSwiftExtension/Sources/SwiftExtension/LatinKeyboardMappings.swift",
+      "bytes": 7344,
+      "sha256": "ac5a0ce0ae786de4b6774bc054a0367e3b9ccd05e941471e5f561320538b765b"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Deps/VanguardSwiftExtension/Sources/SwiftExtension/SwiftExtension.swift",
+      "bytes": 8338,
+      "sha256": "7757499de935995562c3e8795cacfcd723d5038147207946c5d501d3af2f006b"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Deps/VanguardSwiftExtension/Sources/SwiftExtension/SwiftFoundationImpl.swift",
+      "bytes": 31853,
+      "sha256": "7f767b07bef4b53a1da089d457885a2e964306c9df50d539f57963cb04abc539"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Deps/VanguardSwiftExtension/Tests/SwiftExtensionTests/ByteLineIteratorTests.swift",
+      "bytes": 4953,
+      "sha256": "6e4c6a685936e04aae688be8c7cc754383c79d4414526ce612082611a5dcfa45"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/LICENSE",
+      "bytes": 7652,
+      "sha256": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/LICENSES/BPMFVS-CUSTOM_LGPLv3_EXCEPTION.md",
+      "bytes": 1871,
+      "sha256": "634c18625fefbc5835abc52ad6d261d182866d69a7b86a2c34fab97468792996"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/LICENSES/BPMFVS-LICENSE.txt",
+      "bytes": 1544,
+      "sha256": "80e39bd3a9c3efa2b8ce6457d8f4fcdc3f1a2d74fee2302c691df2fd28d5afac"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/LICENSES/BrailleSputnik-CUSTOM_LGPLv3_EXCEPTION.md",
+      "bytes": 1871,
+      "sha256": "634c18625fefbc5835abc52ad6d261d182866d69a7b86a2c34fab97468792996"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/LICENSES/BrailleSputnik-LICENSE.txt",
+      "bytes": 7652,
+      "sha256": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/LICENSES/Homa-CUSTOM_LGPLv3_EXCEPTION.md",
+      "bytes": 1871,
+      "sha256": "634c18625fefbc5835abc52ad6d261d182866d69a7b86a2c34fab97468792996"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/LICENSES/Homa-LICENSE.txt",
+      "bytes": 7652,
+      "sha256": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/LICENSES/LexiconAssembly-CUSTOM_LGPLv3_EXCEPTION.md",
+      "bytes": 1871,
+      "sha256": "634c18625fefbc5835abc52ad6d261d182866d69a7b86a2c34fab97468792996"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/LICENSES/LexiconAssembly-LICENSE.txt",
+      "bytes": 7652,
+      "sha256": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/LICENSES/Shared-CUSTOM_LGPLv3_EXCEPTION.md",
+      "bytes": 1871,
+      "sha256": "634c18625fefbc5835abc52ad6d261d182866d69a7b86a2c34fab97468792996"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/LICENSES/Shared-LICENSE.txt",
+      "bytes": 7652,
+      "sha256": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/LICENSES/Tekkon-CUSTOM_LGPLv3_EXCEPTION.md",
+      "bytes": 1871,
+      "sha256": "634c18625fefbc5835abc52ad6d261d182866d69a7b86a2c34fab97468792996"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/LICENSES/Tekkon-LICENSE.txt",
+      "bytes": 7652,
+      "sha256": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/LICENSES/exceptions/CUSTOM_LGPLv3_EXCEPTION.md",
+      "bytes": 1871,
+      "sha256": "634c18625fefbc5835abc52ad6d261d182866d69a7b86a2c34fab97468792996"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/LICENSES/preferred/LGPL-3.0-or-later",
+      "bytes": 7652,
+      "sha256": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/LICENSES/preferred/MulanPSL-2.0",
+      "bytes": 3793,
+      "sha256": "4d693fd2e292e524992a86fbac28a055cdd5895b4a713eecaf4623d48454645e"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Package.swift",
+      "bytes": 11876,
+      "sha256": "54e8f52bfa09768db0af7b0a75f955401b9d82a6347039d86c50de764ff6e099"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Package@swift-5.10.swift",
+      "bytes": 5553,
+      "sha256": "ef76c87b204acab7f6a3a83dba94f46edac2cc67aac45191c7c9ebe1de648f2d"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Package@swift-6.0.swift",
+      "bytes": 1395,
+      "sha256": "6b8df8b6f32ade489c515feb70e76b7efd183fcf74a63e8eb4021b43a60e779a"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Package@swift-6.1.swift",
+      "bytes": 777,
+      "sha256": "2df640d4b73cf8f767520e83b0e267782e071ddc155c118d7dc08dff7e665cb3"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Package@swift-6.2.swift",
+      "bytes": 1519,
+      "sha256": "560057617332386499d2f3ca726a7ff97145732e096c053a19c1534bf9ecd2f8"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Package@swift-6.3.swift",
+      "bytes": 924,
+      "sha256": "cecf0e1e916fcd00f26bd3f763459c2fdb0b78045872b7146419120740ba67a6"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/BPMFVS/ButKo_BPMFVS_Accessors.swift",
+      "bytes": 5089,
+      "sha256": "7f0b52b2b45e7ab7b8605b21d2cc99aa3cc471cba1f14a27d322f010dca885c9"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/BPMFVS/Resources/phonic_table_Z.txt",
+      "bytes": 414000,
+      "sha256": "1c40e5a96629e14b8ffdfb1f201c5a6c41f0b7b3e1595617c3fd299e8658baeb"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/BrailleSputnik/BrailleEnums.swift",
+      "bytes": 9572,
+      "sha256": "7954f0e131dfd5291cab1720f42ccfec9dc72ca0132c7f43e87bb07826dd256f"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/BrailleSputnik/BrailleSputnik.swift",
+      "bytes": 7047,
+      "sha256": "8564bca7a7b57ffae9603aea954251d1c717154ea0cae2df537a0b7f3421b10b"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Homa/Homa_BasicTypes/Homa_CandidatePair.swift",
+      "bytes": 2087,
+      "sha256": "a43b43a69ee6eb1eade4e20492797c3d9d4a87d5e418b3a2ffea8f9666cd4097"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Homa/Homa_BasicTypes/Homa_Config.swift",
+      "bytes": 4451,
+      "sha256": "1c166c40963152fa69668f546c6c3457f1a38d2ec30268bc8dd91e8e8a4ac792"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Homa/Homa_BasicTypes/Homa_Exception.swift",
+      "bytes": 707,
+      "sha256": "5c03f071542271f6c98e974fd7c3b1e5dbdd0e1c4542c8452840f5bfb1fd2dad"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Homa/Homa_BasicTypes/Homa_Gram.swift",
+      "bytes": 7506,
+      "sha256": "2e98deb19634e1b14130f1c127a892596316f8a81593b7e71754b949f4aac61b"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Homa/Homa_BasicTypes/Homa_GramInPath.swift",
+      "bytes": 17366,
+      "sha256": "07df66950c047d900ecffd319180d2e8e48323e16733ad30073dcb0314a6c301"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Homa/Homa_BasicTypes/Homa_Node.swift",
+      "bytes": 21576,
+      "sha256": "c86bc3c6a422adbcf9e7e8be6e3b19809594f16cfcd2686e7f35e94db999c54f"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Homa/Homa_BasicTypes/Homa_PossibleKey.swift",
+      "bytes": 3081,
+      "sha256": "0b7593cb12266c44fb3d8603ca77dc7abe7fa8366e14179a15707d5b55f12ecf"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Homa/Homa_BasicTypes/Homa_Segment.swift",
+      "bytes": 1345,
+      "sha256": "0c8a49b845584152ff791ad6995cac3ffd6af628dff8d707057bd3d5f8238e5d"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Homa/Homa_BasicTypes/Homa_TypeAliases.swift",
+      "bytes": 701,
+      "sha256": "9767aba678ba22496f29f74ec2716a94d78ffc9fc3703a5ce8b223117b530260"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Homa/Homa_MainComponents/Homa_AssembleRoute.swift",
+      "bytes": 3273,
+      "sha256": "570fbe04e67d6f52487198f3fa87d07b3570b6fa73ef8df89381c3c148af7aa7"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Homa/Homa_MainComponents/Homa_Assembler.swift",
+      "bytes": 35272,
+      "sha256": "1ea77ed2880639cbe5065ace5e4b2650df2af332c373fc46e06978443359f743"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Homa/Homa_MainComponents/Homa_CandidateAPIs_FetchAndApply.swift",
+      "bytes": 17688,
+      "sha256": "fd72a8f8e3e415ab4777e2bcdadd8620d0a4cdd76cebd1e2c3af08cf00c005c1"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Homa/Homa_MainComponents/Homa_CandidateAPIs_Revolver.swift",
+      "bytes": 14122,
+      "sha256": "fcac3551fb94e3f2d872237c52eb4cf0f695f276d2c1bd0494fed5a5a5f65243"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Homa/Homa_MainComponents/Homa_ConsolidatorAPIs.swift",
+      "bytes": 14025,
+      "sha256": "0180db3dac992830a0793215cb6b17f157aad5d6810db1e8f85630bc98c8cac2"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Homa/Homa_MainComponents/Homa_PrimaryRoute.swift",
+      "bytes": 13746,
+      "sha256": "73c1abf14ef036ef373af43d39622f0ecf879b9735725c4e3f1e29e32d46a15b"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Homa/Homa_MainComponents/Homa_SengenContextRanker.swift",
+      "bytes": 8686,
+      "sha256": "57278adca069c2af9b35b3af74ce8bf09c4159a16a3086ec1f189361754dc98d"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Homa/Homa_MainComponents/Yukiba_BaseRoute.swift",
+      "bytes": 7382,
+      "sha256": "3a903c021527744056457807a44e2e7c160651a5b565047a3e120fa0ea472810"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Homa/Homa_MainComponents/Yukiba_LocalMemoryEvidence.swift",
+      "bytes": 2233,
+      "sha256": "c672e786240634bfe3a1211a8a6dd7c25864d81faa0d1eb9ed92150a7e7cc4e0"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Homa/Homa_MainComponents/Yukiba_MemoryFragments.swift",
+      "bytes": 6339,
+      "sha256": "cbfc82bb2443f5862d4ce86d8f06791a36a9028167afc98d61be7055f35ae4f7"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Homa/Homa_Namespace.swift",
+      "bytes": 237,
+      "sha256": "cb9dce1d0570ee0c83242448ac939611e54359ceaa7dc1a74430a1f12b6afd48"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Homa/Homa_Utils/Homa_SwiftImpl.swift",
+      "bytes": 10551,
+      "sha256": "47862c29d393ca9c9327b167d1ca7ecfd3f570dfa6cf0ed3b46c9e2944ec88b9"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LXAssemblyMaterials4Tests/LXATestStringData.swift",
+      "bytes": 5255,
+      "sha256": "bd2f877f5192c3b1d8841220e5b929faa65fccd23ec9a686b57bacf5243cf5d7"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LXAssemblyMaterials4Tests/Resources/array30.cin2",
+      "bytes": 323843,
+      "sha256": "acf3096a85cb60dbf5b7351eaa73b144b7a68dd7259a77f1c7670567ae2378a9"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LXAssemblyMaterials4Tests/Resources/cassette_exact_quick.cin",
+      "bytes": 163,
+      "sha256": "e9037f70de2a0b8d3188ff2d4429b93b71d7f5b67629e820383ba0eb917e42cd"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LXAssemblyMaterials4Tests/Resources/cassette_partial_quick.cin",
+      "bytes": 157,
+      "sha256": "4b40eab2e9849cc5d04d24421370c796b38d2cac1da29a1ba6ea2a7a3d4d5ff7"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LXAssemblyMaterials4Tests/Resources/quickphrases_multi.cin",
+      "bytes": 221,
+      "sha256": "f31ad103b3fe1ae80725391c3114405c1d6e7a50ed93cb42c77763d964b0eef7"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LXAssemblyMaterials4Tests/Resources/vanguardTextMap_test.txtMap",
+      "bytes": 70027,
+      "sha256": "91e3556e698e2e994bc6059139114b4d5a37109c491fb9e78434be287dfecfb6"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LXAssemblyMaterials4Tests/Resources/wubi.cin",
+      "bytes": 401777,
+      "sha256": "c721966601a54f77d8ab91a66e6c47570ffb5da22ba749904ec2e4d0b5772fb8"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LXAssemblyMaterials4Tests/TestData.swift",
+      "bytes": 1360,
+      "sha256": "8c5d09fe1876178341b90c16c9788c13525a850091d7852e0d43e6e9fd8af98a"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/FactoryDictionary.swift",
+      "bytes": 2334,
+      "sha256": "e966323af3d89e9a04d4bcd4fb0d08fd4e63641624e35a51f2dd49410455e076"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/HomaCompatShims.swift",
+      "bytes": 2989,
+      "sha256": "b6df6ef549022555fff3b2635080f344a1cc871b327e3d03d1c8e6f81bbdb908"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/InputToken.swift",
+      "bytes": 12116,
+      "sha256": "594d12bff0a964869208089c4ed5f6085986e546a988872d50984485cb167020"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/LXConsolidator.swift",
+      "bytes": 10962,
+      "sha256": "e8493838186a6fbd705e9c7221fe5acf0c4ca1a283c64f19612a3a982ec111b9"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/LXFacade.swift",
+      "bytes": 96601,
+      "sha256": "02eeb81590ed8d8dc9e7bd76c6d6b9de6f859e9410ff6b012ee29fef89192b0e"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/LXFacade_CassetteExtension.swift",
+      "bytes": 5249,
+      "sha256": "67f1fe65aa473c3248530a2b9414d0e9b788ad7cc501dda3830014df6c71de67"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/LXFacade_DateTimeExtension.swift",
+      "bytes": 4448,
+      "sha256": "d552dbfa51bd52ad866da131bbb13a34f907d6c4ebdcf9076d7a2e4c9274dcd8"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/LXFacade_GramSupplierMounting.swift",
+      "bytes": 1896,
+      "sha256": "460c9150c5328dd227a8b63ab86eb6aff49051330f0911ef194ec2b6a5d62b4f"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/LXFacade_KanjiDescriptorAPI.swift",
+      "bytes": 6178,
+      "sha256": "9e698e6439a75500d548ee6652eec4c400920ee3d151302beef425fd968a4df1"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/LXFacade_NumPadExtension.swift",
+      "bytes": 889,
+      "sha256": "31df98b17fcd0bc6849bf92c6922a164ba393062adc487bf75943132711f2c82"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/LXFacade_POMRepresentable.swift",
+      "bytes": 3004,
+      "sha256": "81915198a6b266de55d6cc3594884fadecb67218751b493b20b5810b7dad493e"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/LXFacade_SengenMemory.swift",
+      "bytes": 26818,
+      "sha256": "c3c862a468bbf24cef3be658ff0189609203d8151d0a4ced2db95f95af4ef37b"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/LXFacade_TextMapExtension.swift",
+      "bytes": 21449,
+      "sha256": "92795197308879aa665f238b5878edd98bc1cafa553a7e590f5e6b57565d8f5e"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/LXFacade_UserDictionarySummarized.swift",
+      "bytes": 977,
+      "sha256": "9c938f0880418cd46aa8f9707a9e4f2c548be38531737e143efe6fa740e437ec"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/LXFacade_YukibaReadOnly.swift",
+      "bytes": 9469,
+      "sha256": "b59d6ef46dca645827c529b347154ce712d0ad75222d973f2e08f80482f9e1a2"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/LXGramSupplyHub.swift",
+      "bytes": 6199,
+      "sha256": "a29a16956b0dea3d3c84d5c7cbab3acf6f5a7b03615bd985ea9eed99f561b789"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/LX_GramConcatAPI.swift",
+      "bytes": 4518,
+      "sha256": "e2883e4fe0c339b47d9f89031c820e1f68141f5dfdbd4703510fb63bec7fcc5e"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/LX_TrieKitImpl.swift",
+      "bytes": 929,
+      "sha256": "f22fcf88734d92f01e02ad73bf7c803c0d4590b19692398292c3fc7320d16c02"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/LexiconGramSupplier.swift",
+      "bytes": 5952,
+      "sha256": "3e1d1186065580e6bda26036ff6b32141ac570bcf39a56b325ee42b0d39534b1"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/PhonabetCipher.swift",
+      "bytes": 2206,
+      "sha256": "3d5ecb6f9eaf4dee427f1ed5248d998b544f8c12dfb7462270b049494fe9273d"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/PinyinPhonaConverter.swift",
+      "bytes": 9546,
+      "sha256": "4e0ab3d289ecbe77f18635b458a0cbfaf85c4c5e8730bc743ea687e4ff4b13b8"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/RangeParserAPI.swift",
+      "bytes": 6615,
+      "sha256": "bf617979dbf22ba0d085bcc8dd0fed81d108db75594713f71d0c37161b9a5039"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/SengenMoeLexicon.swift",
+      "bytes": 2408,
+      "sha256": "b2a8a3da279e0397af46404433cb2a983ca9934eb99cbd9109445f4f234f62cc"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/SengenProfileLexicon.swift",
+      "bytes": 17912,
+      "sha256": "d788603814e468162a01794dc781fbbeda12934c71fe066fe6323fe9c2c9be13"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/SengenShortLongMemoryPolicy.swift",
+      "bytes": 6745,
+      "sha256": "a24c0a034a2718cc713acf3fabc9a267abf3f4985172b3114073170a2c2a62bf"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/SengenTaiwanLexicon.swift",
+      "bytes": 17450,
+      "sha256": "8770f9aad3737a44dee9dcc08112cb302e4a5b2ad931e456a1f8c293cde4f30f"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/SengenTaiwanPlaceLexicon.swift",
+      "bytes": 11768,
+      "sha256": "8f23889383066de80448447e00a8553100f67f6e2f0eacdb48b61ca7aed6f7a3"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/SengenVerifiedRareHanzi.swift",
+      "bytes": 1377,
+      "sha256": "ba099a5af0068dbfc0f0f54dfa2fa699959bb41cb1e24b088bc7cef666840cf5"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/SubLMs/LXPerceptor.swift",
+      "bytes": 49009,
+      "sha256": "930a1d109dc9566750787197aa08b0a2e9ef75657e243721ff20d44d1bb9d0a1"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/SubLMs/lxAssociates.swift",
+      "bytes": 9389,
+      "sha256": "1c1a0a78eb8d28a9e1aeb74d1e4ee7133cf7a442ba240c2e157adb2952b4d823"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/SubLMs/lxCassette.swift",
+      "bytes": 50483,
+      "sha256": "14b98db5d7a7fd124fb6e32c303a22f6b8be311cb577449409b2c5cdd34bbfb8"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/SubLMs/lxCoreEX.swift",
+      "bytes": 24771,
+      "sha256": "b4fb9d9d16bc2e4d50dff78f2c55599cbec5d9f9f48bc74063f8fea4e49817e1"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/SubLMs/lxPerceptionPersistor.swift",
+      "bytes": 23021,
+      "sha256": "1ba9d9a788892fd181fd170f0cd2a261fc16e9748928134de4c8695ae7ed39f7"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/SubLMs/lxPlainBopomofo.swift",
+      "bytes": 4386,
+      "sha256": "f36072c687865c8745a24ca5834d27979ef0a20d0506004b37212d385ed79198"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/SubLMs/lxPlainBopomofo_RawData.swift",
+      "bytes": 122544,
+      "sha256": "fc5d7bfc5952e84a195b34dc959f9fcda7de9719af0004c668c44cabfa535f42"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/SubLMs/lxReplacements.swift",
+      "bytes": 6962,
+      "sha256": "fc382d4c7a0514719154828bd5273166d112bbf5d0c70a90d6279bf0b56d6554"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/UserDataLocator.swift",
+      "bytes": 8306,
+      "sha256": "91319c24b032d832bcd6599268223f435625e6fa394726874459da37da7a309f"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LexiconAssembly/vChewingLXAssembly_Common.swift",
+      "bytes": 8422,
+      "sha256": "bfa35fb1aa655441b10f52727a827f212988ed2d7da93891d8f99851e347951a"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/Arimitsu/DualpinParser.swift",
+      "bytes": 34071,
+      "sha256": "c80fb5d8cbb02c6f5d9e6ddbb1cd60e13a605a053a2453bc508d80dd83522ffa"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/Arimitsu/DualpinTranslator.swift",
+      "bytes": 7040,
+      "sha256": "a31e4bfa94514e1f597f577ebe75b920b5d1003140405a7236f3f4cfdca88228"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/CodePointDecoder.swift",
+      "bytes": 7272,
+      "sha256": "05009e0234af2a01bd8c243e63bedadfc15898925c8da2cba6904d1cd6ace7d4"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/HomaAssemblerCompat.swift",
+      "bytes": 2314,
+      "sha256": "6cca041b2ee85d28d8b242bdbbb3eb389f8c057e60e5e4716abcb1b1ca308e0b"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/InputHandler/FuriousTypingSegmentor.swift",
+      "bytes": 4879,
+      "sha256": "5bf5c3b7fa2403b0db2867716475fa8aab5b639464878f87f54a27eb66f5ffae"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/InputHandler/InputHandler.swift",
+      "bytes": 7803,
+      "sha256": "5da3f7395ad340a91e0bb0b73aa95e806b41817f9d19884761c96b0b7fa32c15"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/InputHandler/InputHandler_CoreProtocol.swift",
+      "bytes": 86300,
+      "sha256": "aef76915e03cd11e45b0b7dca4e0c090c29ed8f5424e820cfa2e30fafe0110c9"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/InputHandler/InputHandler_DualpinConfig.swift",
+      "bytes": 10254,
+      "sha256": "dfbcad89af54ddbcd9be6fd5447adaf045741639a0253627a160d7b0b4620434"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/InputHandler/InputHandler_FuriousResegmentation.swift",
+      "bytes": 58180,
+      "sha256": "54db8e471f81abedc9ebd3fbfed75bf8e2023f500e2a30fc48e2c0f9c652c18d"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/InputHandler/InputHandler_FuriousTypingConfig.swift",
+      "bytes": 3546,
+      "sha256": "9e3e44454ab7f88a3deb1837bfd81875efe5d90cde45f06ead3ede500b6bbd92"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/InputHandler/InputHandler_HandleCandidate.swift",
+      "bytes": 16422,
+      "sha256": "a4a6d6852d0aa32008f2ee2bf16ed36be6ddb7254b784570354e86ea48258d77"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/InputHandler/InputHandler_HandleComposition.swift",
+      "bytes": 4194,
+      "sha256": "4c7815f4b4c05d980722fc6433e5b3a2826e5e004395d947ec8a1299cdceaf40"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/InputHandler/InputHandler_HandleStates.swift",
+      "bytes": 103256,
+      "sha256": "97d7767214a44490ecc8a6d4e3cf09f400dd2d5d7ca21616f2653e2e6fa8dbdd"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/InputHandler/InputHandler_MiscCommissions.swift",
+      "bytes": 5741,
+      "sha256": "8779c70b891e61df8dff81e61481b248e812a932493d7f7005da17fe4d564fed"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/InputHandler/InputHandler_MixedAlnumConfig.swift",
+      "bytes": 16713,
+      "sha256": "0c6a52d84d2033ccf2780280f867142b1e66dbd7146c39068106b72c83e227ba"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/InputHandler/InputHandler_SengenShortRecall.swift",
+      "bytes": 6366,
+      "sha256": "cf4b0b0a504b7c24a94d48daede423d3662a6f4e842988c91b97754d814b69ba"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/InputHandler/InputHandler_TriageInput.swift",
+      "bytes": 28958,
+      "sha256": "98ac70421ef46fd9c7e18382e85bbe4a2a68c666bb531c442dba77a540b88695"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/InputHandler/InputHandler_TypingMethod.swift",
+      "bytes": 2577,
+      "sha256": "087fb1e42b7b26c67ab4d394cf69c43fa5ab5620ca11f43f6a7a3d8c7f69d53e"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/InputHandler/InputHandler_TypingMode.swift",
+      "bytes": 7039,
+      "sha256": "029cf5430a83490dce39eb1a648841414bf751c01edde41290482c4a0c80c953"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/InputHandler/YukibaLocalMemoryScope.swift",
+      "bytes": 2189,
+      "sha256": "6342264f49e265cc28758f8e5e3f37913422d019c6ba22a98f05b0dcb0bb94e6"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/LibVanguardSPM.swift",
+      "bytes": 619,
+      "sha256": "2ab473a3b98ed2c1a4d0017dcba9bf004542e1c066b05f83501b3629ebb88018"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/ResourceProvision.swift",
+      "bytes": 2284,
+      "sha256": "547914ce9fa822788fa5a6c6e42db4c334a8e371366e7e5857074acbb92168f1"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/RomanNumeralConverter.swift",
+      "bytes": 3954,
+      "sha256": "d2422723eeaa111e9bfb0c72e8f40600c422f7036c63b1faf7391f4e46278ca9"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/Session/IMEState.swift",
+      "bytes": 4402,
+      "sha256": "86b09457fdd2a6470205f2c5849f5d7cbe8b3c4cacd03a243316dfab0d4f324e"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/Session/IMEStateParsed.swift",
+      "bytes": 14563,
+      "sha256": "c2f0c84afea8db4823f08f88bdd1e71f74e812027c763bb2b72404d50598444c"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/Session/InputSession.swift",
+      "bytes": 13464,
+      "sha256": "28a5806f34107b164c92b436bd9d82df8a074f8525f95cc0b9d0a3ae66af9c62"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/Session/InputSession_Delegates.swift",
+      "bytes": 21860,
+      "sha256": "3e39e3ed94eb7fb3d4de9ee54b327e8867ebbe768876ed5d61695c918a7e47f1"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/Session/InputSession_HandleDisplay.swift",
+      "bytes": 8848,
+      "sha256": "b3ae255afa5bd6a8b68d9ed0ff190b67d4a4afa8e67010f3cdb03987c3936f88"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/Session/InputSession_HandleEvent.swift",
+      "bytes": 17066,
+      "sha256": "331891327e8cc49ad1c7b3a80dc27362cd682c7c0dcb42bf4791e4432127b4bf"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/Session/InputSession_HandleStates.swift",
+      "bytes": 9873,
+      "sha256": "8978f6f2cda7cb7d49eb4ac4b3460658b62d5944fc5850e05eed8a54d80abfb3"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/Session/SengenCorpusPilot.swift",
+      "bytes": 28400,
+      "sha256": "db1a9b6999dcee023151de6b68c126e8529d26e9239558e5b322c371198ee508"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/Session/SessionClientProxy.swift",
+      "bytes": 1118,
+      "sha256": "28254b38628184a4d36ef135ee8492f510efb8defbb39c5f6ca2b68c717785c8"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/Session/SessionCoreProtocol.swift",
+      "bytes": 10232,
+      "sha256": "25fe5a333c9dad7b8e829ddf00b54f40697af6c600f825e758514cb9adb533a2"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/Session/SessionHost.swift",
+      "bytes": 8392,
+      "sha256": "05e42bce24a4c291c71aa2b095698255d4b79e643b37b77d2b98841e7fc20694"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/Session/SessionPool.swift",
+      "bytes": 4369,
+      "sha256": "eb182a2527be70b965fc7a453eaa647095557cba3f7f119cb9c08d6fcfbe310c"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/Session/SessionProtocol.swift",
+      "bytes": 20404,
+      "sha256": "7b9e121e6307046d2900300140ff820cd3e59be65e78f1052481dbc7ff48a828"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/SymbolMenuDefaultData.swift",
+      "bytes": 47410,
+      "sha256": "26108af642fb5d9e4217b5aeca3e4c9a8204220ca9d9648bd183bac33829988b"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/Typewriter/TypewriterProtocol.swift",
+      "bytes": 601,
+      "sha256": "6f3204a35f13ec896a24e048ceca45cc82c1f8675036f080e521313193786d3f"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/Typewriter/Typewriter_BPMFFullMatch.swift",
+      "bytes": 33067,
+      "sha256": "904eaa4c25d3dc8285f69d675120309f41fcf1da552f743877fa68452c758c34"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/Typewriter/Typewriter_Cassette.swift",
+      "bytes": 9993,
+      "sha256": "b30b3bf2b67f0776257c140a8bf4dbf88aa8ec95fe5217a30c6dd82c20d64d91"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/Typewriter/Typewriter_CodePoint.swift",
+      "bytes": 3029,
+      "sha256": "0412116d89ad4af2eea514c37be1c2fde792f7999ce7f7de53f9370833665fb0"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/Typewriter/Typewriter_Dualpin.swift",
+      "bytes": 14425,
+      "sha256": "fd9355cf033d1017ef3be518633f6b5272c9a17c30766e008034a8fb75d5b8f6"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/Typewriter/Typewriter_HaninSymbol.swift",
+      "bytes": 2149,
+      "sha256": "332183b720d484a4f3246462d81a1d9d3852cfb2be301985abbf686101f12ef4"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/Typewriter/Typewriter_MixedAlphanumerical.swift",
+      "bytes": 55297,
+      "sha256": "9d8cac6f47bca3067d3e6aa862014c6c34be1369861c909d8251211f9d6e9681"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/LibVanguard/Typewriter/Typewriter_RomanNumeral.swift",
+      "bytes": 2689,
+      "sha256": "c9a314b052a6ba1bc764e3430e74ddf4353da985a57987031f12944d94060ef4"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/ResourceLocator/ResourceLocator.swift",
+      "bytes": 9001,
+      "sha256": "77d84192a654d563c6e4dd7cc2cf79d1129cb383faf8711fd0fd4753024ec1ad"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Shared/CandidateNode.swift",
+      "bytes": 1640,
+      "sha256": "7cedc77c6a2a4c447168f660368ae791b43af414c781c1af5c3aeb62143bd9a8"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Shared/CandidateNode_ServiceImpl.swift",
+      "bytes": 1542,
+      "sha256": "1a82f54b6e5526150f93cc3c47531aca8e80dda36777c6744316b074522fa9bc"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Shared/CandidateTextService.swift",
+      "bytes": 6355,
+      "sha256": "3705ab2c6eed786f594e73e5a153c8164142a298871cc786ea1c6c0735cdcd0e"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Shared/ChineseConverter.swift",
+      "bytes": 3365,
+      "sha256": "d3e67809cd350aa4e2322882c64a6eae02120fa59460ea1d40deaefd6eaec4c6"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Shared/IMEApp.swift",
+      "bytes": 728,
+      "sha256": "48e3dee0a301d81827c69688bd73b65061336e3e0801d2f907ea23f56518dad5"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Shared/KBEvent.swift",
+      "bytes": 15974,
+      "sha256": "912544afbc73a17b3015b70e6f1787d5dcd5d8763e3a6b6992736b95b073129a"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Shared/KBEvent_FCITX.swift",
+      "bytes": 6807,
+      "sha256": "9a50a2365e147d95247325000686e8a8e7eaf60b3cddd26c3db5a55c8dcacf53"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Shared/PrefMgr_Core.swift",
+      "bytes": 32672,
+      "sha256": "0b1b4bbfc980b048abd27c53b221bf54a5781d54d3af72a8bf9b3b7e9811a6b3"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Shared/Protocols/CtlCandidateProtocol.swift",
+      "bytes": 3010,
+      "sha256": "b85a8afc50e4a31c82583d89ad673aa057871b87746fcd7aceb7153701acd1c9"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Shared/Protocols/IMEStateProtocolAndData.swift",
+      "bytes": 15235,
+      "sha256": "af18a7f1b6bebe829f063e3a5ed34fa202ea1d781f9fd699cc05b5eb56e9f843"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Shared/Protocols/InputSignalProtocol.swift",
+      "bytes": 7909,
+      "sha256": "601d17149d27c4b7a183f43aaadcc95444ec338ee7db565f359432b5728939f8"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Shared/Protocols/PrefMgrProtocol.swift",
+      "bytes": 7692,
+      "sha256": "25100f2dadba358b9df6db5125ca2104f1777488c0ec3849c97c95bc5f0ceb17"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Shared/Protocols/SessionUIProtocol.swift",
+      "bytes": 3006,
+      "sha256": "da1106f7a84df3cd858f73a869130c2d5646e587ccae3d5a2d62ae8469719e6e"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Shared/Protocols/SpeechNarratorProtocol.swift",
+      "bytes": 784,
+      "sha256": "672d90a72543733483e1614665f7fce691ed4870151e30b9f2e5f7de67f4aae6"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Shared/SengenEnvironmentBoundary.swift",
+      "bytes": 1338,
+      "sha256": "b9057131c555f8cfa689234d4e1d7e720925f50c03847c1b695c1b5c6ed61de0"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Shared/SengenExperimentalFeatures.swift",
+      "bytes": 575,
+      "sha256": "6e38ef1c05266b9a7fa22e5e6a803b035feb57c8962a591c6a236fd2f6625cc3"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Shared/SengenRememberedWordSettings.swift",
+      "bytes": 1973,
+      "sha256": "757c2ff3f2978d001684c7b3f3538e81d4d3c8ecf6fc09bdade0e61ce939e417"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Shared/SengenSTGPreferenceProbe.swift",
+      "bytes": 1365,
+      "sha256": "0c089675922d27b21c374285a94feeab7b23cf052de8528e3928503811f75394"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Shared/SengenSTGRuntimePermit.swift",
+      "bytes": 3194,
+      "sha256": "4ff91322bbc76b248a6119ddc8d96a30422a24a75cdd090cdb92009e9bf70d56"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Shared/SengenSTGStorage.swift",
+      "bytes": 9007,
+      "sha256": "20d2e334fd633d50d0ef65b24bb37aedf916cdbc02f586dbc7dd91f0e2ad8584"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Shared/Shared.swift",
+      "bytes": 12646,
+      "sha256": "3da4871929b0adaa1736ac125f3149ebe8edbecd8585cc804a06c026172d47e3"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Shared/UserDef/UserDef.swift",
+      "bytes": 75103,
+      "sha256": "5f0dc25014ed7783aa74c149a6986b8494a531924d8dd9264fec06a4fe9a6d11"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Shared/UserPhraseInsertable.swift",
+      "bytes": 1078,
+      "sha256": "e5b4a2aa10281f122dfba140aa3fc96d4bde5127e854fc15918d49aaf6e44954"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Tekkon/Tekkon_Constants.swift",
+      "bytes": 73009,
+      "sha256": "7a9a3a24111f9d888b5c3a41cc8565ec87a3b5995f9730c12e433c8c73368fcf"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Tekkon/Tekkon_PhonabetAutoChop.swift",
+      "bytes": 3332,
+      "sha256": "cea67b89d6f925194d279e0b55454dcd67137b9bd7c6e9613abe80c05d4bd786"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Tekkon/Tekkon_Phonabets.swift",
+      "bytes": 8208,
+      "sha256": "6c390bf218075efe455bcfbbf9eef5fd72d1174eb6c1a70b2176fb995ca5db25"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Tekkon/Tekkon_PinyinTrie.swift",
+      "bytes": 10352,
+      "sha256": "625cd47f8f6f6fb4eb170d7c7cc1410568b18f5babe906bcd7aac192af9b2e5a"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Tekkon/Tekkon_SyllableComposer.swift",
+      "bytes": 44861,
+      "sha256": "dfb9fdd6fafb5b80e5f052b2b4a5e2e07e6f711b628ad1eeef77c231986e80f6"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Tekkon/Tekkon_SyllableIndex.swift",
+      "bytes": 6573,
+      "sha256": "4ff6334112b203e9e50c37f2c6ad8ed5fa42efb30ad9bed4adbe2176b93058ac"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/Tekkon/Tekkon_Utilities.swift",
+      "bytes": 10013,
+      "sha256": "afbd5fed3390715983096fa9ab282c46e3e5d608e26161b3453368cbe19e0d71"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/TrieKit/TK_QueryBuffer.swift",
+      "bytes": 8083,
+      "sha256": "1d53eb83c252156436b7773d339cb3349b255dba210e413be3a3a6fe9c759eb5"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/TrieKit/TrieKit_PerformanceUtils.swift",
+      "bytes": 4852,
+      "sha256": "61ed041680dc585523f0c692868f747f5b6a8b9742941d6c16f86bf94a61a215"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/TrieKit/TrieProtocol.swift",
+      "bytes": 13663,
+      "sha256": "20206c78c94ea038a2dec4bf9b7b7e452e7ffded60d8dd0e89079fbd1b55aff5"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/TrieKit/TrieTextMap_Core.swift",
+      "bytes": 61878,
+      "sha256": "c1a6eb0e4094bebd2e127045d29c79b14ff3505ed7149aa3dc201a6cd62ec677"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/TrieKit/VanguardTrieIO.swift",
+      "bytes": 31754,
+      "sha256": "44a39cef226e1dc68126a22b9967c65f9ed6fba9a2c73d18347269868b47bb9e"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/TrieKit/VanguardTrie_Core.swift",
+      "bytes": 7942,
+      "sha256": "4eac70db449cdd8a5adbe23b3427cc18bbb38957cfefec69d34786f79b4167c2"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/TrieKit/VanguardTrie_Impl.swift",
+      "bytes": 2981,
+      "sha256": "f111758755282eb77697898632606e8e2503dea0099bf989bd1127e5b33f71b6"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/YukibaBaseCore/YukibaBaseDecoder.swift",
+      "bytes": 1907,
+      "sha256": "20bb4927679136c2e77c00c98940a02fb8c7e1eedc25f71d79d2e33ca964197f"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/vChewingSharedCLI/VCSharedCLI_NonUserDefI18nMap.swift",
+      "bytes": 945,
+      "sha256": "d24dc07708f19619427cd49ce2ca21a1727cf6b4f839b241e91b03bf67438147"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/vChewingSharedCLI/VCSharedCLI_UserDefImpl.swift",
+      "bytes": 5166,
+      "sha256": "dc8809222376251cc7ace89ca47896265afde2bd1556dbcaadc799fa1fcca10c"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/vChewingSharedCLI/VCSharedCLI_UserDefMetadata.swift",
+      "bytes": 15761,
+      "sha256": "a9e6220b453b40a40f3d4f30860683e78e7016d579c59ee7c3b3efd3d69792bf"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Sources/vChewingSharedCLI/VCSharedCLI_main.swift",
+      "bytes": 12777,
+      "sha256": "220fe50d3587e7247d3efed30064fbb7a69e0a3dd78ad277ebbf4c94761514e6"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/BPMFVSTests/BPMFVSTests.swift",
+      "bytes": 2327,
+      "sha256": "11bccb75f4e10c844bb7fc16a06f618a73f6133fd6a509eb19ed57a366628a82"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/BrailleSputnikTests/BrailleSputnikTests.swift",
+      "bytes": 3468,
+      "sha256": "a57482a0b0385322aa8a7b6353b006cffb340358ad70d8b99a9934e5f69adc8b"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/HomaSharedTestComponents/Homa_Impl4Tests.swift",
+      "bytes": 22472,
+      "sha256": "a584019abe6b94406e155311f5cee441d23b0d3df52229001d369abc7394cb61"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/HomaSharedTestComponents/Homa_TestData.swift",
+      "bytes": 17432,
+      "sha256": "67d3dd5560b0063e26bb597e967ad74cb4a440e6c551885e036fc79c80edf936"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/HomaTests/HomaTests_Advanced.swift",
+      "bytes": 65334,
+      "sha256": "aa51e3ae18c4b2790da9d9f8d651baac45163dfc3e6f16fdaf0f2b69711e49f4"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/HomaTests/HomaTests_Basic.swift",
+      "bytes": 20975,
+      "sha256": "bbeff11b439fd6005ef6fc34c917533d4822aa7f81348b6370a6f7860f973de2"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/HomaTests/HomaTests_CartesianBudget.swift",
+      "bytes": 4010,
+      "sha256": "557b9dbe7397b64e160d6128821e45f6864c76684b9c2aba623404d533da7ec4"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/HomaTests/HomaTests_ContextualGrams.swift",
+      "bytes": 3924,
+      "sha256": "d31822b2504bd72a02fab18c51848d39f86a918beaa50dd5843ad3ac6e9d0636"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/HomaTests/HomaTests_Heap.swift",
+      "bytes": 4985,
+      "sha256": "c6d4942d05ac2886fb6db4b3b5091bc19753fd049f7a4941e48f4ac0ad9bf0c2"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/HomaTests/HomaTests_IncomingContext.swift",
+      "bytes": 8930,
+      "sha256": "c3aa12916421e5eb9788a5d145e1629f3256b4ce39eda8bb62bab86bdad998d6"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/HomaTests/HomaTests_NodeOverrideEvaluation.swift",
+      "bytes": 2774,
+      "sha256": "061c5184670e41ff0d2128fe6826e4c81986cc5be062f42a231a209862dd31e9"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/HomaTests/HomaTests_NodeOverrideStatus.swift",
+      "bytes": 11361,
+      "sha256": "b10d3e81442283199bf55494aca7130fdc4b8dbeba6bc4cad456322c18560fc9"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/HomaTests/HomaTests_Performance.swift",
+      "bytes": 7483,
+      "sha256": "1ac808db9b115325771040f2a8e68c78baadec93d7a3630841be5c56e08bd0cb"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/HomaTests/HomaTests_PrimaryRoute.swift",
+      "bytes": 20505,
+      "sha256": "442599e357b6643196b44bafb977c722c5a370474a3277a46c7a36c0d8248376"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/HomaTests/HomaTests_Root.swift",
+      "bytes": 449,
+      "sha256": "51aa90cb4757910d2d2b0d3747d23649fa431cd4864354477fb5ec433a49f3d2"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/HomaTests/HomaTests_Trigram.swift",
+      "bytes": 2658,
+      "sha256": "f9750514fbd2fbb291445b46bd58a0d47f4de6906ef432cfc94a6bb183f6b75d"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/InputTokenTests.swift",
+      "bytes": 4805,
+      "sha256": "531499e1e8ba41ee1811bb4f1bda5d6400b9e8208d7eb5b98e72f20cf58672fc"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/LXAssociatesTests.swift",
+      "bytes": 4926,
+      "sha256": "2bf37cedef7b742bd3f2795d3fb21be694189005951c0a5d5594d92436826704"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/LXCassetteTests.swift",
+      "bytes": 8772,
+      "sha256": "7cf431f68f722dc0fa98059f0bd55b5e2f61d007a555e13059aca4fe84966f94"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/LXConsolidatorTests.swift",
+      "bytes": 10136,
+      "sha256": "4bc76b08f3e6966582409eae855f2ec944be52318d65f14c84024984286d51e5"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/LXCoreEXTests.swift",
+      "bytes": 12985,
+      "sha256": "340dd550f460e1c598e61e735ba9a2bfae40e639ced2e9b6aefa3827c527f9da"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/LXFacadeGramCacheInvalidationTests.swift",
+      "bytes": 3669,
+      "sha256": "a622e9531cc3230a792a0bde5be60444735c0fbb39aa568b425b4e59aca0f7f8"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/LXFacadeMountGramSupplierTests.swift",
+      "bytes": 6061,
+      "sha256": "679e23cffaadcaf5aec13287fb83d8973693c0b8bdec8d00825bb60265cb0836"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/LXFacadeTests.swift",
+      "bytes": 28894,
+      "sha256": "f368b3572deccafbe1adaeb3ecc75578233f3f9f2aadd3672189521b42a002ea"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/LXFacade_CNSGBEXTests.swift",
+      "bytes": 5129,
+      "sha256": "911eb6cd94aeb20ec6336416d7fd6816fb93940169fb2f75b957b70cbe4743b2"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/LXFacade_FuriousZhuyinwenTests.swift",
+      "bytes": 9521,
+      "sha256": "b78b5e8c8d901ab6475756e3665b8202412f27ca49c654e1520a05472c335823"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/LXFacade_MultigramTests.swift",
+      "bytes": 6737,
+      "sha256": "4ed373135f5261b7d048a53bc84dbf8154a11164fea7faec78fdf4a29a680f20"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/LXFacade_S8LiveSourceTests.swift",
+      "bytes": 11604,
+      "sha256": "9357931783028ac742b0c1acbf51c28b5132ff51f70ab475d591b72787289b54"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/LXFacade_SengenRareHanziTests.swift",
+      "bytes": 3364,
+      "sha256": "5666b74bbdcc111e733ea42ed0df1202369084c0141d3ccbcac35d5a0f2c9822"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/LXFacade_SengenTaiwanLexiconTests.swift",
+      "bytes": 8116,
+      "sha256": "2426c7bdf4b5c3e8c4ed25fa74c16d8473e12e048feacf6e2c3318a5c21507e4"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/LXFacade_TextMapTests.swift",
+      "bytes": 40045,
+      "sha256": "ec5bcf6c1e586bd323aa2076db6216d5188dce88a0c7a6ae96579fad8900df04"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/LXGramConcatTests.swift",
+      "bytes": 4565,
+      "sha256": "74528b55c4f15f660aa006f80f8ad3ad26a1de7e9a77d14a9bd565897ca122d0"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/LXGramSupplyHubTests.swift",
+      "bytes": 7507,
+      "sha256": "ec4f0ab4f5d7fa09e3b444598530c751b2b1c9d79fc8b7af241d7c584ea6c297"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/LXPlainBopomofoEtenDOSTests.swift",
+      "bytes": 1408,
+      "sha256": "8702deb6a1c0ea3945b5f6e5ebb38f29fee9e133412ba22b66c6b7f7719fd84f"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/LXPlainBopomofoTests.swift",
+      "bytes": 6705,
+      "sha256": "82e2dee8d88ecdb228ed520d5f7c660166d8d8b4f6221396629d357283a5f183"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/LXReplacementsTests.swift",
+      "bytes": 4053,
+      "sha256": "f0894ce7b2e727680ea40165968481f069cf43819dc8f5534e20034904bcb8cb"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/NumPadDataTests.swift",
+      "bytes": 1812,
+      "sha256": "4dea4421dc20dac2cc1f88f4aa7a855d5e904b8d6c2b12e927d10c62b4420c8f"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/POMBasicTests.swift",
+      "bytes": 10735,
+      "sha256": "07fb1fa5bda61f99cfa2cf7e90658409bb0e4ef68818026d5e13e10d521b1b62"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/POMBleacherTests.swift",
+      "bytes": 6248,
+      "sha256": "a7ca07e3f671501f5ed4191138a80cb8d5f36aebb9c902e2204c6ca6798f82f6"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/POMCodableTests.swift",
+      "bytes": 1245,
+      "sha256": "76b6b0200168efc8278d108d5a0d4c49b4fdf4a3dd07493497ef72fdda2d8e21"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/POMDecayWindowTests.swift",
+      "bytes": 3600,
+      "sha256": "b01ecbb234863addae35afa423745e7de1f3e3fc7af3884f31ec05a7dda2cdca"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/POMEncodingTests.swift",
+      "bytes": 5718,
+      "sha256": "491f0c08e43b6614fb1baf4bde0193fe57e55917786d26f3e95d261587c8cfc5"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/POMFileHandleTests.swift",
+      "bytes": 11929,
+      "sha256": "fda2c66b6fcbed17f32686542c5d24b4d41f2cae5cb49aeb2303f0c0fe3ee918"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/POMIndexedRetrievalTests.swift",
+      "bytes": 7408,
+      "sha256": "827cc1d3dcac2a42f46764f4eae22c2a037410417d77788c76be290a13037f26"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/POMJournalReplayTests.swift",
+      "bytes": 11191,
+      "sha256": "430f8170999738ba98afe7db3340ec4ab1e43676cfe0c2f963d1a6c9ffdd713d"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/POMLockDisciplineTests.swift",
+      "bytes": 5488,
+      "sha256": "0fa9aec7bec37e29a3e3129bdddac048013c98e5beda415fbf10753c8e57ebbb"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/RangeParserTests.swift",
+      "bytes": 1737,
+      "sha256": "8aba97b17dd098f837d5e5441e38956c482d0aaa6e8690da26a8d2e8a9b58585"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/SengenCandidateCoverageAuditTests.swift",
+      "bytes": 12306,
+      "sha256": "a5e2a831735ff329f081ddae7173f110253f71313911e1840d112a97bfaa7f1a"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/SengenMoeLexiconTests.swift",
+      "bytes": 2477,
+      "sha256": "41da1ab33a32cf6bf8d4049b009010f6d9f5a4793e362e21d95cfef8c86c36c0"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/SengenNativeStorageEntryTests.swift",
+      "bytes": 4493,
+      "sha256": "f565fc34caa318ae3e95ad1578a0277c0dc2638ad47592a626faca68140e8ffe"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/SengenProfileLexiconTests.swift",
+      "bytes": 18390,
+      "sha256": "75c0035fec862550f2b2e9c43c06d5ec11664f806fd10ce1f448e834004d4a7c"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/SengenShortLongMemoryTests.swift",
+      "bytes": 17176,
+      "sha256": "125ec0ef2f01887e85a7f44d68fc5391aeec719ffc3a72435688899dcaecdbbe"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/SengenTaiwanPlaceLexiconTests.swift",
+      "bytes": 6085,
+      "sha256": "e5362f8338607fe12d95db2264b12dc2291be27f78ae7292f3d34fa92f9c6c48"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/TrieJoinedTests.swift",
+      "bytes": 5303,
+      "sha256": "b3a794d8c44854fd376ed7dbfbbbb0983becc3269475196dd9f25999ef299d0f"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/UserDataLocatorSeamTests.swift",
+      "bytes": 2872,
+      "sha256": "31269a0343419d262407d6a490fe94b00a436b9f850b6c2ad665de90c8e3c080"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LexiconAssemblyTests/_HomaTestShim.swift",
+      "bytes": 444,
+      "sha256": "03c4e866dcf570e0a4324aa38fcd3b3b1195b6054c74d7d159b54cd33a304218"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/Arimitsu/ArimitsuTests_Parser.swift",
+      "bytes": 17795,
+      "sha256": "111570eea9a7dcb5371a04695135e2cb26b135cb717fa2a4fe73a860cb3bf13e"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/Arimitsu/ArimitsuTests_Translator.swift",
+      "bytes": 7196,
+      "sha256": "506a4b89921bf3d1ecc5cc20fc537db0efa09b1b31a47c72728807808e6dac1a"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/FuriousTypingSegmentorTests.swift",
+      "bytes": 7588,
+      "sha256": "f2e60fbf6816c30ef04c28b8ea09c64eac8164cbff443df725b5beacf2f76a82"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/InputHandlerTests_Basics.swift",
+      "bytes": 10715,
+      "sha256": "6d56d546aea09ab4378d1ef7514b4c7044f781197603376d03947ab515265eeb"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/InputHandlerTests_CandidateOrder.swift",
+      "bytes": 16069,
+      "sha256": "dcb43302b1ba1758bf28f38e94f8badc54732ab6dcef28b2cd065863fd3b2e27"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/InputHandlerTests_Cassette.swift",
+      "bytes": 17119,
+      "sha256": "75c3aedb204c32179ca34198d5630ded938cd85f1921277e744c6dd4d3bdb5e1"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/InputHandlerTests_Composition.swift",
+      "bytes": 44477,
+      "sha256": "2aa8ba9a8b3c0ada10a5d803c4368c9b0d3a035b8d05e426ced8f6e102698ac1"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/InputHandlerTests_Dualpin.swift",
+      "bytes": 46460,
+      "sha256": "a455e1caaac99ba124a407bdab483c506d5a15f766215b7075763b5a30beaa0c"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/InputHandlerTests_FuriousPinyin.swift",
+      "bytes": 149106,
+      "sha256": "759d7ddaef7754d02d26351685a7a2bcf55aaca6e918bea786f8d572c1377725"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/InputHandlerTests_FuriousZhuyin.swift",
+      "bytes": 122651,
+      "sha256": "a90adcb0687b1f2299b69711f18cf6f6e6d33f2fd5c6119c03920efb6f28d613"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/InputHandlerTests_InputMode.swift",
+      "bytes": 15850,
+      "sha256": "19a7ccac9101ece78a2b96ca6348201126dc07fff3dfd61991e5342685ae6481"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/InputHandlerTests_MixedAlnum.swift",
+      "bytes": 134019,
+      "sha256": "0e6127e509fa87f69fe9778030a4eb42252c74a85859ca46e09f93eb45f252af"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/InputHandlerTests_Narration.swift",
+      "bytes": 9535,
+      "sha256": "c2c27d186c43e37c637c462f7a1d90ad37040292def9ba781de5d0d2f15fcab9"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/InputHandlerTests_TypingMode.swift",
+      "bytes": 15132,
+      "sha256": "5a8490de877eaeab4f252788cfde8b4ecbc9c7854fb7e79f9212870b9fe32059"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/LibVanguardTests_Root.swift",
+      "bytes": 1959,
+      "sha256": "27fcc9ef03bea6c12d2d1f83bf72830a16077c6fec1af047a995cc0d6f3c2ea4"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/ResourceProvisionTests.swift",
+      "bytes": 3139,
+      "sha256": "047d4452f0ae8617fff74dd9d49772567e339fcabb2a78f1a6265f8c3bdf8e84"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/RomanNumeralTests.swift",
+      "bytes": 4992,
+      "sha256": "56ca24c6f7df668218dc3e806e81eba8013c1c50060248e6064079f2168ff1d1"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/SengenCandidateCursorTests.swift",
+      "bytes": 3304,
+      "sha256": "61272c29a1af60a1e89e09359844ba7279ab0f24502801dcbb0f45845bbb42ca"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/SengenCorpusPilotTests.swift",
+      "bytes": 11251,
+      "sha256": "f351c3a395461b3f680c526abae429cb2f41262b5250aa77b463158af31de68c"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/SengenExactMemoryPlanTests.swift",
+      "bytes": 3039,
+      "sha256": "6868fed87049d7b41439916368213d988c79f020d247ceb9299ef8f7e116b171"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/SengenNativeCommitTests.swift",
+      "bytes": 10706,
+      "sha256": "3c55f6679e9b993c69495f8f7a945fd7e054565c2017a7cc1362fa75551518b7"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/SengenNativeSelectionSafetyTests.swift",
+      "bytes": 4193,
+      "sha256": "ed00e87474beb68414508db88e7c21eec9db53f522d339b13f639f911ffd152a"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/SengenPunctuationTests.swift",
+      "bytes": 4924,
+      "sha256": "8c1311a7f178a9e13d9404588e268dc1203d7d9d2720b5c760ed5c2bd24c355d"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/SengenRetainedCompositionTests.swift",
+      "bytes": 14340,
+      "sha256": "9462cc6508e97f8097cb13c869a424c7db17d14de076d0ad532675eb28e69279"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/SessionPoolTests.swift",
+      "bytes": 4487,
+      "sha256": "1230d7990514b5eaaa3aaaca4437431f04140a2ce442d6cd32ab6339b49d3457"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/SessionTests_Basics.swift",
+      "bytes": 13153,
+      "sha256": "bf509706ec80b1338745f76752eda2753d584cb0fc1fc4198697147f14eb35c5"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/SessionTests_CandidateWindow.swift",
+      "bytes": 23371,
+      "sha256": "db30119cbb4d05cb4d643b69c16ad65dc5f73b03c6799cd745ed4f72f082b28c"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/SessionTests_ClientBridge.swift",
+      "bytes": 2447,
+      "sha256": "f3a642fcf4cc8320e5f19af03bc9f1be7d934fe3f45d5026cb9a52a25ec89d9c"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/SessionTests_Composition.swift",
+      "bytes": 5622,
+      "sha256": "0197b90744f20e030ea70c2058ca5a95b454e9edd9489e5d2e58d1bf610efce6"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/SessionTests_EventTriage.swift",
+      "bytes": 17455,
+      "sha256": "81fb6dd60768860848fa95904568e69c7007042bd16c7ce4ac2b38e75ec90d0a"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/SessionTests_HotKey.swift",
+      "bytes": 17769,
+      "sha256": "c4d84f9e6159315e59263512cdcde27c4702995f33104f07b227556d395bdfab"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/SessionTests_Lifecycle.swift",
+      "bytes": 21381,
+      "sha256": "35f7856671eea1a3942b2c4097eb8c0c8abb8b1b1aefd71cb559e14ea826e71e"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/SessionTests_TooltipAndMarking.swift",
+      "bytes": 16873,
+      "sha256": "17fda93f7f50b55ef8cdd0e882e826c70087ee747aaf5f2852679fd89b76a542"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/SessionTests_UserPhrase.swift",
+      "bytes": 5059,
+      "sha256": "82c70c130abf856b486a1e94da98da94baca4dbd08880f35cc354b15f5cd5449"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/SwiftExtensionPlistTests.swift",
+      "bytes": 2907,
+      "sha256": "4d7288afe09829112cc0e60e0069c84039498aa511ea50a15e1bef84a729e4c0"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/TestComponents/KBEventFixturesForTests.swift",
+      "bytes": 7605,
+      "sha256": "f1c0c6a926929a465d0ac0046dd9080fcea3dab57aafc44425b3d132bd47dae3"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/TestComponents/MockedInputHandlerAndStates.swift",
+      "bytes": 22841,
+      "sha256": "e6719d281e995577d387dc4d10ac66225ec469393d0e59528096f44ef86486e2"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/TestComponents/PortableSessionHarness.swift",
+      "bytes": 8598,
+      "sha256": "59c4ff74e9852775e35c899b29280c26cb1ebcc7d6e9f5aee9c5717b810118cb"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/TestComponents/TestEnvironment.swift",
+      "bytes": 2085,
+      "sha256": "98c62d623bc21a0c9c8a6e729e9433e26d6bb32e4369518d87ce014e27164d91"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/TestEnvironmentTests.swift",
+      "bytes": 2239,
+      "sha256": "7f75a5763947038f382a911bfe6bc9e42e1aeafbe6af846e2b52ef3f2093e454"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/LibVanguardTests/YukibaLocalMemoryScopeTests.swift",
+      "bytes": 8049,
+      "sha256": "c3bc1b77aec1ef16b636561c083d32b44647b16b06a74962f44f7fd41876d95d"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/ResourceLocatorTests/ResourceLocatorTests.swift",
+      "bytes": 5823,
+      "sha256": "d246ed086099d3ba813ab1ba9516f7a4bcbcf170339388f3974a1138edab9c2d"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/ResourceLocatorTests/Resources/ResourceLocatorFixture.txt",
+      "bytes": 109,
+      "sha256": "4adc740fedf0a87e6fecd1cf2747deeba7c0e3858559589ae616669f613d2a63"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/SharedTests/PrefMgrFuriousTypingMigrationTests.swift",
+      "bytes": 7973,
+      "sha256": "918091df29ead3b7ee437e58ef0b2d484b5c80bb3dd8bf84f2f5528f02d15abd"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/SharedTests/PrefMgrInstanceStoreTests.swift",
+      "bytes": 2511,
+      "sha256": "d9f1f7a1f6500e8c7d378614751cc2159bd5ded1201ab8a3a04b71544623c179"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/SharedTests/SengenExperimentalFeaturesTests.swift",
+      "bytes": 800,
+      "sha256": "a13a2806456e47cbff9b924808ef868fa282693cd7631578b81df329e8413b64"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/SharedTests/SengenRememberedWordSettingsTests.swift",
+      "bytes": 3851,
+      "sha256": "797e10918c46fbaedd743c724073cdd9cd975cf6fd5142c8ebb4d6dd0ca6d759"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/SharedTests/SharedTests.swift",
+      "bytes": 7572,
+      "sha256": "42e36d79c21b1365413ef3c2540438199237397b98044f7d8b28034de4f8474e"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/SharedTests/UserDefExchangeTests.swift",
+      "bytes": 13694,
+      "sha256": "7ac02c19186ea3b8b6d8aaaee42ce8b5f34e0127c9bb53beb9cef607a6a8d222"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/SharedTests/UserDefStoreSeamTests.swift",
+      "bytes": 1723,
+      "sha256": "9ff5956ca49c63f1a92a1486487e08e0152e1e475a90600859767391cb95b967"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/TekkonTests/TekkonTests_Arrangements.swift",
+      "bytes": 7913,
+      "sha256": "6b68e8235bf784d7baba9ff5d91ff7a68f0ab6dd7e13902978e390c8abf0e684"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/TekkonTests/TekkonTests_Basic.swift",
+      "bytes": 14987,
+      "sha256": "0cd9b39906521d7b00ebdcd106e00f839a117feb3bc3158532147ee98d3d645d"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/TekkonTests/TekkonTests_Performance.swift",
+      "bytes": 5318,
+      "sha256": "c89602a3e01ba150bb8958b7580b07d2c15a1b4041104f2cc474a06ab84f6361"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/TekkonTests/TekkonTests_PhonabetAutoChopPredicate.swift",
+      "bytes": 16120,
+      "sha256": "b70a45258309656a304138251622c3708aace814f53494b1feda5008350ab2f3"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/TekkonTests/TekkonTests_Pinyin.swift",
+      "bytes": 21016,
+      "sha256": "57c62f35bda9fa211a8e8e2b5c3aa7de1a8e393d2c542ff14582065c8bcb50c6"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/TekkonTests/TekkonTests_SequentialValidation.swift",
+      "bytes": 10609,
+      "sha256": "c695c6216ccaaec7b8ecac3417efc7a153ab5bf6616adbc8974cc1c2adadd818"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/TekkonTests/TekkonTests_SyllableIndex.swift",
+      "bytes": 10460,
+      "sha256": "2fbe9e4d88cc52c93e3d5e1769d9786f7bd6602d44b54677119a059b65f69738"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/TekkonTests/TekkonTests_Utilities.swift",
+      "bytes": 4384,
+      "sha256": "b1bf51a073d428c2a348d32f14c404f6dea9a306791ee99d2171c4d6957ee754"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/TekkonTests/TestAssets_Tekkon/Tekkon_TestData.swift",
+      "bytes": 45596,
+      "sha256": "871433cfadfd6a36b1458593ece4384e634e1382cfe8ce1bf3a0ec965a60bcf1"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/TrieKitTests/TrieKit_ChoppedASCIIQueryTests.swift",
+      "bytes": 2882,
+      "sha256": "eb5e9d17652aaf8497f83748ae317564fadab7ced9bcdb6de5d9841bc7058a08"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/TrieKitTests/TrieKit_Impl4Tests.swift",
+      "bytes": 1878,
+      "sha256": "91b1b1c9b0cf14a9d3f8c6c82c711d621601d74a1a6f93e420ec84fd43c855d2"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/TrieKitTests/TrieKit_TestData.swift",
+      "bytes": 5174,
+      "sha256": "4dd68c4e21bc617adb5283cd23b07616655ebeae688a3bdaabb7d90bd90ea8e6"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/TrieKitTests/TrieKit_Tests.swift",
+      "bytes": 12285,
+      "sha256": "fe3663839d39f793cc81f7ee1e36e1557faf28617db4f23d5c7491b6cc4aa2fa"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/Tests/TrieKitTests/TrieKit_TextMapTests.swift",
+      "bytes": 26371,
+      "sha256": "4cc664e1542c86abf3f484262a020afd7f03810edde60b89a2ec740805fff3b0"
+    },
+    {
+      "path": "Packages/vChewing_OSNeutral_LibVanguard/makefile",
+      "bytes": 9489,
+      "sha256": "a6488691736e610aeba0ae989320bf7d426a499c3c2ebc31e1c08fd242894d35"
+    },
+    {
+      "path": "Packages/vChewing_OtherIMEDataReader/.clang-format",
+      "bytes": 5447,
+      "sha256": "65e23d7c6322dd0987cb12c10453d0acc31f2a63b9e9875433b290c3962d7b18"
+    },
+    {
+      "path": "Packages/vChewing_OtherIMEDataReader/.gitignore",
+      "bytes": 159,
+      "sha256": "835a922c21f2f2c481698793aec2bbcb1f9723889b93f1928be851af9ec2e6f7"
+    },
+    {
+      "path": "Packages/vChewing_OtherIMEDataReader/Package.swift",
+      "bytes": 1026,
+      "sha256": "495a19090b6ac5da79eee907d7f726ebba4e97b6946810764639a1cd37b8676c"
+    },
+    {
+      "path": "Packages/vChewing_OtherIMEDataReader/Package@swift-5.10.swift",
+      "bytes": 2217,
+      "sha256": "811fded94042b2698148b83e57b7f84a2b71aff6983180449cc6fa6ca3586ec3"
+    },
+    {
+      "path": "Packages/vChewing_OtherIMEDataReader/Package@swift-6.0.swift",
+      "bytes": 1267,
+      "sha256": "471ff7906f1fd84e83a6f77325b5985ff8c28ddfef4b1d75e46c3cd59f46676e"
+    },
+    {
+      "path": "Packages/vChewing_OtherIMEDataReader/Package@swift-6.1.swift",
+      "bytes": 699,
+      "sha256": "bbe6b37f88198a1f1eb2fb83b004f993eab129815f87f4a2102fdec50596805d"
+    },
+    {
+      "path": "Packages/vChewing_OtherIMEDataReader/Package@swift-6.2.swift",
+      "bytes": 1607,
+      "sha256": "898ecebb0b189f7d0a477823b9767c623143f198bab1dc97b6a38ae9620096d7"
+    },
+    {
+      "path": "Packages/vChewing_OtherIMEDataReader/Package@swift-6.3.swift",
+      "bytes": 957,
+      "sha256": "7cc0e076b1ac1f7241a27091c6fae096f05e7cbfed97a65800bc753f6e420751"
+    },
+    {
+      "path": "Packages/vChewing_OtherIMEDataReader/README.MD",
+      "bytes": 653,
+      "sha256": "11473621f16ff066b0ab22eec02a9566024b8bbdc51d8d8d39f7fded915f1065"
+    },
+    {
+      "path": "Packages/vChewing_OtherIMEDataReader/Sources/KeyKeyUserDBKit/KeyKeyGram.swift",
+      "bytes": 5636,
+      "sha256": "951c32588d0f54f895da7dc1942bca2bd0dc71bf1f61c469cb57360ea73b9e7e"
+    },
+    {
+      "path": "Packages/vChewing_OtherIMEDataReader/Sources/KeyKeyUserDBKit/KeyKeyUserDBKit.swift",
+      "bytes": 1426,
+      "sha256": "021a3c95d61dfd3e09d2b93cc93e66f0f489bf46d8451af644a252f67c020606"
+    },
+    {
+      "path": "Packages/vChewing_OtherIMEDataReader/Sources/KeyKeyUserDBKit/PhonaSet.swift",
+      "bytes": 10942,
+      "sha256": "19e557730080d03e6c7b95450ee979bde435d696d239167ef373fce3c13f0534"
+    },
+    {
+      "path": "Packages/vChewing_OtherIMEDataReader/Sources/KeyKeyUserDBKit/SEEDecryptor.swift",
+      "bytes": 8161,
+      "sha256": "e27713774d99e81312dd671f27afe4d0b9b0b0c8a4ff91c3609300d92bc375bc"
+    },
+    {
+      "path": "Packages/vChewing_OtherIMEDataReader/Sources/KeyKeyUserDBKit/UserDatabase4KeyKey.swift",
+      "bytes": 21858,
+      "sha256": "6c8d6d0c07dc4df810e651d44d985e074e4adff06b8c8441a219f3c1dc270052"
+    },
+    {
+      "path": "Packages/vChewing_OtherIMEDataReader/Sources/KeyKeyUserDBKit/UserPhraseDataSource.swift",
+      "bytes": 1943,
+      "sha256": "09c2cc11f6c8d66e175642e3e4bd5d609bbc11d389e12356649e96feef5f5826"
+    },
+    {
+      "path": "Packages/vChewing_OtherIMEDataReader/Sources/KeyKeyUserDBKit/UserPhraseTextFileObj.swift",
+      "bytes": 14844,
+      "sha256": "30261fcb47c1a61fbd8f2d116add5a3e164e05ac71edf19018f9c97df788aeb9"
+    },
+    {
+      "path": "Packages/vChewing_OtherIMEDataReader/Sources/OtherIMEDataReader/KimoDataReader.swift",
+      "bytes": 2379,
+      "sha256": "878ade61ca040fbfa8e3f43cb2c5689fb1aa43bf0fea3410cd3df3f997d6ffa4"
+    },
+    {
+      "path": "Packages/vChewing_OtherIMEDataReader/Sources/OtherIMEDataReader/OIDR_Shared.swift",
+      "bytes": 1243,
+      "sha256": "7fc77003e9f5949646fb2954060d23f076a038c4cea0296e55ea3abfe161e4b4"
+    },
+    {
+      "path": "Packages/vChewing_OtherIMEDataReader/Tests/KeyKeyUserDBKitTests/KeyKeyUserDBKitTests.swift",
+      "bytes": 10863,
+      "sha256": "4658f847227161d5db399bd57f2c78d016736351431af5221053b17f9eea975c"
+    },
+    {
+      "path": "Packages/vChewing_OtherIMEDataReader/format.sh",
+      "bytes": 399,
+      "sha256": "c1e57db15737154de83073b760fb5a27d8ff5f9f4f407b5f8a34ab529ec9ac98"
+    },
+    {
+      "path": "Packages/vChewing_OtherIMEDataReader/makefile",
+      "bytes": 2808,
+      "sha256": "15a95c4cd79b0f484191e019008566c5f59e4a93be10edddcdc0c532c4a8b653"
+    },
+    {
+      "path": "Packages/vChewing_PopupCompositionBuffer/.gitignore",
+      "bytes": 165,
+      "sha256": "4b958e2b4dd57319aadef2551153c74b9cb5ffe9f89d6e3e491122a94913f016"
+    },
+    {
+      "path": "Packages/vChewing_PopupCompositionBuffer/Package.swift",
+      "bytes": 643,
+      "sha256": "b2f5f9fe806cdbaf8e57312fe4c39cea7b2d0ecd9159e5b042244ce72ee19d21"
+    },
+    {
+      "path": "Packages/vChewing_PopupCompositionBuffer/Package@swift-5.10.swift",
+      "bytes": 2195,
+      "sha256": "c04141136f60896a0e35abce629e61d70171ba97a1b6d67585f23a20643e4095"
+    },
+    {
+      "path": "Packages/vChewing_PopupCompositionBuffer/Package@swift-6.0.swift",
+      "bytes": 1271,
+      "sha256": "b6a77b715fb3e6e8400624a74a1908cef30fa92a44b5e9b979d0bd30f9c9ad11"
+    },
+    {
+      "path": "Packages/vChewing_PopupCompositionBuffer/Package@swift-6.1.swift",
+      "bytes": 703,
+      "sha256": "8cf77c86e0af166fbfb4cc1771eb488583992a330116dd44b7fefb63e9ee848b"
+    },
+    {
+      "path": "Packages/vChewing_PopupCompositionBuffer/Package@swift-6.2.swift",
+      "bytes": 1611,
+      "sha256": "749eb330dbdba7082cf12c337b8c049f32305d6d32f8ec32b3fb6fb6264599ad"
+    },
+    {
+      "path": "Packages/vChewing_PopupCompositionBuffer/Package@swift-6.3.swift",
+      "bytes": 961,
+      "sha256": "1fda3c710e5845117ce785fead6c738046ce7cd10161f5ac7776810da102d3d6"
+    },
+    {
+      "path": "Packages/vChewing_PopupCompositionBuffer/Sources/PopupCompositionBuffer/PopupCompositionBuffer.swift",
+      "bytes": 23713,
+      "sha256": "15d647c501e3f825d12fc17a61f963a1eb6f8e6c20732524ef31679b73e507ec"
+    },
+    {
+      "path": "Packages/vChewing_PopupCompositionBuffer/makefile",
+      "bytes": 2808,
+      "sha256": "15a95c4cd79b0f484191e019008566c5f59e4a93be10edddcdc0c532c4a8b653"
+    },
+    {
+      "path": "Packages/vChewing_Shared_DarwinImpl/.gitignore",
+      "bytes": 159,
+      "sha256": "835a922c21f2f2c481698793aec2bbcb1f9723889b93f1928be851af9ec2e6f7"
+    },
+    {
+      "path": "Packages/vChewing_Shared_DarwinImpl/Package.swift",
+      "bytes": 1315,
+      "sha256": "d40ee60ecbe145c2d65a534b3a16543dc3b921b3fe2332a5db1787df9c9f9663"
+    },
+    {
+      "path": "Packages/vChewing_Shared_DarwinImpl/Package@swift-5.10.swift",
+      "bytes": 2437,
+      "sha256": "9200eac298121d91f280276da83083c709b61b3c0bacd2cc2e1b2d8140a3d228"
+    },
+    {
+      "path": "Packages/vChewing_Shared_DarwinImpl/Package@swift-6.0.swift",
+      "bytes": 1266,
+      "sha256": "eada958a14d233df0eb7c221969072357b0239a32b4f66b3c24cc8d778edb9df"
+    },
+    {
+      "path": "Packages/vChewing_Shared_DarwinImpl/Package@swift-6.1.swift",
+      "bytes": 698,
+      "sha256": "2ba208dc52de3221987876cae7f8118afb8acf4831d2ad2987185340226e69b5"
+    },
+    {
+      "path": "Packages/vChewing_Shared_DarwinImpl/Package@swift-6.2.swift",
+      "bytes": 1606,
+      "sha256": "57ce6c63ab4b8bc1d561e0d2b0811afe79e05c2ac32bac0e8b7dfc5ee920fbb5"
+    },
+    {
+      "path": "Packages/vChewing_Shared_DarwinImpl/Package@swift-6.3.swift",
+      "bytes": 956,
+      "sha256": "047d0189a76d8e6db25ed754eac006a4a00d7d24ccc2b7346eeed2b5dfc12c5b"
+    },
+    {
+      "path": "Packages/vChewing_Shared_DarwinImpl/Sources/Shared_DarwinImpl/Broadcaster.swift",
+      "bytes": 1467,
+      "sha256": "21126e102cea4a95cfe7d5eb7987a7f13bc9392c2e7192ea7cc9dc0b0f23c923"
+    },
+    {
+      "path": "Packages/vChewing_Shared_DarwinImpl/Sources/Shared_DarwinImpl/Dualpin/DualpinSchemaStore.swift",
+      "bytes": 12656,
+      "sha256": "c684f4149c6245e5bb8bb474315e60bbc31cd81241a2bf37037aedb81a67fbfb"
+    },
+    {
+      "path": "Packages/vChewing_Shared_DarwinImpl/Sources/Shared_DarwinImpl/FileOpenMethod.swift",
+      "bytes": 2603,
+      "sha256": "1385bf96cf40dd77bfbec1f4a6d9b832ad1d2be1c6ad555936fb472b98b5fa61"
+    },
+    {
+      "path": "Packages/vChewing_Shared_DarwinImpl/Sources/Shared_DarwinImpl/IMEApp_DarwinImpl.swift",
+      "bytes": 2435,
+      "sha256": "d22a7e4d02bfd09aa786a64148f420d3c2523dd9bf019c52430b66b7e7e93191"
+    },
+    {
+      "path": "Packages/vChewing_Shared_DarwinImpl/Sources/Shared_DarwinImpl/IMKUtilsImpl.swift",
+      "bytes": 563,
+      "sha256": "8b6fd79b2a5c7884ffea197215c6965aadc4cc793a8ea14775167ebcaf0b36d5"
+    },
+    {
+      "path": "Packages/vChewing_Shared_DarwinImpl/Sources/Shared_DarwinImpl/NSEventImpl.swift",
+      "bytes": 5208,
+      "sha256": "b3937c7321fd3619b3ed09bf4671f4318afdbfa7d04f2d28a0c1922243fb51a5"
+    },
+    {
+      "path": "Packages/vChewing_Shared_DarwinImpl/Sources/Shared_DarwinImpl/NSEventImpl_Shared.swift",
+      "bytes": 2761,
+      "sha256": "f8b0577c5986a6e18072aa2d630e5c9aea3c761b63adcd15b6bb91a966e7ca06"
+    },
+    {
+      "path": "Packages/vChewing_Shared_DarwinImpl/Sources/Shared_DarwinImpl/OSVersionComparer.swift",
+      "bytes": 1053,
+      "sha256": "485fa77c233a4c5bcc22519aec2df7c0dd825f5d543eb7d5782dc843bd26a07b"
+    },
+    {
+      "path": "Packages/vChewing_Shared_DarwinImpl/Sources/Shared_DarwinImpl/PEReloadEventObserver.swift",
+      "bytes": 1331,
+      "sha256": "39b70c62d8d20eb1d2ec10e2f99e666abf6c5b4d5b26bd90359373326e686463"
+    },
+    {
+      "path": "Packages/vChewing_Shared_DarwinImpl/Sources/Shared_DarwinImpl/PrefMgr_Singleton.swift",
+      "bytes": 2465,
+      "sha256": "358aeb772675348c0179786d86992caf1549df988193226649313447a8ac6451"
+    },
+    {
+      "path": "Packages/vChewing_Shared_DarwinImpl/Sources/Shared_DarwinImpl/PrefMgr_Utilities.swift",
+      "bytes": 6903,
+      "sha256": "ce88ece0a6ab2fbb1f1175d955372fdfaf9b363dab742a77a116c6407ef8087a"
+    },
+    {
+      "path": "Packages/vChewing_Shared_DarwinImpl/Sources/Shared_DarwinImpl/Shared_DarwinImpl.swift",
+      "bytes": 289,
+      "sha256": "c859b566dd16d2f1a3e33951d96e09f54094ef49ae701eb2b50b9dec8598866b"
+    },
+    {
+      "path": "Packages/vChewing_Shared_DarwinImpl/Sources/Shared_DarwinImpl/SpeechSputnik.swift",
+      "bytes": 3090,
+      "sha256": "bebd1562eb1e7a99f6b8a72733dcd173d403cf2fb61aac456fc95a38ab0a3dd6"
+    },
+    {
+      "path": "Packages/vChewing_Shared_DarwinImpl/Sources/Shared_DarwinImpl/UserDefImpl/UserDefRenderable.swift",
+      "bytes": 3819,
+      "sha256": "6c262ac4bd3541ca825ecf75177d0005c06c1ec634852679845caf33b21cce37"
+    },
+    {
+      "path": "Packages/vChewing_Shared_DarwinImpl/Sources/Shared_DarwinImpl/UserDefImpl/UserDefRenderableCocoa.swift",
+      "bytes": 11083,
+      "sha256": "3f7a57350bcdb8a0d16a67c87595dee932c314dd08ca9510e1af6d82852007b7"
+    },
+    {
+      "path": "Packages/vChewing_Shared_DarwinImpl/Tests/Shared_DarwinImplTests/DualpinSchemaImportTests.swift",
+      "bytes": 7693,
+      "sha256": "8b6c26a1d192f26a0763de25016a4a4aa6e78537700a2a4b60810b2ec606cdd5"
+    },
+    {
+      "path": "Packages/vChewing_Shared_DarwinImpl/Tests/Shared_DarwinImplTests/DualpinSchemaSerializationTests.swift",
+      "bytes": 5303,
+      "sha256": "1fb230494108357af054a3f343eaed6165c9e7ea158b48bbe5a4ade68be3798e"
+    },
+    {
+      "path": "Packages/vChewing_Shared_DarwinImpl/Tests/Shared_DarwinImplTests/PrefMgrReconciliationTests.swift",
+      "bytes": 3412,
+      "sha256": "ce28442b5bca6d543da53c9eb5cec428672753d271942d3d7d7a3fe322b0a977"
+    },
+    {
+      "path": "Packages/vChewing_Shared_DarwinImpl/Tests/Shared_DarwinImplTests/Shared_DarwinImplTests.swift",
+      "bytes": 451,
+      "sha256": "9344edaff2af3c820674f01b24038da2f0caec1943b13d5dd3621838643d35cf"
+    },
+    {
+      "path": "Packages/vChewing_Shared_DarwinImpl/makefile",
+      "bytes": 2808,
+      "sha256": "15a95c4cd79b0f484191e019008566c5f59e4a93be10edddcdc0c532c4a8b653"
+    },
+    {
+      "path": "Packages/vChewing_TooltipUI/.gitignore",
+      "bytes": 165,
+      "sha256": "4b958e2b4dd57319aadef2551153c74b9cb5ffe9f89d6e3e491122a94913f016"
+    },
+    {
+      "path": "Packages/vChewing_TooltipUI/Package.swift",
+      "bytes": 591,
+      "sha256": "9d76bc9648a3a4afdb94a84518eafaeeafe37e348bc2b64d05862c1c5ef9f568"
+    },
+    {
+      "path": "Packages/vChewing_TooltipUI/Package@swift-5.10.swift",
+      "bytes": 2143,
+      "sha256": "d64e0f53c179a2365ed4014b12e3a744fca7e309a0d8d3edf12ca0041e3c4411"
+    },
+    {
+      "path": "Packages/vChewing_TooltipUI/Package@swift-6.0.swift",
+      "bytes": 1258,
+      "sha256": "9b807bd0687107f04643a198f3325752b77da80e622237375bf00b0f5325dd43"
+    },
+    {
+      "path": "Packages/vChewing_TooltipUI/Package@swift-6.1.swift",
+      "bytes": 690,
+      "sha256": "ff1a2addf0576a461753690ca9cedfc8e41a689fd4361241fd4790b7299e1a16"
+    },
+    {
+      "path": "Packages/vChewing_TooltipUI/Package@swift-6.2.swift",
+      "bytes": 1598,
+      "sha256": "07300bf8804c0dbcce09e9ed1169183027990ef1bab875e8cf74cbe1f9e8c0ed"
+    },
+    {
+      "path": "Packages/vChewing_TooltipUI/Package@swift-6.3.swift",
+      "bytes": 948,
+      "sha256": "5178a6c85bd975a5ed9e93f79899359035b54562871abb44c33d1132b46af0cf"
+    },
+    {
+      "path": "Packages/vChewing_TooltipUI/Sources/TooltipUI/StatusUI.swift",
+      "bytes": 872,
+      "sha256": "68756ba46282e2351c1c3dec895a749e2ea04e488ac3efb9de74cd280bbf2e42"
+    },
+    {
+      "path": "Packages/vChewing_TooltipUI/Sources/TooltipUI/TooltipUI.swift",
+      "bytes": 20655,
+      "sha256": "77343abf8d6f6a0ee52b02d37ea07251238d450ed870a4c86743806e89d988c4"
+    },
+    {
+      "path": "Packages/vChewing_TooltipUI/makefile",
+      "bytes": 2808,
+      "sha256": "15a95c4cd79b0f484191e019008566c5f59e4a93be10edddcdc0c532c4a8b653"
+    },
+    {
+      "path": "Packages/vChewing_Uninstaller/.gitignore",
+      "bytes": 165,
+      "sha256": "4b958e2b4dd57319aadef2551153c74b9cb5ffe9f89d6e3e491122a94913f016"
+    },
+    {
+      "path": "Packages/vChewing_Uninstaller/Package.swift",
+      "bytes": 593,
+      "sha256": "2c557569e93cb705c83e7915210e9e4fbc294c295109eb013f7faf0120e152d1"
+    },
+    {
+      "path": "Packages/vChewing_Uninstaller/Package@swift-5.10.swift",
+      "bytes": 2145,
+      "sha256": "5c8f946ea0a3550a37bf480bb8bf2fc80ae85054f597dbd922643d7e7bd7631d"
+    },
+    {
+      "path": "Packages/vChewing_Uninstaller/Package@swift-6.0.swift",
+      "bytes": 1260,
+      "sha256": "4b8b0c7f738f5c894d97e150453a69b28dbc4b21aa9892f731180101d7e3d73a"
+    },
+    {
+      "path": "Packages/vChewing_Uninstaller/Package@swift-6.1.swift",
+      "bytes": 692,
+      "sha256": "f7758db61e83fd59848143111bd45f02e22835ce02b59bfd1abd8e289e6ff683"
+    },
+    {
+      "path": "Packages/vChewing_Uninstaller/Package@swift-6.2.swift",
+      "bytes": 1600,
+      "sha256": "1778db95384977676faeceb71e50062fd9ac73ac2fc1672307aa208066236c31"
+    },
+    {
+      "path": "Packages/vChewing_Uninstaller/Package@swift-6.3.swift",
+      "bytes": 950,
+      "sha256": "b19b3adf461a08601d67ca10036a79d5aa3da92aa51bec7d91fd41b89c774731"
+    },
+    {
+      "path": "Packages/vChewing_Uninstaller/Sources/Uninstaller/Uninstaller.swift",
+      "bytes": 5682,
+      "sha256": "e77030465f07793a250849e79c918113c7085a95fe8a26d154d60f741f0f7a79"
+    },
+    {
+      "path": "Packages/vChewing_Uninstaller/makefile",
+      "bytes": 2808,
+      "sha256": "15a95c4cd79b0f484191e019008566c5f59e4a93be10edddcdc0c532c4a8b653"
+    },
+    {
+      "path": "Plugins/BundleApps/plugin.swift",
+      "bytes": 29860,
+      "sha256": "edfe742576e7b3c033efb8c497f96a15f641df880f1eafb9e49ad1f48972e7f8"
+    },
+    {
+      "path": "README.en.md",
+      "bytes": 1052,
+      "sha256": "531cd5c4dda604c9a56a11e15c335e33ae1f257dfedde8863fdc400fc1385ae6"
+    },
+    {
+      "path": "README.zh-Hant.md",
+      "bytes": 1104,
+      "sha256": "0d9f51697ca170ea15487cdaf9d4b2f7c319951bcf73e5aa8240f649b115ae7e"
+    },
+    {
+      "path": "Release-Version.plist",
+      "bytes": 300,
+      "sha256": "6d07677d0b4360ed3123b7b166de5661b0f0d17f88598d333c80556c93d32a21"
+    },
+    {
+      "path": "SENGEN-RELEASE-NOTICES.txt",
+      "bytes": 7132,
+      "sha256": "e735718e97f02dc7c0bd169d8c4ad5ded9466e853e28a4fdf75bc88a5bb422cf"
+    },
+    {
+      "path": "Scripts/Resources/SengenPkgConclusion.html",
+      "bytes": 756,
+      "sha256": "6853229ad8addabf5ab267b04622f3e05238356165a8af101ec278c4e8d85b7b"
+    },
+    {
+      "path": "Scripts/Resources/SengenPkgDistribution.xml",
+      "bytes": 675,
+      "sha256": "215ce1281500517d41dbda7578def6c7f6e7c87703cc4b31e0e0989f7c05278c"
+    },
+    {
+      "path": "Scripts/Resources/SengenPkgPostinstall.sh",
+      "bytes": 2775,
+      "sha256": "62e0be9c78e36f1aa9f4b639271c03fa29b18cd02140d9b59eda786d3ab57d8c"
+    },
+    {
+      "path": "Scripts/Resources/SengenSetupBackground.webp",
+      "bytes": 193166,
+      "sha256": "e2f7b95fc2b117504a0f745b3349ffc3ae5f85b2c2e77baa3bdec29bd47793fd"
+    },
+    {
+      "path": "Scripts/Resources/SengenUninstallGuide-zh-Hant.txt",
+      "bytes": 2151,
+      "sha256": "97061e83e2cfa521c041a20937c8fc3da30a81a1c0aff14eaf86f544bc6e8aa6"
+    },
+    {
+      "path": "Scripts/SengenInstaller.swift",
+      "bytes": 31641,
+      "sha256": "56c2c2e8b3190f237b566e9ea95620ddf1ca6086fa25332fea335d9905300188"
+    },
+    {
+      "path": "Scripts/SengenSetupDataCleanup.swift",
+      "bytes": 18436,
+      "sha256": "6b1e8a8105748cf10e305fdce8949e4d475b75bb38365e859cef0e22b1b60981"
+    },
+    {
+      "path": "Scripts/SengenSetupPresentation.swift",
+      "bytes": 20557,
+      "sha256": "1007b11b806c7a80f6faf8ed55f025e7a8522157adcfe1492a3e9bf8961ba7a4"
+    },
+    {
+      "path": "Scripts/SengenSetupVersion.swift",
+      "bytes": 2856,
+      "sha256": "5c4d9eca5245569d10f7b1590015a2c82cd90d37676939c0568078c54ce50429"
+    },
+    {
+      "path": "Scripts/SengenUninstaller.swift",
+      "bytes": 16200,
+      "sha256": "6a41e754cff4731a93f2f54a212ed9adb5ddd7ce582f5128711116399795a564"
+    },
+    {
+      "path": "Scripts/build-moe-lexicon.py",
+      "bytes": 7435,
+      "sha256": "f7c8cf00ce15b3deebd7fac4a1f4c8bfbd3e8aa1731874247145b770e322ba4a"
+    },
+    {
+      "path": "Scripts/build-sengen-local.sh",
+      "bytes": 21178,
+      "sha256": "4bbd7a2f17c3c4eefba4aaee6502a63615c116b49f64a3da0716dc8e26fde1fc"
+    },
+    {
+      "path": "Scripts/build-sengen-s8-trial.sh",
+      "bytes": 6676,
+      "sha256": "840cd1eaf8f96231d3c8cb3db91a90f6cbeafff27e86db35cb1af8ec3fe251c2"
+    },
+    {
+      "path": "Scripts/check-sengen-version.py",
+      "bytes": 2703,
+      "sha256": "15c719bdbeab8d4a6f7bdc340e4a1f9ee2f3481ac36990fc112ca40e6b858762"
+    },
+    {
+      "path": "Scripts/ensure-lexicon-assets.sh",
+      "bytes": 3733,
+      "sha256": "30adcaacb882bcabd312a3cba21efe772f23e8cc6431fcc785dfbdd499fd5baf"
+    },
+    {
+      "path": "Scripts/ensure-moe-assets.sh",
+      "bytes": 1228,
+      "sha256": "46b3c1b9d97bc0ed9b8cc1791799833aa1eaac90f0e43b79e7cffe4fd9e4f178"
+    },
+    {
+      "path": "Scripts/import-sengen-brand-assets.py",
+      "bytes": 3446,
+      "sha256": "f4c314f4d887d62125c36be3682f803e75dd8aee03ba6972348d616aa66b940c"
+    },
+    {
+      "path": "Scripts/prepare-sengen-dock-icon.py",
+      "bytes": 1099,
+      "sha256": "557cc0dd32be876ad0b53874e16e789934960a4a9ea12ede006ddd79010f35c6"
+    },
+    {
+      "path": "Scripts/sengen-check-functional-textmap.py",
+      "bytes": 4651,
+      "sha256": "51b7fa141e6b22def44ea17cfdc9091ca78fe5b40dd6fa2bf06c6ccab0119eff"
+    },
+    {
+      "path": "Scripts/sengen-rc2-textmap.py",
+      "bytes": 3345,
+      "sha256": "1a6d895cda1f4e8f3681711b890e1cb3cb70590e6c819dc89b667da120e143f1"
+    },
+    {
+      "path": "Scripts/tests/test_sengen_product_build_entry.py",
+      "bytes": 14580,
+      "sha256": "c248c363241620aab1372620a6d936537a8fa063ab591170943d893110cfe496"
+    },
+    {
+      "path": "Scripts/tests/test_sengen_rc5_setup.py",
+      "bytes": 8881,
+      "sha256": "025d025014b1830b04b6d4d766395beb7dd77e04a47c46c7dbc6a948ade753df"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Modules/main.swift",
+      "bytes": 387,
+      "sha256": "4b4e8bde20e0028d73eb1cd2906eb700edc00ff5bfca09c9385875b04d429519"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/Base.lproj/InfoPlist.strings",
+      "bytes": 4037,
+      "sha256": "3e71e29cdf221216732ec9690ff967d73d8ada0d595da24a285a3de6c1339721"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/Images.xcassets/AppIcon.appiconset/Contents.json",
+      "bytes": 1382,
+      "sha256": "46f57175e7ee6214e2499db2dae434d61a03d1d274d5d5b31cd384e779a9f476"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/Images.xcassets/AppIcon.appiconset/icon_1024.png",
+      "bytes": 1110436,
+      "sha256": "172820bf09fbe7b73fe711f9b3484b332029e909b6a997fe5313956ee0eeb226"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/Images.xcassets/AppIcon.appiconset/icon_128.png",
+      "bytes": 22310,
+      "sha256": "6043727a945456912bc20fb0215521dce431d1bee11acd7ee0aeba27906ef1ec"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/Images.xcassets/AppIcon.appiconset/icon_16.png",
+      "bytes": 826,
+      "sha256": "a576d15e27ebf25ef55573d861e80ffac49703a209099b2f798f9406a90b5c81"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/Images.xcassets/AppIcon.appiconset/icon_256.png",
+      "bytes": 73839,
+      "sha256": "1ca76289d03bb4fc3cb7db2e90d8b0201a52d2ec6b0484198654070aef237969"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/Images.xcassets/AppIcon.appiconset/icon_32.png",
+      "bytes": 2316,
+      "sha256": "b1985b1a308bbcf9a036539586028f76cb730b4a9b004450dae04d4c21ee6d6a"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/Images.xcassets/AppIcon.appiconset/icon_512.png",
+      "bytes": 277952,
+      "sha256": "7f7ad07cc72dfb1cfbfdfd7791febc4c7fc4abbd7c43750846d4ddfb7a99ecfb"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/Images.xcassets/AppIcon.appiconset/icon_64.png",
+      "bytes": 7034,
+      "sha256": "6e52b263c672d010f10d967e4670fa309269a3927deab9d7d15cfb1a68b13d28"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/Images.xcassets/AppIconFallback.imageset/AppIconFallback.png",
+      "bytes": 1626862,
+      "sha256": "7ddaa014ba4d92641a861e56a097847f84d76e276f229398402b4654d27402a9"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/Images.xcassets/AppIconFallback.imageset/Contents.json",
+      "bytes": 313,
+      "sha256": "dad593c55802b83f078c3c159e8dcdc3b31aec03efb7a025e897bd7a7ff23397"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/Images.xcassets/Contents.json",
+      "bytes": 63,
+      "sha256": "0fd49ba3c3585c709678e0046a821c3c60685ec7063720d30d3a3448be3a208b"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/Info.plist",
+      "bytes": 3684,
+      "sha256": "5c7fe5211173139848b770002f60e85c26ad09449615718adeb9450b60fdfc39"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/MenuIcons/MenuIcon-SCVIM.png",
+      "bytes": 545,
+      "sha256": "b334f7ae80824b73b0757c9dc181ddc5247c1c208c60c2dee4eb696a4949d7bb"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/MenuIcons/MenuIcon-SCVIM@2x.png",
+      "bytes": 1234,
+      "sha256": "c4397f78ce5fa0a1ba3be786e14acb4a4f750fa29e7b871e2b44166dada82378"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/MenuIcons/MenuIcon-TCVIM.png",
+      "bytes": 545,
+      "sha256": "b334f7ae80824b73b0757c9dc181ddc5247c1c208c60c2dee4eb696a4949d7bb"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/MenuIcons/MenuIcon-TCVIM@2x.png",
+      "bytes": 1234,
+      "sha256": "c4397f78ce5fa0a1ba3be786e14acb4a4f750fa29e7b871e2b44166dada82378"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/MenuIcons/PROVENANCE.md",
+      "bytes": 895,
+      "sha256": "5fcfe93d74c194f813a8e709aa9e2fb058995d1af69915293b45938b175b3ec5"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/en.lproj/InfoPlist.strings",
+      "bytes": 4037,
+      "sha256": "3e71e29cdf221216732ec9690ff967d73d8ada0d595da24a285a3de6c1339721"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/en.lproj/Localizable.strings",
+      "bytes": 95459,
+      "sha256": "68bc67949f0d92338b5944b2646f13177c8ad07a390118508a05a066c88ef5ea"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/en.lproj/shortcuts.html",
+      "bytes": 23128,
+      "sha256": "965cec0f402f033edb472776270ffb8d15097a8a3ed18fe248dfed115d00fbfd"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/shortcuts-src/shortcuts.en.md",
+      "bytes": 14326,
+      "sha256": "1f608f1e57a36596494ab82f737a771cc36ebe200793ccd8d3e6bb5595c2cffc"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/shortcuts-src/shortcuts.zh-Hant.md",
+      "bytes": 14971,
+      "sha256": "ede77c4a95d6b174e1c5d343271a6f20f3312a13de4cf827ff8b900bdadb829c"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/template-exclusions.txt",
+      "bytes": 1162,
+      "sha256": "8c6e3d12ea11f67ba57418ee43f7a5c2c20735d1b0b185a1ef22c726a21fa308"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/template-replacements.txt",
+      "bytes": 1031,
+      "sha256": "1c77e1287ba9cf1c7d890dfcac026c47737f3bdf43079a8c43fab375a3de765f"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/template-userphrases.txt",
+      "bytes": 1096,
+      "sha256": "5531fcb4271e1b948906344892be58013d80c924067b36113dcd1dd41b4e32e2"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/template-usersymbolphrases.txt",
+      "bytes": 1054,
+      "sha256": "894bc5f09a24f1f4e2ed034e1e6f2e8fa79eb1becdd552a2708c93b71c0cb45f"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/vChewing.entitlements",
+      "bytes": 831,
+      "sha256": "3033b0f1ce3c82082f347c6c7e9dd476670e77eb200bc66bf2daffc89f169c64"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/vChewingKeyLayout.bundle/Contents/Info.plist",
+      "bytes": 1717,
+      "sha256": "195ed25adbad8e8e7c43d6b65835582b13a78d2d944ab3b438b776bf31002f4e"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/vChewingKeyLayout.bundle/Contents/Resources/vChewing Dachen.keylayout",
+      "bytes": 48196,
+      "sha256": "0bc4d3d38d09e9b9e04d6e99c83d22deaee60d0370dab5187de0c34f99843547"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/vChewingKeyLayout.bundle/Contents/Resources/vChewing ETen.keylayout",
+      "bytes": 48187,
+      "sha256": "08c0ee3e281259d935be99d7f06206a482cfa8c122050185b37d904ec6cc2d52"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/vChewingKeyLayout.bundle/Contents/Resources/vChewing FakeSeigyou.keylayout",
+      "bytes": 48243,
+      "sha256": "1938fe7b9992177eb22135c2387008ffb6878d15d605614327de543b1b981984"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/vChewingKeyLayout.bundle/Contents/Resources/vChewing IBM.keylayout",
+      "bytes": 48194,
+      "sha256": "48282ff726bcdec43d63705dd8836077f5ac334eccbaae3d1b91be50d714b628"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/vChewingKeyLayout.bundle/Contents/Resources/vChewing MiTAC.keylayout",
+      "bytes": 48195,
+      "sha256": "ad800a53ddb5f4ba9d15abdf7ce228ee3a41709b6e03a54aaac9a6b226e686ef"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/vChewingKeyLayout.bundle/Contents/Resources/zh.lproj/InfoPlist.strings",
+      "bytes": 380,
+      "sha256": "28a6f162b02f9c82d1f6c3ca4c9bf6c830a4bde0fe131a351389d64934d57612"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/vChewingKeyLayout.bundle/Contents/version.plist",
+      "bytes": 341,
+      "sha256": "835f2e969518aa25473e45b51a6444939162d7b66221b57fa65e4dfea4080f3a"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/zh-Hant.lproj/InfoPlist.strings",
+      "bytes": 3647,
+      "sha256": "45a6b416c1c0cef2ff37379d3fbb3cd7e22bc62af525352e8ba02da98dfe3f04"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/zh-Hant.lproj/Localizable.strings",
+      "bytes": 90741,
+      "sha256": "07e496a12bceaff60ed44d0c88a0484592d82585191b5c7455b48fde756776bf"
+    },
+    {
+      "path": "Sources/vChewingIME_macOS/Resources/zh-Hant.lproj/shortcuts.html",
+      "bytes": 23486,
+      "sha256": "d594eba3fa75e1f17abe1a96368bd9e60ab2b29abf1ddc30ee7358cd621e7796"
+    },
+    {
+      "path": "UPSTREAM_SNAPSHOT.md",
+      "bytes": 631,
+      "sha256": "e678c0c228329e3d3c0ecec0e4f02d9c717094d2cd119c03e7ed6481b37d42ac"
+    },
+    {
+      "path": "data/chihane/functional/README.md",
+      "bytes": 1651,
+      "sha256": "89b5527fd50298b7b60f0ade522e89d6db3111dd2287d380bb40b63bf525bc1f"
+    },
+    {
+      "path": "data/chihane/functional/vanguard-4.9.2.tsv",
+      "bytes": 32272,
+      "sha256": "85260949a6ba8912c33ca79dff5caf0bfdf7351fa396c72fb5b1daab41555b49"
+    },
+    {
+      "path": "data/chihane/known-case-adjustments-20261203.json",
+      "bytes": 626,
+      "sha256": "1b1aac0a82a6256c8c230d10a84f07537319ccb2abce2a734d4d5bfa1d511cc9"
+    },
+    {
+      "path": "docs/third-party/VanguardLexicon/LICENSE-CHS.txt",
+      "bytes": 3318,
+      "sha256": "b26daa1e2b84c29329823623b1a61fdf704323901c7316e9ac18fb235ebe9d01"
+    },
+    {
+      "path": "docs/third-party/VanguardLexicon/LICENSE-CHT.txt",
+      "bytes": 3547,
+      "sha256": "b4cede8c52b400f134fd5b9e6c8123f0e9fbf86f488e670795ab2e35a9ed7d72"
+    },
+    {
+      "path": "docs/third-party/VanguardLexicon/LICENSE.txt",
+      "bytes": 3891,
+      "sha256": "8283312c5c0951db2ace072eabf2ca7a11eafb1828472019d2ff597c23fd5d04"
+    },
+    {
+      "path": "docs/third-party/VanguardLexicon/README.MD",
+      "bytes": 7828,
+      "sha256": "c0ad0bc16b1e8f562819e5caf3e71573fe7a150306443ab7cedf42d031d98be3"
+    },
+    {
+      "path": "docs/third-party/licenses/ASSET-PROVENANCE.md",
+      "bytes": 3050,
+      "sha256": "3a4f02b6c0ee769e208b9d097066574ff9d3b8aea68aadbadab8eacb7b997d52"
+    },
+    {
+      "path": "docs/third-party/licenses/Apache-2.0-BPMFVS.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "docs/third-party/licenses/Bookmark-DarrenFord-MIT.txt",
+      "bytes": 1068,
+      "sha256": "635cc3a31a59d85c3d863ec504d243a70cbfdad0aaae16ce882704ca36128022"
+    },
+    {
+      "path": "docs/third-party/licenses/GPL-3.0.txt",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "docs/third-party/licenses/LibTaBE-COPYING.txt",
+      "bytes": 3436,
+      "sha256": "0af4e7af47d022b4c3ac7995766a6c135a8e1cec6f087c194de7ed87a067d0c3"
+    },
+    {
+      "path": "docs/third-party/licenses/LibTaBE-tsi-COPYING.txt",
+      "bytes": 3440,
+      "sha256": "a2d7244a36641b3b52b57ce4bbf5aa8356e6ff8d58a2d04d71e3b4cb2310e6d4"
+    },
+    {
+      "path": "docs/third-party/licenses/McBopomofo-202201-MIT.txt",
+      "bytes": 1083,
+      "sha256": "edd41a6e799d8da5816a8a2683904aa8c8657dd25c1c751ba198b4db88a95505"
+    },
+    {
+      "path": "docs/third-party/licenses/NCChineseConverter-MIT.txt",
+      "bytes": 1070,
+      "sha256": "36bb6f41880e813dbdd3b4413aea731471d9dd35ca2a414cabe1c34a860ee439"
+    },
+    {
+      "path": "docs/third-party/licenses/OpenCC-Apache-2.0.txt",
+      "bytes": 9165,
+      "sha256": "b534e465949558eec2597b04f5092b5e161236a68dfbfd04d547592ac3964308"
+    },
+    {
+      "path": "docs/third-party/licenses/capslkagent-MIT.txt",
+      "bytes": 1062,
+      "sha256": "827688dd3f86b270f0e2774db5e0b28a8940c151641b0e069915a96ec4f9616a"
+    }
+  ]
+}

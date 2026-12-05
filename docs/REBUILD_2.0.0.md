@@ -1,10 +1,10 @@
-# 2.0.0 對應來源與重建指南（發行整備中）
+# 2.0.0 對應來源與重建指南
 
-本文件是首輪未公證封測的交付規格，不代表成品或對應來源已放行。適用唯一固定的 2.0.0／組建 15 候選；若權利問題導致詞庫更換，本指南與指紋須重新核定。不得以本文件推定任何受限資料已取得散布授權。
+本指南適用於固定的 2.0.0／組建 15 首輪未公證封測。
 
 ## 發行交付
 
-正式放行後，接收者由同一獨立發布庫取得唯一 Setup ZIP、對應該版本的完整必要來源、授權全文、修改聲明、逐檔清冊及重建與重新連結說明。規劃使用 `source/2.0.0/` 存放經審核的對應來源，目前目錄尚未交付；不要求取得私人研發庫或歷史、不另附第二個產品安裝包。對應來源的既有本機清冊為 782 檔，與已封版產品相符；交付範圍最終依實際授權及來源履約確認。
+從[同版封測頁](https://github.com/yorkson99-dev/sengen-ime/releases/tag/v2.0.0)取得 Setup ZIP，從[同版來源樹](https://github.com/yorkson99-dev/sengen-ime/tree/v2.0.0/source/2.0.0)取得 782 檔對應原始碼、適用聲明及 SOURCE-MANIFEST.json。此流程無須存取私人研發庫。
 
 LGPLv3 依 [第 4 節](https://www.gnu.org/licenses/lgpl-3.0.html) 優先採 4(d)(0)，提供適用 LGPL 元件的 Minimal Corresponding Source、允許重新組合／重新連結的 Corresponding Application Code、所需工具腳本及適用安裝資訊；其他元件各依實際授權。不得限制依法修改相關函式庫及為除錯此等修改進行的逆向工程。接收者可在自己的環境重新編譯、重新連結及 Ad Hoc 簽署測試版，無需川源私鑰或 Apple 付費會員。不得用提取二進位代替依法必須交付的可修改來源。
 
@@ -31,7 +31,7 @@ python3 tools/prepare-rebuild-inputs.py "/合法取得的/SengenSetup-2.0.0.zip"
 
 工具以固定外層 SHA-256、內附個人 payload SHA-256、五個有獨立固定指紋的輸入及 MOE manifest 內容核對，產生六檔相對路徑 overlay 與 `REBUILD-INPUTS-RECEIPT.json`。只擷取指定檔名與位置範圍；拒絕重複、缺件、指紋不符、符號連結、路徑跳脫及既有輸出目錄。使用固定外層指紋綁定 manifest 並在收據記錄其實際 SHA-256；非宣稱已取得本機 manifest 的獨立原始清冊。沒有網路請求、建置、安裝、上傳或執行 App。不得把未放行的 ZIP 交給第三方。
 
-固定候選 SHA-256（不是已發布下載公告）：
+固定候選 SHA-256：
 ```
 8742aa1eaf8027c08ab90dbd52f115239a4eca271ffe7ece19337668a58d7f94
 ```
@@ -53,6 +53,6 @@ SENGEN_FINAL_APP_SHA256="<本次重建的64位SHA-256>" make final-setup
 ## 現行驗收狀態
 
 - 私有成品與對應來源完整性已有收據；本工具 Linux 合成案例 10/10 通過及 Python 語法驗證通過，並非本機真實 ZIP 測試。
-- 2026-12-05 本機集中驗收：固定真實 ZIP 六項輸入擷取 PASS；782 檔來源副本的 2.0.0／15 App 與 Setup 雙架構重建、Ad Hoc、雙 payload、影片、959 組功能索引及定向自檢 PASS；第二份來源副本修改 LGPL LibVanguard 後雙架構重編與重新連結 PASS，arm64 實際載入修改庫並通過詞庫驗證。Intel 實際載入 NOT_RUN。環境為 Apple silicon、macOS 27.2.1、Xcode 27.2。接收者實際取得來源仍待完成；不宣稱已履約或已放行。
+- 2026-12-05 本機集中驗收：固定真實 ZIP 六項輸入擷取 PASS；782 檔來源副本的 2.0.0／15 App 與 Setup 雙架構重建、Ad Hoc、雙 payload、影片、959 組功能索引及定向自檢 PASS；第二份來源副本修改 LGPL LibVanguard 後雙架構重編與重新連結 PASS，arm64 實際載入修改庫並通過詞庫驗證。Intel 實際載入 NOT_RUN。環境為 Apple silicon、macOS 27.2.1、Xcode 27.2。同版來源與附件的取得位置見上方。
 - 預設 Gatekeeper 拒絕帶下載隔離屬性的 Setup 及未簽 PKG；2026-12-05 維護者另回報隔離帳號安裝程式及輸入法基本功能通過（OWNER_ACCEPTED_INSTALL_AND_BASIC_IME）；個別允許操作、移除及資料處置等未取得分項確認，系統 PKG 部署 NOT_RUN。預設安全評估 FAIL 不等於實際安裝失敗，也不是來源重建失敗。
-- TBCL 2026 官方明示 CC BY 但版號未決；LibTaBE／小麥明示 BSD／MIT，較早 IOME／Xcin 未有獨立來源權利證明。保留上游聲明與權利不確定性，不逐詞追查、不冒列完整散布 PASS。正式散布與來源交付仍待裁定，不因採 Ad Hoc 而免除。
+- TBCL 2026 官方明示 CC BY 但版號未決；LibTaBE／小麥明示 BSD／MIT，較早 IOME／Xcin 未有獨立來源權利證明。保留上游聲明與權利不確定性，不逐詞追查、不冒列完整散布 PASS。本輪由維護者依既有證據裁定為私人封測條件准入。

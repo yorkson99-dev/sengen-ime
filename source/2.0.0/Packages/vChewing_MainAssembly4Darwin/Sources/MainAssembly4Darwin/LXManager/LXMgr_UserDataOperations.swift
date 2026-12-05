@@ -1,0 +1,152 @@
+// (c) 2022 and onwards The vChewing Project (MulanPSL-2.0 License).
+// ====================
+// This code is released under the SPDX-License-Identifier: `MulanPSL-2.0`.
+
+import Foundation
+
+// MARK: - Shared user data operations
+
+extension LXMgr {
+  public var currentInputMode: Shared.InputMode { IMEApp.currentInputMode }
+
+  public var isCassetteModeEnabledInLM: Bool {
+    get {
+      IMEApp.currentInputMode.lexicon.config.isCassetteEnabled
+    }
+    set {
+      Shared.InputMode.allCases.forEach {
+        $0.lexicon.setOptions { config in
+          config.isCassetteEnabled = newValue
+        }
+      }
+    }
+  }
+
+  public func openPhraseFile(
+    mode: Shared.InputMode,
+    type: LXAssembly.ReplaceableUserDataType,
+    using app: FileOpenMethod
+  ) {
+    Self.openPhraseFile(fromURL: Self.userDictDataURL(mode: mode, type: type), using: app)
+  }
+
+  public func consolidate(text strProcessed: inout String, pragma shouldCheckPragma: Bool) {
+    LXAssembly.LXConsolidator.consolidate(text: &strProcessed, pragma: shouldCheckPragma)
+  }
+
+  public func retrieveData(
+    mode: Shared.InputMode,
+    type: LXAssembly.ReplaceableUserDataType
+  )
+    -> String {
+    Self.retrieveData(mode: mode, type: type)
+  }
+
+  public static func retrieveData(
+    mode: Shared.InputMode,
+    type: LXAssembly.ReplaceableUserDataType
+  )
+    -> String {
+    vCLog("Retrieving data. Mode: \(mode.localizedDescription), type: \(type.localizedDescription)")
+    let theURL = Self.userDictDataURL(mode: mode, type: type)
+    do {
+      return try .init(contentsOf: theURL, encoding: .utf8)
+    } catch {
+      vCLog("Error reading: \(theURL.absoluteString)")
+      return ""
+    }
+  }
+
+  public func saveData(
+    mode: Shared.InputMode,
+    type: LXAssembly.ReplaceableUserDataType,
+    data: String
+  )
+    -> String {
+    Self.saveData(mode: mode, type: type, data: data)
+  }
+
+  @discardableResult
+  public static func saveData(
+    mode: Shared.InputMode, type: LXAssembly.ReplaceableUserDataType, data: String
+  )
+    -> String {
+    LXAssembly.withFileHandleQueueSync {
+      let theURL = Self.userDictDataURL(mode: mode, type: type)
+      do {
+        try data.write(to: theURL, atomically: true, encoding: .utf8)
+        Self.loadUserPhrasesData(type: type)
+      } catch {
+        vCLog("Failed to save current database to: \(theURL.absoluteString)")
+      }
+    }
+    return data
+  }
+
+  public func tagOverrides(in strProcessed: inout String, mode: Shared.InputMode) {
+    performSyncTaskBypassingCassetteMode {
+      var outputStack: ContiguousArray<String> = .init()
+      for currentLine in strProcessed.split(separator: "\n") {
+        let arr = currentLine.split(separator: " ")
+        guard arr.count >= 2 else { continue }
+        let exists = Self.checkIfPhrasePairExists(
+          userPhrase: arr[0].description, mode: mode,
+          keyArray: arr[1].split(separator: "-").map(\.description),
+          factoryDictionaryOnly: true,
+          cassetteModeAlreadyBypassed: true
+        )
+        outputStack.append(currentLine.description)
+        let replace = !currentLine.contains(" #𝙾𝚟𝚎𝚛𝚛𝚒𝚍𝚎") && exists
+        if replace { outputStack.append(" #𝙾𝚟𝚎𝚛𝚛𝚒𝚍𝚎") }
+        outputStack.append("\n")
+      }
+      strProcessed = outputStack.joined()
+    }
+  }
+
+  public func performAsyncTaskBypassingCassetteMode<T>(
+    _ task: @escaping (@escaping () -> ()) throws -> T
+  ) rethrows
+    -> T {
+    if !PrefMgr.shared.cassetteEnabled {
+      return try task {}
+    }
+    Shared.InputMode.allCases.forEach {
+      $0.lexicon.setOptions { config in
+        config.isCassetteEnabled = false
+      }
+    }
+    func trailingOp() {
+      let cassetteEnabled = PrefMgr.shared.cassetteEnabled
+      Shared.InputMode.allCases.forEach {
+        $0.lexicon.setOptions { config in
+          config.isCassetteEnabled = cassetteEnabled
+        }
+      }
+    }
+    return try task(trailingOp)
+  }
+
+  public func performSyncTaskBypassingCassetteMode<T>(
+    _ task: () throws -> T
+  ) rethrows
+    -> T {
+    if !PrefMgr.shared.cassetteEnabled {
+      return try task()
+    }
+    Shared.InputMode.allCases.forEach {
+      $0.lexicon.setOptions { config in
+        config.isCassetteEnabled = false
+      }
+    }
+    defer {
+      let cassetteEnabled = PrefMgr.shared.cassetteEnabled
+      Shared.InputMode.allCases.forEach {
+        $0.lexicon.setOptions { config in
+          config.isCassetteEnabled = cassetteEnabled
+        }
+      }
+    }
+    return try task()
+  }
+}

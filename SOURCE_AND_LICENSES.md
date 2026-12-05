@@ -6,11 +6,11 @@
 
 ## 目前交付狀態
 
-本庫尚未散布程式成品或對應原始碼。封測發布前，須按實際發行物提供適用授權全文、原作者歸屬、修改聲明、完整對應來源及必要重建／重新連結材料。發行說明將標示相應版本及取得方式；不能以私人研發庫連結取代履約。
+[同版對應原始碼](https://github.com/yorkson99-dev/sengen-ime/tree/v2.0.0/source/2.0.0)提供 782 檔經核對的來源及逐檔清冊。適用授權全文、原作者及修改聲明隨來源提供。
 
-未清權或受限的資產不會隨發行物散布。完成權利核對與來源交付後才建立相應版本的來源目錄和授權清冊。
+六項固定重建輸入可依重建指南從同版 Setup 取得。原始研究資料未列入來源清冊。
 
-No binary or corresponding source has been distributed from this repository yet. Applicable notices, source and any required rebuilding or relinking materials must accompany the approved release or be made available as required by the applicable licenses.
+[Corresponding source](https://github.com/yorkson99-dev/sengen-ime/tree/v2.0.0/source/2.0.0) and applicable notices accompany the [v2.0.0 prerelease](https://github.com/yorkson99-dev/sengen-ime/releases/tag/v2.0.0).
 
 ## 預備授權原文（非成品清權證明）
 
@@ -22,8 +22,8 @@ No binary or corresponding source has been distributed from this repository yet.
 
 [對應來源與重建指南](docs/REBUILD_2.0.0.md) 已建立六項固定輸入的離線準備方式及 [擷取工具](tools/prepare-rebuild-inputs.py)。本工具不內含辭庫、原始碼匯出或二進位；只有依法取得同一已核准 ZIP 後才可準備相應資料。重新連結技術驗收已完成；仍須完成實際來源交付，不等同已發布。
 
-2026-12-05 集中本機驗收已證實固定六項輸入擷取、雙架構來源重建與 LGPL 重新連結技術路徑，arm64 修改版函式庫實際載入成功；Intel 實際載入未驗。這些證據不等於接收者已取得來源或混合辭庫權利已放行。原始碼及成品尚未交付。
+2026-12-05 本機已完成六項固定輸入擷取、雙架構重建及 LGPL 重新連結驗證，並在 arm64 實際載入修改版函式庫。Intel 實際載入未驗。
 
 ## 2026-12-05 維護者最終准入裁定
 
-首輪私人封測已接受來源級條件准入。TBCL 2026 官方明示 CC BY，但具體版號仍未確認；保留實際作者、來源網址、授權原文、修改聲明及此不確定性，不把其他資料的 CC BY 4.0 逕套用。LibTaBE／小麥沿明示 BSD／MIT 上游聲明與既有修改記錄；較早 IOME／Xcin 未有獨立授權證據，不宣稱其已個別清權。此裁定為現有證據下的維護決策，不是權利人補授權或合法性保證，不免除任何適用條款；若發現具體權利衝突，應停止相關散布並補權或排除。實際對應來源（既有核對的 782 檔及必要交付文件）預定置於 v2.0.0 標籤的 `source/2.0.0/`，須先於或同時提供予所有二進位接收者，且不得限制依法修改、重新連結及再散布的權利。當前尚未上傳來源或安裝附件。
+首輪私人封測已接受來源級條件准入。TBCL 2026 官方明示 CC BY，但具體版號仍未確認；保留實際作者、來源網址、授權原文、修改聲明及此不確定性，不把其他資料的 CC BY 4.0 逕套用。LibTaBE／小麥沿明示 BSD／MIT 上游聲明與既有修改記錄；較早 IOME／Xcin 未有獨立授權證據，不宣稱其已個別清權。此裁定為現有證據下的維護決策，不是權利人補授權或合法性保證，不免除任何適用條款；若發現具體權利衝突，應停止相關散布並補權或排除。實際對應來源（既有核對的 782 檔及必要交付文件）置於 v2.0.0 標籤的 `source/2.0.0/`，須先於或同時提供予所有二進位接收者，且不得限制依法修改、重新連結及再散布的權利。

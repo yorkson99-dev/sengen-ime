@@ -1,0 +1,11 @@
+{
+  "base_sha256": "f4795d928504bf1a31a204090b00addf7d3a91faa3dc34dc30942b454ba0a2f7",
+  "score_cases": ["K003"],
+  "additions": [
+    {"case": "K004", "reading": "ㄒㄧㄢ-ㄕˋ", "word": "先試", "score": -5.120964425, "source": "千羽碩典自主維護，常用動詞搭配"}
+  ],
+  "rc2_additions": [
+    {"case": "K011", "reading": "ㄨㄢˇ-ㄊㄤ", "word": "碗湯", "score": -5.9, "source": "千羽碩典自主維護，量詞與名詞搭配"},
+    {"case": "K011", "reading": "ㄧˋ-ㄨㄢˇ-ㄈㄢˋ", "word": "一碗飯", "score": -6.451413346, "source": "千羽碩典自主維護，量詞與名詞搭配"}
+  ]
+}

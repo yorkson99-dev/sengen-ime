@@ -1,0 +1,29 @@
+// swift-tools-version: 6.4
+import PackageDescription
+
+let package = Package(
+  name: "PopupCompositionBuffer",
+  platforms: [
+    .macOS(.v12),
+  ],
+  products: [
+    .library(
+      name: "PopupCompositionBuffer",
+      targets: ["PopupCompositionBuffer"]
+    ),
+  ],
+  dependencies: [
+    .package(path: "../vChewing_Shared_DarwinImpl"),
+  ],
+  targets: [
+    .target(
+      name: "PopupCompositionBuffer",
+      dependencies: [
+        .product(name: "Shared_DarwinImpl", package: "vChewing_Shared_DarwinImpl"),
+      ],
+      swiftSettings: [
+        .defaultIsolation(MainActor.self), // set Default Actor Isolation
+      ]
+    ),
+  ]
+)
