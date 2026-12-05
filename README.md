@@ -10,7 +10,7 @@
 
 **2.0.0（組建 15）｜首輪封閉測試整備中**
 
-產品候選已完成雙架構私有封版；正式簽署、公證、散布授權及對應來源交付仍待完成。尚無已放行的下載版本；請勿從其他管道取得未經核准的候選成品。
+產品候選已完成雙架構私有封版；首輪封測採 Ad Hoc 簽章，不使用 Apple Developer ID 或公證；散布授權、對應來源交付與必要下載安裝驗收仍待完成。尚無已放行的下載版本；請勿從其他管道取得未經核准的候選成品。
 
 ## 核心設計
 
@@ -38,7 +38,7 @@
 
 ## 安裝與回饋
 
-正式放行後，於 [Releases](https://github.com/yorkson99-dev/sengen-ime/releases) 取得相應版本的 SengenSetup ZIP。Apple silicon 與 Intel 雙架構候選已建置；實際支援的 macOS 版本與 Intel 實機相容性以發行說明為準。Windows 尚無可安裝版本。
+正式放行後，於 [Releases](https://github.com/yorkson99-dev/sengen-ime/releases) 取得相應版本的 SengenSetup ZIP。Apple silicon 與 Intel 雙架構候選已建置；實際支援的 macOS 版本與 Intel 實機相容性以發行說明為準。Windows 尚無可安裝版本。未公證的 App 可能遭 macOS 阻擋；Ad Hoc 簽章不代表 Apple 驗證開發者身分。優先採個人安裝，內附未簽署 PKG 的可用性依實測公告。
 
 一般問題請依[回報指南](CONTRIBUTING.md)提交 [Issues](https://github.com/yorkson99-dev/sengen-ime/issues)。安全或隱私問題請先參閱[安全回報](SECURITY.md)。
 

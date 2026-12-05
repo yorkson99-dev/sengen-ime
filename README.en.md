@@ -8,7 +8,7 @@ Sengen is a macOS Zhuyin input method for Taiwanese Traditional Chinese, develop
 
 ## Release status
 
-Version 2.0.0 (build 15) is being prepared for its first closed beta. A private universal candidate has been built. Distribution rights, corresponding-source delivery, signing and notarization remain pending. No approved download is available yet.
+Version 2.0.0 (build 15) is being prepared for its first closed beta. A private universal candidate has been built. The first closed beta will use ad hoc signing, without Apple Developer ID or notarization. Distribution rights, corresponding-source delivery and download/install validation remain pending. No approved download is available yet.
 
 ## Features and design
 
@@ -21,7 +21,7 @@ SENGEN is the input method, YUKIBA its semantic engine, and CHIHANE its integrat
 
 ## Installation and feedback
 
-Once released, obtain the versioned SengenSetup ZIP from [Releases](https://github.com/yorkson99-dev/sengen-ime/releases). Both arm64 and x86_64 candidate binaries have been built; actual macOS support and hardware compatibility will be stated with the release. No Windows build is available.
+Once released, obtain the versioned SengenSetup ZIP from [Releases](https://github.com/yorkson99-dev/sengen-ime/releases). Both arm64 and x86_64 candidate binaries have been built; actual macOS support and hardware compatibility will be stated with the release. No Windows build is available. macOS may block unnotarized software; ad hoc signing does not authenticate the developer. Personal installation is preferred, and the unsigned embedded system PKG is subject to installation testing.
 
 Use [Issues](https://github.com/yorkson99-dev/sengen-ime/issues) for ordinary feedback, following the [reporting guide](CONTRIBUTING.md). For sensitive reports, see [SECURITY.md](SECURITY.md).
 

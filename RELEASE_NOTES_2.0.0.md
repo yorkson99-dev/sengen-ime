@@ -12,11 +12,14 @@
 | 支援 macOS | 發行前依實際成品確認 |
 | 唯一產品附件 | SengenSetup-2.0.0.zip |
 | 發行附件 SHA-256 | 待最終合格成品 |
-| 正式簽署／公證 | 待完成 |
+| App／Setup 簽章 | Ad Hoc（非 Developer ID） |
+| 內附系統 PKG | 未簽署；可用性待驗 |
+| Apple 公證 | 不採用 |
+| 下載後安裝驗收 | 待完成 |
 | 來源及授權 | 待實際發行閉包確認 |
 
 使用方式、回報與資料自主見 [README](README.md)、[使用說明](docs/USER_GUIDE.md) 與 [隱私](PRIVACY.md)。一般選字品質及完整量化效能尚在精進，不宣稱已達正式品質門檻。
 
 ## English
 
-Sengen IME 2.0.0 (build 15) is being prepared for a first closed beta. The universal candidate has been built, but the final supported macOS versions, signing, notarization, corresponding source, distribution rights and release checksum are pending. No approved download is available yet.
+Sengen IME 2.0.0 (build 15) is being prepared for a first closed beta. The universal candidate has been built, but the final supported macOS versions, download/install validation, corresponding source, distribution rights and release checksum are pending. App and Setup use ad hoc signing; the embedded system PKG is unsigned. This beta will not use Apple Developer ID or notarization. No approved download is available yet.
