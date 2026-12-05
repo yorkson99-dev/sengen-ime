@@ -17,3 +17,7 @@ No binary or corresponding source has been distributed from this repository yet.
 目前先提供固定小麥快照的 [MIT 全文](licenses/McBopomofo-MIT.txt) 及既有 LibTaBE 0.2.6 [根授權](licenses/LibTaBE-COPYING.txt)、[詞庫 tsi 授權](licenses/LibTaBE-tsi-COPYING.txt)。小麥固定詞音來源的上游 [README](https://github.com/openvanilla/McBopomofo/blob/09629231d8a00bf07c728492990fe96e8909b012/Source/Data/README) 明載源自 LibTaBE 並經修改；此處保留兩組聲明，不把整合詞庫一律改列 MIT。
 
 國家教育研究院《TBCL 華語文詞表 2026 修訂版》及《通用詞頻表》於[官方文件下載頁](https://coct.naer.edu.tw/page.jsp?ID=41) 標示姓名標示授權（CC BY）。具體版本、成品所用來源與相應署名及變更聲明以最終發行清冊為準。通用詞頻表定稿 1141208 依既有證據採 CC BY 4.0；不得將其版號逕推及 TBCL。詞形、詞音、去重、頻率轉權重、混合與個案校正須依實際來源記載。上述預備原文不等同已散布產品、完整授權清冊或對應原始碼。
+
+## 2.0.0 重建準備
+
+[對應來源與重建指南](docs/REBUILD_2.0.0.md) 已建立六項固定輸入的離線準備方式及 [擷取工具](tools/prepare-rebuild-inputs.py)。本工具不內含辭庫、原始碼匯出或二進位；只有依法取得同一已核准 ZIP 後才可準備相應資料。仍需完成實際來源交付與重新連結驗收，不等同已發布。
