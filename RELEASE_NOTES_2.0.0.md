@@ -15,11 +15,12 @@
 | App／Setup 簽章 | Ad Hoc（非 Developer ID） |
 | 內附系統 PKG | 未簽署；可用性待驗 |
 | Apple 公證 | 不採用 |
-| 下載後安裝驗收 | 待完成 |
+| 下載後安裝驗收 | Gatekeeper 預設拒絕；個別允許後實機待驗 |
+| 來源重建／重新連結 | 雙架構重建及重新連結 PASS；arm64 修改庫載入 PASS；Intel 實際載入未驗 |
 | 來源及授權 | 待實際發行閉包確認 |
 
 使用方式、回報與資料自主見 [README](README.md)、[使用說明](docs/USER_GUIDE.md) 與 [隱私](PRIVACY.md)。一般選字品質及完整量化效能尚在精進，不宣稱已達正式品質門檻。
 
 ## English
 
-Sengen IME 2.0.0 (build 15) is being prepared for a first closed beta. The universal candidate has been built, but the final supported macOS versions, download/install validation, corresponding source, distribution rights and release checksum are pending. App and Setup use ad hoc signing; the embedded system PKG is unsigned. This beta will not use Apple Developer ID or notarization. No approved download is available yet.
+Sengen IME 2.0.0 (build 15) is being prepared for a first closed beta. The universal candidate has been built, but the final supported macOS versions, download/install validation, corresponding source, distribution rights and release checksum are pending. App and Setup use ad hoc signing; the embedded system PKG is unsigned. This beta will not use Apple Developer ID or notarization. A local rebuild and LGPL relink test passed for both architectures, with actual modified-library loading verified on arm64 only. Default Gatekeeper assessment rejected the quarantined Setup and unsigned PKG; installation after individual user approval has not been tested. Personal installation is the primary beta validation target. No approved download is available yet.

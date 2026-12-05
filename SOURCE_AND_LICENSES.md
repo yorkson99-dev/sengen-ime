@@ -21,3 +21,5 @@ No binary or corresponding source has been distributed from this repository yet.
 ## 2.0.0 重建準備
 
 [對應來源與重建指南](docs/REBUILD_2.0.0.md) 已建立六項固定輸入的離線準備方式及 [擷取工具](tools/prepare-rebuild-inputs.py)。本工具不內含辭庫、原始碼匯出或二進位；只有依法取得同一已核准 ZIP 後才可準備相應資料。仍需完成實際來源交付與重新連結驗收，不等同已發布。
+
+2026-12-05 集中本機驗收已證實固定六項輸入擷取、雙架構來源重建與 LGPL 重新連結技術路徑，arm64 修改版函式庫實際載入成功；Intel 實際載入未驗。這些證據不等於接收者已取得來源或混合辭庫權利已放行。原始碼及成品尚未交付。
