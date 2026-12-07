@@ -1,0 +1,170 @@
+// SPDX-License-Identifier: MulanPSL-2.0
+// E-R2-A: offline proof of control transfer; not a live facade lease.
+import SengenComposition
+import YukibaEngine
+
+public enum YukibaNativePrimaryPrototype {
+  public struct AuthorizedGram: Sendable {
+    public let gram: SengenComposition.Gram
+    public let origin: YukibaLexiconOrigin
+    public init(gram:SengenComposition.Gram,origin:YukibaLexiconOrigin) {
+      self.gram=gram;self.origin=origin
+    }
+  }
+  /// A caller must resolve the existing P1 v2/v3 key against the current
+  /// complete reading and context before supplying this event-local decision.
+  /// Never persisted here; legacy v1, unavailable store, stale lease or
+  /// ambiguous context must decline. Learned and short recall share the
+  /// same exact-surface constraint, not a second lexical bonus.
+  public enum ExactMemory: Sendable, Equatable {
+    case none
+    case required(surface: String)
+    case unavailable
+  }
+
+  /// Caller supplies immutable, independently audited source batches for
+  /// this offline fixture. Every candidate must match an authorized gram
+  /// in full (including score/backoff). Unknown/personal anywhere abstains.
+  /// Never install this fixed-snapshot adapter into a live input session.
+  public static func provider(readings:[String],batches:[[String]:[AuthorizedGram]],
+    contextDecoder: YukibaS1Decoder? = nil, exactMemory: ExactMemory = .none) -> SengenComposition.PrimaryRouteProvider {
+    { input in
+      guard input.readings==readings else {return nil}
+      return decode(input,batches:batches,contextDecoder:contextDecoder,exactMemory:exactMemory)
+    }
+  }
+
+  public static func decode(_ input:SengenComposition.PrimaryRouteInput,
+    batches:[[String]:[AuthorizedGram]], contextDecoder: YukibaS1Decoder? = nil,
+    exactMemory: ExactMemory = .none,
+    allowVerifiedUserDictionary: Bool = false,
+    incrementalSession:YukibaS1Decoder.NativeIncrementalSession? = nil) -> SengenComposition.PrimaryRoutePlan? {
+    let contextDecoder=incrementalSession?.decoder ?? contextDecoder
+    guard let reading=YukibaReadingInput(generation:input.generation,syllables:input.readings),
+      (1...(contextDecoder == nil ? 16 : YukibaS1LatticeBuilder.maximumNativeInputSyllables)).contains(reading.syllables.count),
+      input.candidates.count<=4096, batches.count<=275,
+      contextDecoder == nil || contextDecoder?.nativeUnified == true else { return nil }
+    let required: [Character]?
+    switch exactMemory {
+    case .unavailable: return nil
+    case .none: required = nil
+    case .required(let surface):
+      guard contextDecoder?.nativeUnified == true, reading.syllables.count >= 2,
+        surface.count == reading.syllables.count,
+        surface.unicodeScalars.count <= 64 else { return nil }
+      required = Array(surface)
+    }
+    let manual=Set(input.manualCandidateIndices)
+    guard manual.count==input.manualCandidateIndices.count,
+      input.resegmentableManualIndices.isSubset(of: manual),
+      manual.allSatisfy({input.candidates.indices.contains($0)}),
+      required == nil || manual.isEmpty,
+      required != nil || !input.hasContextualGrams else {return nil}
+    let allowsPersonal = required != nil || !manual.isEmpty || allowVerifiedUserDictionary
+    var authorized=[[String]:[SengenComposition.Gram:AuthorizedGram]]()
+    var total=0
+    for (keys,batch) in batches {
+      guard (1...10).contains(keys.count),batch.count<=256,total<=4096-batch.count
+      else {return nil}
+      total+=batch.count
+      var map=[SengenComposition.Gram:AuthorizedGram]()
+      for item in batch {
+        guard item.origin == .factory || item.origin == .moeConcised || item.origin == .supplemental ||
+          (allowsPersonal && item.origin == .userDictionary),
+          item.gram.isUnigram,item.gram.keyArray==keys,item.gram.probability.isFinite,
+          item.gram.backoff.isFinite else {return nil}
+        if let old=map[item.gram],old.origin != item.origin ||
+          !old.gram.current.unicodeScalars.elementsEqual(item.gram.current.unicodeScalars) {return nil}
+        map[item.gram]=item
+      }
+      authorized[keys]=map
+    }
+    // E-R2-B: retain audited raw spans before clipping; use one unified DP.
+    // Default nil preserves the E-R2-A lexical fixture.
+    var bySpan=[Int:[Int:[Int]]]()
+    var origins=[Int:YukibaLexiconOrigin]()
+    for (i,c) in input.candidates.enumerated() {
+      guard c.start>=0,c.end>c.start,c.end<=reading.syllables.count,
+        c.gram.keyArray==Array(reading.syllables[c.start..<c.end]) else {return nil}
+      // In exact recall only matching edges can participate. Do not mark
+      // other personal or unknown edges as public to get a route.
+      if let required, !c.gram.current.unicodeScalars.elementsEqual(
+        String(required[c.start..<c.end]).unicodeScalars) { continue }
+      guard let match=authorized[c.gram.keyArray]?[c.gram],
+        match.gram.current.unicodeScalars.elementsEqual(c.gram.current.unicodeScalars)
+      else {return nil}
+      guard match.origin != .userDictionary || required != nil || manual.contains(i) || allowVerifiedUserDictionary else {return nil}
+      origins[i]=match.origin
+      bySpan[c.start,default:[:]][c.end,default:[]].append(i)
+    }
+    func effectiveScore(_ i:Int)->Double {
+      let c=input.candidates[i]
+      return c.gram.probability + (required==nil && !manual.contains(i) ?
+        SengenComposition.YukibaShortBias.adjustment(start:c.start,end:c.end,surface:c.gram.current,choices:input.shortChoices,weights:input.shortWeights) : 0)
+    }
+    let lookup: (Int,Int,[String]) -> [YukibaLexicalHit] = { start,end,_ in
+      (bySpan[start]?[end] ?? []).compactMap { i in
+        let c=input.candidates[i]
+        guard let origin=origins[i] else { return nil }
+        return YukibaLexicalHit(text:c.gram.current,syllables:c.gram.keyArray,
+          score:effectiveScore(i),origin:origin)
+      }
+    }
+    let lattice: YukibaCandidateLattice?
+    if let contextDecoder {
+      lattice=YukibaS1LatticeBuilder.prepare(input:reading,decoder:contextDecoder,
+        allowVerifiedPersonalMemory:allowsPersonal,precedingContext:input.precedingContext,
+        protectedMemorySurface:{ start,end in
+          // Reserve only an existing audited edge that agrees with every
+          // full-strength remembered position covered by this span.
+          // Decaying evidence below unit weight remains a score, not a reservation.
+          guard required==nil,manual.isEmpty else {return nil}
+          let positions=(start..<end).filter {
+            input.shortChoices[$0] != nil && (input.shortWeights[$0] ?? 1)==1
+          }
+          guard !positions.isEmpty else {return nil}
+          let matching=(bySpan[start]?[end] ?? []).filter { i in
+            let chars=Array(input.candidates[i].gram.current)
+            guard chars.count==end-start else {return false}
+            return positions.allSatisfy { input.shortChoices[$0]==String(chars[$0-start]) }
+          }
+          return matching.max { lhs,rhs in
+            let a=effectiveScore(lhs),b=effectiveScore(rhs)
+            return a==b ? lhs>rhs : a<b
+          }.map { input.candidates[$0].gram.current }
+        },lookupSpan:lookup).lattice
+    } else {
+      lattice=YukibaR1LatticeBuilder.build(input:reading,lookupSpan:lookup)
+    }
+    guard let lattice else {return nil}
+    let selected: YukibaDecodedPath?
+    if let contextDecoder {
+      if let incrementalSession,required==nil,manual.isEmpty,
+        !lattice.edges.contains(where:{$0.origin == .userDictionary || $0.origin == .legacyMerged}) {
+        selected=incrementalSession.analyze(lattice,precedingContext:input.precedingContext,
+          appendPrefix:input.appendPrefix)?.path
+      } else {
+        incrementalSession?.clear()
+        selected=contextDecoder.analyze(lattice,allowVerifiedPersonalMemory:allowsPersonal,
+          precedingContext:input.precedingContext,appendPrefix:required == nil ? input.appendPrefix : nil)?.path
+      }
+    }
+    else { selected=YukibaR2Decoder().decode(lattice) }
+    guard let route=selected,route.isComplete(on:lattice),
+      required == nil || route.text.unicodeScalars.elementsEqual(String(required!).unicodeScalars)
+    else {return nil}
+    let edges=Dictionary(uniqueKeysWithValues:lattice.edges.map{($0.id,$0)})
+    var indices=[Int]()
+    for id in route.edgeIDs {
+      guard let e=edges[id],let index=bySpan[e.start]?[e.end]?.first(where:{ i in
+        let c=input.candidates[i]
+        return c.gram.current.unicodeScalars.elementsEqual(e.text.unicodeScalars) && c.gram.keyArray==e.syllables &&
+          effectiveScore(i)==e.lexicalScore && origins[i]==e.origin
+      }) else {return nil}
+      indices.append(index)
+    }
+    guard manual.subtracting(input.resegmentableManualIndices).isSubset(of:Set(indices)) else {return nil}
+    return .init(generation:input.generation,requestID:input.requestID,candidateIndices:indices,score:route.score,
+      exactMemorySurface:required.map { String($0) })
+  }
+}

@@ -1,0 +1,26 @@
+川源輸入法｜授權與來源
+Sengen Input Method · Yukiba Engine
+
+川源文部院維護川源輸入法。川源源自唯音（vChewing），並發展雪牙解碼引擎。既有上游程式、作者與授權聲明仍適用於實際保留的程式及衍生作品。獨立解碼不等於所有上游程式已移除。
+
+一、原始碼與開源元件
+原始唯音：© 2021 and onwards The vChewing Project。
+原始開發者及貢獻者：見 AUTHORS、COPYING（原 COPYING/CREDITS 相同內容）、UPSTREAM_SNAPSHOT.md。
+川源修改：© 2026 川源文部院。適用條款依各檔案及元件的實際授權。
+主程式及部分套件採 MulanPSL-2.0；LibVanguard 核心等依個別 LGPLv3 授權及適用例外。Hotenka 源自 Nick Chen 的 NCChineseConverter，保留 Hotenka-LICENSE 及 licenses/NCChineseConverter-MIT.txt 原始 MIT 聲明；轉換資料依上游 README 衍生自 OpenCC（Apache 2.0），已附 licenses/OpenCC-Apache-2.0.txt，實際歷史資料版本及修改範圍仍待確認；個別元件歸屬依其隨附文件。LibVanguard-LICENSE 及 LibVanguard/ 內保留元件授權與例外；licenses/GPL-3.0.txt 為 GPLv3 全文，VanguardSwiftExtension-LICENSE 為該獨立相依套件的 MulanPSL-2.0 全文。MulanPSL-2.0 原英文及簡體中文正文、繁體中文閱讀譯文合併於 App 資源根目錄 LICENSE.txt；Setup 對應 ThirdPartyNotices/LICENSE.txt。日文非正文譯本封存於私人研發 Git 歷史。各元件授權全文另依 ThirdPartyNotices 保留。
+OtherIMEDataReader 中亦有 LGPLv3 原始碼；Jad_BookmarkManager 的 Stack Overflow 來源已核對：Jad，2020-05-09（https://stackoverflow.com/a/61695824），CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/），SwiftyCapsLockToggler 的 Stack Overflow 參照已核對：HangarRash，2023-03-28，https://stackoverflow.com/a/75870807/4162914，原投稿適用 CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）；現行 Swift 程式含上游重構，保留原作者及修改標示，不將 CC BY-SA 內容改列木蘭授權。BookmarkManager 與原答具有可辨識的結構及程式重用；兩元件改作範圍與散布相容性仍須確認。2026-12-03 更新：現行 Caps Lock 橋接程式已改採 capslkagent 的 MIT 後端衍生實作（Diego，2026；固定提交 8c7511f65c6e51e1ad6f1ec8f011fd43241e91ad；https://github.com/jagenaujagenau/capslkagent），完整聲明 licenses/capslkagent-MIT.txt；前述 HangarRash 聲明保留為歷史歸屬，不代表新程式沿用舊改作。新成品待 Mac 核對，舊成品權利不因此解除。現行 BookmarkManager 主實作亦已採 Darren Ford 的 Bookmark MIT 來源（2024，固定提交 b3f372a0569a3c0347f8b484de3cfa387b1a8758；https://github.com/dagronf/Bookmark），完整聲明 licenses/Bookmark-DarrenFord-MIT.txt；新川源封存相容層依個別檔頭。原 Jad 聲明保留為歷史歸屬，既有測試與歷史權利不因此解除。兩個新元件待 Mac 成品與功能核對。不得以此摘要替代原始全文。再散布二進位前須以實際建置的連結閉包確認授權、對應原始碼、重新連結及安裝資訊義務與接收人取得方式。
+
+二、詞庫與語言資料
+2026-12-05 封版來源補記（須與最終實包清冊核對）：現行千羽辭庫固定 TextMap 沿 RC5／Setup.4，整套先鋒舊詞庫已退出該候選，仍保留 959 組功能資產及相應上游聲明。國家教育研究院通用詞頻表定稿 1141208：來源 https://coct.naer.edu.tw/page.jsp?ID=41，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）；小麥注音 phrase.occ 詞頻統計成果：原作者及 MIT（https://mcbopomofo.openvanilla.org/textpool.html），固定提交 b9487570054bda879448a53b2cb05cd0c68186ee。川源進行詞形／詞音對接、去重、頻率轉權重、75:25 融合及後續校正；不表示原始語料取得散布或訓練權。TBCL 2026 修訂版及小麥 BPMFMappings 固定提交 09629231d8a00bf07c728492990fe96e8909b012 為條件准入，需核實適用 CC BY 版號及 LibTaBE BSD／MIT 完整聲明、具體 IOME/Xcin 殘餘來源疑點。上述是來源級既有判定，不是全庫散布放行；S9.6 須按實際成品確認。以下歷史先鋒整庫聲明不代表新包仍包含舊整庫。
+VanguardLexicon 原廠詞庫：上游來源表及條款見 VanguardLexicon/。
+原始詞庫可能涉及 LibTaBE、CNS11643、NAER 詞頻、新加坡華語資料庫及其他來源，各自依原權利條件；實際來源與權重須核對最終成品。licenses/ 另保留先前授權整理線的 LibTaBE 0.2.6 原始聲明、小麥注音 2022-01-31 固定快照 MIT 全文（McBopomofo-202201-MIT.txt）及 BPMFVS Apache 2.0 全文；保留聲明不表示已證實現行詞庫的版本或加工權利。國教院現行文件下載頁（https://coct.naer.edu.tw/page.jsp?ID=41）標示通用詞頻表採 CC BY；另有公開專案記錄國教院就定稿 1141208 之 CC BY 4.0 書面確認。先鋒 4.9.2 採用的具體版本及衍生範圍尚待對接，不把此新證據視為現有 TextMap 已清權。維護者自有加工權重之開源授權不得取代原資料權利；川源新建置不再擷取或轉送上游 Windows XP 聯想詞模板，改以空白初始檔保留個人自建聯想功能；既有個人資料不予覆寫。正式成品須核對兩份初始檔均為空白。上游詞庫及其他資料的權利條件不因此解除。不可視為一律採主程式授權。
+中華民國教育部《國語辭典簡編本》（2014_20260929）。
+來源：https://dict.concised.moe.edu.tw/
+CC BY-ND 3.0 TW（https://creativecommons.org/licenses/by-nd/3.0/tw/）及教育部額外使用聲明。依教育部函復，須保留原字音對應、注音及聲調並標示教育部。原始資料、衍生索引及使用說明依各自條件，發行前以實際版本及書面權利紀錄核對。
+CNS 罕用字、補充詞及地名同樣按實際來源聲明管理。全字庫來源：數位發展部，CNS11643 中文標準交換碼全字庫網站（https://www.cns11643.gov.tw/），選擇政府資料開放授權條款－第 1 版（https://data.gov.tw/license）；資料集 https://data.gov.tw/dataset/5961。
+
+三、語料、模型與品牌圖像
+語料研究、模型權重、使用者匯入資料及原創作品不自動取得散布權；私人原文與未准入資產不得隨發行物散布。使用者提供的雪牙圖示與安裝背景按核准原圖接入，品牌圖像不因本程式開源而自動適用程式授權。選單列圖示之上游衍生關係詳 MenuIcons-PROVENANCE.md，保留 MulanPSL-2.0 及原作者標示，不宣稱獨立原創或商標許可。繁簡轉換表、BPMFVS、音效及鍵盤配置的固定上游來源及適用限制，見 licenses/ASSET-PROVENANCE.md。舊音效原始素材權利未確認，新版本已改用 macOS 系統提示音並移除原錄音檔；舊成品及歷史不得因此視為已清權，正式新成品須驗證無舊錄音殘留。發行版須附其實際資產聲明，不以研究資料清冊冒充發行清冊。
+
+四、版本與取得
+實際版本、組建與組字器見「關於 → 版本資訊」。本組建可離線查閱隨附文件；完整發行權利、對應原始碼及下載方式依該發行版的清冊。此文件是來源與授權摘要，不是正式發行放行證明。
