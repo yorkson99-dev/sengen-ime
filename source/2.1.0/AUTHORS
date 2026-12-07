@@ -1,0 +1,14 @@
+$ Main contributors and volunteers of this repository (vChewing for macOS):
+
+- Shiki Suen // Main developer of vChewing for macOS, Megrez assembler & Homa assembler, Hotenka Chinese Converter, Tadokoro Candidate Window, and Tekkon syllable composer engine.
+- Hiraku Wang // Technical reinforcement in Cocoa during the Object-Cpp dev period of this project.
+- Isaac Xen // Technical reinforcement in Swift: SFX Module (NSSound ver.) and StringView Ranges Extension.
+
+$ 3rd-Party Modules Used:
+
+- Note that Hotenka Chinese Converter is rewritten by Shiki Suen (using Swift) from Nick Chen's Objective-C library "NCChineseConverter" (MIT License).
+
+$ Special thanks to:
+
+- Pan93412 and Ryan Wu in promotion of this project.
+- All supporters of this project.

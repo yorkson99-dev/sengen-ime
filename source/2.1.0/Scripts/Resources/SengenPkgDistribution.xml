@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<installer-gui-script minSpecVersion="2">
+  <title>川源輸入法</title>
+  <domains enable_anywhere="false" enable_currentUserHome="false" enable_localSystem="true"/>
+  <options customize="never" require-scripts="false" hostArchitectures="arm64,x86_64"/>
+  <conclusion file="SengenPkgConclusion.html" mime-type="text/html"/>
+  <choices-outline><line choice="sengen"/></choices-outline>
+  <choice id="sengen" title="川源輸入法" description="為這台電腦的所有使用者安裝。"><pkg-ref id="dev.yorkson99.pkg.Sengen"/></choice>
+  <pkg-ref id="dev.yorkson99.pkg.Sengen">SengenComponent.pkg</pkg-ref>
+</installer-gui-script>

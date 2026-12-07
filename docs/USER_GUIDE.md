@@ -1,12 +1,12 @@
 # 川源輸入法｜快速入門
 
-適用 2.0.0 首輪封測。以下為設計及操作指南；下載及相容性以正式放行的版本說明為準。
+適用川源 2.1.0 公開預發行（組建 18）。
 
 ## 安裝
 
-目前尚無已放行成品。發布後請從本庫 Releases 取得相應 SengenSetup ZIP，解壓後開啟 SengenSetup.app，依畫面選擇個人或所有使用者安裝。全使用者安裝會交接 macOS 原生 Installer，可能需要管理員授權。完成後依教學於「系統設定 → 鍵盤 → 輸入方式」新增川源。不要停用系統安全保護來安裝未放行的候選。
+從 [v2.1.0 發行頁](https://github.com/yorkson99-dev/sengen-ime/releases/tag/v2.1.0)取得固定 Setup ZIP，先核對 SHA-256。優先選擇僅為目前使用者安裝。個人安裝完成後可選「開啟設定」或「稍後設定」。全使用者安裝由原生 Installer 接手，內附系統 PKG 未簽署。
 
-首輪封測的 App／Setup 採 Ad Hoc 簽章，未經 Apple 公證；內附系統 PKG 未簽署。macOS 可能拒絕開啟，且 Ad Hoc 簽章不能驗證開發者身分。先確認下載自本庫指定 Release 並比對發行說明 SHA-256。優先選擇個人安裝。若系統阻擋，僅在確認來源可信、理解風險且系統政策允許時，依 [Apple 官方個別 App 允許開啟說明](https://support.apple.com/zh-tw/102445) 操作；不關閉 Gatekeeper 或 SIP，不規避組織管理政策。若無法開啟 Setup 或 PKG，停止並回報，不假定所有安裝方式均可用。2026-12-05 本機預設安全評估拒絕帶下載隔離屬性的 Setup 及未簽署 PKG；這不證明個別允許後的安裝已成功或必然失敗。本輪僅支援個人安裝。2026-12-05 維護者已回報隔離帳號的安裝程式及輸入法基本功能通過；個別允許操作細節、解除安裝、資料保留／清理及系統 PKG 未取得分項確認，不宣稱均已通過。下載入口為 [v2.0.0 封測版本](https://github.com/yorkson99-dev/sengen-ime/releases/tag/v2.0.0)。
+App 與 Setup 採 Ad Hoc 簽章，未經 Apple 公證。macOS 可能阻擋未公證軟體；確認來源與指紋後，僅在系統政策允許時依 [Apple 官方說明](https://support.apple.com/zh-tw/102445) 個別允許開啟，保留 Gatekeeper 與 SIP。
 
 ## 基本操作
 

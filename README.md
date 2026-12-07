@@ -8,9 +8,9 @@
 
 ## 目前版本
 
-**2.0.0（組建 15）｜首輪封閉測試**
+**2.1.0（組建 18）｜公開預發行**
 
-本輪限既有授權接收者，支援個人安裝。App 與 Setup 採 Ad Hoc 簽章，未經 Apple 公證；內附未簽署的系統 PKG 不在本輪支援範圍。請從 [v2.0.0 封測版本](https://github.com/yorkson99-dev/sengen-ime/releases/tag/v2.0.0) 下載並核對 SHA-256。[同版對應原始碼](https://github.com/yorkson99-dev/sengen-ime/tree/v2.0.0/source/2.0.0)隨附授權與重建說明。
+川源 2.1.0 提供 macOS 雙架構個人安裝。App 與 Setup 採 Ad Hoc 簽章，未經 Apple 公證；內附的系統 PKG 未簽署。可在[發行頁](https://github.com/yorkson99-dev/sengen-ime/releases/tag/v2.1.0)下載並比對 SHA-256。[同版對應原始碼](https://github.com/yorkson99-dev/sengen-ime/tree/v2.1.0/source/2.1.0)附有授權及重建說明。
 
 ## 核心設計
 
@@ -38,7 +38,7 @@
 
 ## 安裝與回饋
 
-正式放行後，於 [Releases](https://github.com/yorkson99-dev/sengen-ime/releases) 取得相應版本的 SengenSetup ZIP。Apple silicon 與 Intel 雙架構候選已建置；實際支援的 macOS 版本與 Intel 實機相容性以發行說明為準。Windows 尚無可安裝版本。未公證的 App 可能遭 macOS 阻擋；Ad Hoc 簽章不代表 Apple 驗證開發者身分。優先採個人安裝，內附未簽署 PKG 的可用性依實測公告。
+從 [2.1.0 發行頁](https://github.com/yorkson99-dev/sengen-ime/releases/tag/v2.1.0)取得 Setup ZIP。先核對檔案指紋並選擇個人安裝。macOS 可能阻擋未公證軟體。Windows 尚無可安裝版本。
 
 一般問題請依[回報指南](CONTRIBUTING.md)提交 [Issues](https://github.com/yorkson99-dev/sengen-ime/issues)。安全或隱私問題請先參閱[安全回報](SECURITY.md)。
 

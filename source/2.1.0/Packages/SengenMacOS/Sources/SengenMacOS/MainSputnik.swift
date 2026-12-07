@@ -1,0 +1,393 @@
+// (c) 2022 and onwards The vChewing Project (MulanPSL-2.0 License).
+// ====================
+// This code is released under the SPDX-License-Identifier: `MulanPSL-2.0`.
+
+import AppKit
+import Shared
+
+/// macOS 10.9 ~ 10.14 不支援 Swift-based MainActor，但這個必須運行在 Main Thread 上。
+public final class MainSputnik4IME {
+  // MARK: Lifecycle
+
+  public init() {
+    // A compiled STG lane cannot be relabelled as PROD (or vice versa).
+    // S9.5 first batch: STG is deliberately build/probe-only. No IMK or
+    // preferences wiring is permitted until the runtime isolation gate closes.
+    #if SENGEN_STG_BUILD
+      let id = "dev.yorkson99.inputmethod.SengenSTG"
+      let info = Bundle.main.infoDictionary ?? [:]
+      let modes = (info["ComponentInputModeDict"] as? [String: Any])?["tsInputModeListKey"] as? [String: Any]
+      let valid = Bundle.main.bundleIdentifier == id &&
+        info["SengenBuildChannel"] as? String == "yukiba-s9-stg" &&
+        info["TISInputSourceID"] as? String == id &&
+        info["CFBundleExecutable"] as? String == "SengenSTG" &&
+        Bundle.main.executableURL?.lastPathComponent == "SengenSTG" &&
+        info["InputMethodConnectionName"] as? String == id + "_Connection" &&
+        modes.map { Set($0.keys) == Set([id + ".IMECHT"]) } == true
+      guard valid else { exit(2) }
+      if CommandLine.arguments.dropFirst() == ["--verify-stg-identity"] {
+        print("SENGEN_STG_IDENTITY=PASS_RUNTIME_BLOCKED")
+        exit(0)
+      }
+      if CommandLine.arguments.dropFirst() == ["--verify-stg-storage"] {
+        let (isolated, diagnostic) = mainSync {
+          let root = LXMgr.checkedSTGSupportResult()
+          if let failure = root.failure {
+            return (false, "classification=\(root.classification) skipped=0 \(failure.line)")
+          }
+          guard let url = root.url else {
+            return (false, "classification=unavailable skipped=0 stage=LXMgr reason=missing_result depth=0 type=none domain=none code=0")
+          }
+          if let failure = SengenSTGStorage.dataFailure(under: url) {
+            return (false, "classification=\(root.classification) skipped=0 \(failure.line)")
+          }
+          return (true, "classification=\(root.classification) skipped=0 stage=complete reason=pass depth=0 type=none domain=none code=0")
+        }
+        print("SENGEN_STG_STORAGE_DIAGNOSTIC=\(diagnostic)")
+        print(isolated ? "SENGEN_STG_STORAGE=PATH_PASS_RUNTIME_BLOCKED" : "SENGEN_STG_STORAGE=BLOCKED")
+        exit(isolated ? 0 : 2)
+      }
+      if let (action, nonce) = SengenSTGPreferenceProbe.parse(Array(CommandLine.arguments.dropFirst())) {
+        let passed = mainSync {
+          guard let support = LXMgr.checkedSTGSupportURL else { return false }
+          if let failure = SengenSTGStorage.preferencesFailure(
+            under: support, observedLibrary: FileManager.default.urls(for: .libraryDirectory, in: .userDomainMask).first
+          ) {
+            fputs("SENGEN_STG_PREFS_DIAGNOSTIC=\(failure.line)\n", stderr)
+            return false
+          }
+          return SengenSTGPreferenceProbe.perform(action, nonce: nonce, defaults: .standard, domain: id)
+        }
+        print(passed ? "SENGEN_STG_PREFS=PASS_RUNTIME_BLOCKED" : "SENGEN_STG_PREFS=BLOCKED")
+        exit(passed ? 0 : 2)
+      }
+      // The ordinary STG build remains probe-only. A future separately approved
+      // trial build needs both flags plus a short-lived, STG-container-local permit.
+      #if SENGEN_STG_RUNTIME_TRIAL
+        if CommandLine.arguments.dropFirst() == ["--verify-stg-runtime-data"] {
+          let passed = mainSync {
+            guard let support = LXMgr.checkedSTGSupportURL else { return false }
+            return SengenSTGRuntimeDataProbe.run(support: support)
+          }
+          exit(passed ? 0 : 2)
+        }
+        let allowed = mainSync {
+          guard let support = LXMgr.checkedSTGSupportURL,
+                let build = info["CFBundleVersion"] as? String else { return false }
+          return SengenSTGRuntimePermit.allowsStartup(
+            realHome: FileManager.realHomeDir, bundle: Bundle.main.bundleURL,
+            executable: Bundle.main.executableURL, support: support,
+            observedLibrary: FileManager.default.urls(for: .libraryDirectory, in: .userDomainMask).first, build: build,
+            args: Array(CommandLine.arguments.dropFirst()),
+            now: Int64(Date().timeIntervalSince1970)
+          )
+        }
+        guard allowed else { exit(2) }
+      #else
+        exit(2)
+      #endif
+    #else
+      // Reject relabelled production executables, including the retired F3 lane.
+      if let id = Bundle.main.bundleIdentifier, id != "dev.yorkson99.inputmethod.Sengen" {
+        exit(2)
+      }
+      if Bundle.main.infoDictionary?["SengenBuildChannel"] as? String == "yukiba-s9-stg" {
+        exit(2)
+      }
+    #endif
+    // 兩個 `wireUp()` 皆落於 `defaultIsolation(MainActor.self)`（本套件與其上游套件皆然），
+    // 而本 init 不可標 `@MainActor`（§5.3 鐵律五：禁為消錯新增 `@MainActor`，會殺死 ≤ macOS 10.14 的相容性）。
+    // 本型別依設計「必須運行在 Main Thread 上」（見本檔頂註），故以 `mainSync {}` 表達
+    // 「就地於主執行緒執行」——§6.2 允許的調度寫法（Queue 只管觸發時機、任務本體套一圈 `mainSync {}`），
+    // 而非 `{ @MainActor in }`。`mainSync` 於 5.10 側之簽名為 `() throws -> T`、
+    // 於 6.2 以上為 `@MainActor () throws -> T`（見 `VanguardSwiftExtension/SwiftFoundationImpl.swift`），
+    // 故同一則呼叫在兩側皆為合法。
+    mainSync {
+      SengenPreferenceWiring.wireUp()
+      SessionHost.wireUp()
+    }
+    if let varArgsResult = Self.handleVarArgs() {
+      exit(varArgsResult)
+    }
+    guard let theServer = Self.handleIMKConnection() else {
+      OSUtils.consoleLog(
+        "vChewingDebug: Fatal error: Cannot initialize input method server with connection name retrieved from the plist, or there's no connection name in the plist."
+      )
+      exit(1)
+    }
+    self.theServer = theServer
+  }
+
+  // MARK: Public
+
+  public let theServer: IMKServer
+
+  // `async` 所需的 concurrency 執行期起於 macOS 10.15，故標註其可用性下限
+  // 川源主入口的部署目標為 macOS 12+。
+  //
+  // 整支再以編譯器世代分流：5.10 側的入口是純同步的 `MainSputnik4IME()`，用不到這一支；留著它只會讓
+  // `MainAssembly4Darwin` 的譯文去引用 `swift_task_switch`，把 `@rpath/libswift_Concurrency.dylib`
+  // 寫進執行檔的載入記錄——10.9 上並無該執行期。
+  #if compiler(>=6.2)
+    @available(macOS 10.15, *)
+    public static func asyncInit() async -> MainSputnik4IME {
+      MainSputnik4IME()
+    }
+  #endif
+
+  public func runNSApp() {
+    // 下述内容取代 RunLoop.main.run()
+    NSApplication.shared.delegate = AppDelegate.shared
+    NSApplication.shared.setValue(nil, forKey: "mainWindow") // 輸入法不需要主視窗。
+    NSApp.mainMenu = AppDelegate.shared.buildNSAppMainMenu()
+    _ = NSApplicationMain(CommandLine.argc, CommandLine.unsafeArgv)
+  }
+
+  // MARK: Private
+
+  private static func handleVarArgs() -> Int32? {
+    let cmdParameters = CommandLine.arguments.dropFirst(1)
+    switch cmdParameters.count {
+    case 0: break
+    case 1:
+      switch cmdParameters.first?.lowercased() {
+      case "--dump-prefs":
+        if let strDumpedPrefs = PrefMgr.shared.dumpShellScriptBackup() {
+          print(strDumpedPrefs)
+        }
+        return 0
+      case "--benchmark-startup-baseline":
+        print("Sengen CLI startup baseline; no model or dictionary loaded")
+        return 0
+      case "--validate-moe-lexicon":
+        do {
+          let start = Date()
+          try SengenMoeLexicon.load(data: SengenMoeController.validatedIndex())
+          print("Sengen MOE lexicon: PASS entries=\(SengenMoeLexicon.entryCount) validate_and_load_ms=\(Date().timeIntervalSince(start) * 1000)")
+          return 0
+        } catch {
+          print("Sengen MOE lexicon: FAIL \(error)")
+          return 1
+        }
+      case "--validate-bundled-lexicon":
+        #if SENGEN_SPLIT_ASSETS
+          do {
+            let pair = try SengenBundledLexicon.validatedPair()
+            let dictionary = FactoryDictionary()
+            try dictionary.connectSplit(language: pair.language, functional: pair.functional)
+            guard dictionary.isComplete else { return 1 }
+            print("Sengen bundled split lexicon: PASS")
+            return 0
+          } catch {
+            print("Sengen bundled split lexicon: FAIL \(error)")
+            return 1
+          }
+        #else
+        guard let path = LXMgr.getCoreDictionaryDBPath() else {
+          print("Sengen: bundled factory dictionary missing")
+          return 1
+        }
+        let result = LXAssembly.LXFacade.validateFactoryTextMapFile(at: path)
+        print("Sengen bundled lexicon: \(result.isValid ? "PASS" : "FAIL") \(result.errorDescription ?? "")")
+        return result.isValid ? 0 : 1
+        #endif
+      case "--dump-prefs-json":
+        return Self.dumpPrefsAsJSON()
+      case "--import-prefs-json":
+        print("vChewing: `--import-prefs-json` needs a file path.")
+        return 1
+      case "--dump-user-dict":
+        LXAssembly.LXFacade.asyncLoadingUserData = false
+        LXMgr.initUserLexicons()
+        LXMgr.loadUserPhraseReplacement()
+        LXMgr.dumpUserDictDataToJSON(print: true, all: false)
+        return 0
+      case "--dump-user-dict-all":
+        LXAssembly.LXFacade.asyncLoadingUserData = false
+        LXMgr.initUserLexicons()
+        LXMgr.loadUserPhraseReplacement()
+        LXMgr.loadUserAssociatesData()
+        LXMgr.dumpUserDictDataToJSON(print: true, all: true)
+        return 0
+      case "--import-kimo":
+        let maybeCount: (totalFound: Int, importedCount: Int)?
+        do {
+          maybeCount = try LXMgr.importYahooKeyKeyUserDictionary()
+        } catch {
+          print(error.localizedDescription)
+          return 1
+        }
+        let countResult: (totalFound: Int, importedCount: Int) = maybeCount ?? (0, 0)
+        let msg = String(
+          format: "i18n:settings.importFromKimoTxt.finishedCount:%@%@".i18n,
+          countResult.totalFound.description,
+          countResult.importedCount.description
+        )
+        print("[Kimo Import] \(msg)")
+        return 0
+      case "install":
+        let exitCode = IMKHelper.registerInputMethod()
+        exit(exitCode)
+      case "uninstall":
+        Uninstaller.printUninstallCLIGuidance()
+        return 1
+      default: return 2
+      }
+    case 2: return Self.handleTwoArgVarArgs(Array(cmdParameters))
+    default: return 2
+    }
+    return nil
+  }
+
+  /// 兩枚引數的 varargs 之處理。自 `handleVarArgs` 析出，以收斂其圈複雜度（SwiftLint 上限 20）。
+  private static func handleTwoArgVarArgs(_ cmdParameters: [String]) -> Int32 {
+    switch cmdParameters.first?.lowercased() {
+    case "uninstall" where cmdParameters.last?.lowercased() == "--all":
+      Uninstaller.printUninstallCLIGuidance()
+      return 1
+    case "--import-kimo":
+      guard let path = cmdParameters.last else {
+        return 1
+      }
+      let url = URL(fileURLWithPath: path)
+      let maybeCount: (totalFound: Int, importedCount: Int)?
+      do {
+        maybeCount = try LXMgr.importYahooKeyKeyUserDictionary(url: url)
+      } catch {
+        print(error.localizedDescription)
+        return 1
+      }
+      let countResult: (totalFound: Int, importedCount: Int) = maybeCount ?? (0, 0)
+      let msg = String(
+        format: "i18n:settings.importFromKimoTxt.finishedCount:%@%@".i18n,
+        countResult.totalFound.description,
+        countResult.importedCount.description
+      )
+      print("[Kimo Import] \(msg)")
+      return 0
+    case "--import-prefs-json":
+      guard let path = cmdParameters.last else { return 1 }
+      return Self.importPrefsFromJSON(atPath: path)
+    case "--import-standalone-factory-lexicon":
+      // Reject old callers without opening, copying or deleting their file.
+      print("川源已退役外部工廠辭典替換；請使用個人詞庫功能。")
+      return 2
+    default: return 2
+    }
+  }
+
+  // MARK: - Preferences JSON Exchange
+
+  /// `--dump-prefs-json`：以**純 JSON** 印出可交換的偏好至標準輸出，故可直接 `> prefs.json`。
+  /// 與 `--dump-prefs`（帶註解的 `defaults write` 腳本）互為人／機兩用的對照，且與設定畫面
+  /// 「開發者分頁」之 JSON 匯出**同一套**（`UserDef.exportAsJSON()`，共用黑名單與值域驗證）。
+  private static func dumpPrefsAsJSON() -> Int32 {
+    guard let data = UserDef.exportAsJSON(),
+          let jsonString = String(data: data, encoding: .utf8) else {
+      print("vChewing: Failed to serialize the preferences into JSON.")
+      return 1
+    }
+    print(jsonString)
+    return 0
+  }
+
+  /// `--import-prefs-json <path>`：自 JSON 檔案匯入偏好設定。沙盒（本 app 帶
+  /// `com.apple.security.app-sandbox`）之下 container 以外的路徑讀不到，故與 `--import-kimo` 同款：
+  /// 先試直接讀，讀不到再以 `NSOpenPanel` 請用戶授權（`files.user-selected.read-write`）。
+  /// - Returns: 全部獲准寫入則回 0；有任何一筆被拒（未知鍵、黑名單鍵、值域不符）則回 1。
+  private static func importPrefsFromJSON(atPath path: String) -> Int32 {
+    let sourceURL = URL(fileURLWithPath: path)
+    guard LXMgr.permitsExternalDataURL(sourceURL) else { return 2 }
+    if let data = try? Data(contentsOf: sourceURL) {
+      return applyPrefsJSON(data)
+    }
+    guard let authorizedURL = requestSandboxAccessToJSONFile(suggested: sourceURL),
+          LXMgr.permitsExternalDataURL(authorizedURL) else { return 1 }
+    let accessing = authorizedURL.startAccessingSecurityScopedResource()
+    defer {
+      if accessing { authorizedURL.stopAccessingSecurityScopedResource() }
+    }
+    guard let data = try? Data(contentsOf: authorizedURL) else {
+      print("vChewing: Failed to read the JSON file at: \(authorizedURL.path)")
+      return 1
+    }
+    return applyPrefsJSON(data)
+  }
+
+  /// 把已讀入的偏好 JSON 套用進 `UserDefaults`，並印出逐筆結果。
+  /// 相容於配置助手之交換格式（根層 `__UserDefMeta` 等保留鍵會被摘除）。
+  /// - Returns: 無任何一筆被拒則回 0，否則回 1。
+  private static func applyPrefsJSON(_ data: Data) -> Int32 {
+    let (_, importResult) = UserDef.importFromExchangeJSON(data)
+    // 與設定畫面之匯入路徑同款收尾（本行程緊接著便 `exit`，故尚需自行把偏好寫回 cfprefsd）。
+    PrefMgr.shared.reconcileAfterExternalPrefsImport()
+    print(
+      String(
+        format: "i18n:DevZone.JSONPrefsExchange.ImportSummary:%d%d".i18n,
+        importResult.successes.count,
+        importResult.failures.count
+      )
+    )
+    importResult.failures.forEach { print("⚠ \($0.key): \($0.reason)") }
+    return importResult.failures.isEmpty ? 0 : 1
+  }
+
+  /// 彈出 `NSOpenPanel` 請用戶授權讀取 JSON 檔（`suggested` 用於預填面板之路徑與檔名）。
+  private static func requestSandboxAccessToJSONFile(suggested: URL) -> URL? {
+    // `NSOpenPanel` 必須在主執行緒。
+    guard Thread.isMainThread else {
+      var result: URL?
+      DispatchQueue.main.sync { result = requestSandboxAccessToJSONFile(suggested: suggested) }
+      return result
+    }
+
+    let app = NSApplication.shared
+    app.setActivationPolicy(.accessory)
+    app.activate(ignoringOtherApps: true)
+
+    let alert = NSAlert()
+    alert.messageText = "需要檔案存取授權"
+    alert.informativeText = """
+    vChewing 需要您授權才能讀取指定的偏好設定 JSON 檔案：
+
+    \(suggested.path)
+
+    點選「授權」後，請在接下來的檔案選取視窗中選擇該檔案。
+    """
+    alert.addButton(withTitle: "授權")
+    alert.addButton(withTitle: "取消")
+    alert.alertStyle = .informational
+    guard alert.runModal() == .alertFirstButtonReturn else {
+      print("vChewing: User cancelled permission request.")
+      return nil
+    }
+
+    let panel = NSOpenPanel()
+    panel.title = "選擇偏好設定 JSON 檔案以授權存取"
+    panel.message = "請選擇先前由 --dump-prefs-json 導出的 .json 檔案。"
+    panel.canChooseFiles = true
+    panel.canChooseDirectories = false
+    panel.allowsMultipleSelection = false
+    panel.canCreateDirectories = false
+    if #available(macOS 11.0, *) {
+      panel.allowedContentTypes = [.json]
+    } else {
+      panel.allowedFileTypes = ["json"]
+    }
+    panel.directoryURL = suggested.deletingLastPathComponent()
+    panel.nameFieldStringValue = suggested.lastPathComponent
+    guard panel.runModal() == .OK, let selectedURL = panel.url else {
+      print("vChewing: User cancelled file selection.")
+      return nil
+    }
+    return selectedURL
+  }
+
+  private static func handleIMKConnection() -> IMKServer? {
+    guard let bundleID = Bundle.main.bundleIdentifier,
+          let kConnectionName = Bundle.main.infoDictionary?["InputMethodConnectionName"] as? String,
+          kConnectionName == bundleID + "_Connection" else { return nil }
+    SessionControllerSputnik.injectPostConstructionHandler()
+    return IMKServer(name: kConnectionName, bundleIdentifier: bundleID)
+  }
+}
