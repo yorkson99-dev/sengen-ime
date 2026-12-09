@@ -4,7 +4,15 @@
 
 主程式及相關元件涉及 MulanPSL-2.0、LGPLv3 等授權，部分相依元件採 MIT、BSD 等條款。詞庫、辭典、語言資料、品牌及圖像另依個別來源與適用條款。本頁不取代任何授權全文，也不將所有資產統一改列單一授權。
 
-## 目前交付狀態
+## 2.2.0 對應來源與授權
+
+[Build 23 對應來源](https://github.com/yorkson99-dev/sengen-ime/tree/v2.2.0/source/2.2.0)含 803 檔及逐檔清冊。[重建與重新連結指南](docs/REBUILD_2.2.0.md)說明如何從同版 Setup 取得經指紋鎖定的 R6 v2 資產。來源包含實際修改的核心、介面、Setup、建置程式及兩份必要詞音准入表。適用元件的授權全文、作者及修改標示隨來源提供。
+
+- 國家教育研究院《TBCL 華語文詞表 2026 修訂版》及《通用詞頻表》定稿 1141208 採 CC BY 4.0。依教研語譯字第 1150002187 號確認。川源執行詞形與詞音對接、去重、頻率轉權重、融合及後續詞音准入與權重校正。衍生索引與權重由川源製作。[國教院下載與署名資訊](https://coct.naer.edu.tw/page.jsp?ID=41) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- 小麥注音詞頻採 MIT，其詞音及 LibTaBE 保留適用作者、MIT 與 BSD 全文。IOME/Xcin 個別歷史權利仍無獨立確認，沿用固定來源的條件准入。[小麥來源](https://mcbopomofo.openvanilla.org/textpool.html) · [MIT](licenses/McBopomofo-MIT.txt) · [LibTaBE BSD](licenses/LibTaBE-COPYING.txt) · [tsi BSD](licenses/LibTaBE-tsi-COPYING.txt)
+- 教育部《國語辭典簡編本》2014_20260929 原件與完整使用聲明隨 App 提供，遵守 CC BY-ND 3.0 TW 及教育部額外聲明。此版 R6 補充索引差集為零。CNS11643 依既有數位發展部資料來源及個別條款保留署名。上游先鋒功能字元與相關聲明保留於實包，整套先鋒詞庫未入包。[成品來源與授權全文](source/2.2.0/docs/third-party/SENGEN-RELEASE-NOTICES.txt)
+
+## 2.0.0 歷史交付狀態
 
 [同版對應原始碼](https://github.com/yorkson99-dev/sengen-ime/tree/v2.0.0/source/2.0.0)提供 782 檔經核對的來源及逐檔清冊。適用授權全文、原作者及修改聲明隨來源提供。
 

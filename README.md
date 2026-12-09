@@ -8,9 +8,9 @@
 
 ## 目前版本
 
-**2.1.0（組建 18）｜公開預發行**
+**2.2.0（組建 23）｜公開預發行**
 
-川源 2.1.0 提供 macOS 雙架構個人安裝。App 與 Setup 採 Ad Hoc 簽章，未經 Apple 公證；內附的系統 PKG 未簽署。可在[發行頁](https://github.com/yorkson99-dev/sengen-ime/releases/tag/v2.1.0)下載並比對 SHA-256。[同版對應原始碼](https://github.com/yorkson99-dev/sengen-ime/tree/v2.1.0/source/2.1.0)附有授權及重建說明。
+本版改善選字記憶、密集候選選取及異讀供詞。請由[發行頁](https://github.com/yorkson99-dev/sengen-ime/releases/tag/v2.2.0)下載雙架構 Setup ZIP，依發行說明核對 SHA-256。[同版對應原始碼](https://github.com/yorkson99-dev/sengen-ime/tree/v2.2.0/source/2.2.0)及[重建指南](docs/REBUILD_2.2.0.md)已備妥。App 與 Setup 採 Ad Hoc 簽章，未經 Apple 公證。內附系統 PKG 未簽署。
 
 ## 核心設計
 

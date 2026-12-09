@@ -1,0 +1,29 @@
+{
+  "schema": "sengen.modules.v1",
+  "modules": {
+    "yukiba": {
+      "version": "1.0.1",
+      "contract": "1"
+    },
+    "chihane": {
+      "version": "1.0.1",
+      "contract": "1"
+    },
+    "personalization": {
+      "version": "1.0.0",
+      "contract": "1"
+    },
+    "functional": {
+      "version": "1.0.0",
+      "contract": "1"
+    },
+    "interface": {
+      "version": "1.0.1",
+      "contract": "1"
+    },
+    "setup": {
+      "version": "1.0.0",
+      "contract": "1"
+    }
+  }
+}

@@ -1,0 +1,101 @@
+// (c) 2022 and onwards The vChewing Project (LGPL v3.0 License or later).
+// ====================
+// This code is released under the SPDX-License-Identifier: `LGPL-3.0-or-later`.
+
+import Foundation
+import TrieKit
+
+// MARK: - FactoryDictionary
+
+/// 原廠辭典、磁帶資料、注音文資料的持有者（P316）。
+///
+/// 這三項在 `LXFacade` 尚為「靜態命名空間」時是行程級全域，於是「換一份辭典」必然是全有全無：
+/// 任何一份 `LXFacade` 實例都無從持有自己的一份，兩個測試套房也不可能真並行。
+/// 本型別把它們收攏成一個可被注入的物件：
+///
+/// - 生產：`FactoryDictionary.shared` 由 `Shared.InputMode.lexicon` 之兩份實例共持
+///   ——同一份 TextMap 只解析一次、反查索引只建一次，行為與記憶體佔用皆與舊制相同。
+/// - 測試：各套房自持一份，於是「連上測試辭典」與「斷開」只影響該套房自己。
+///
+/// 「世代計數器」亦隨之搬家：辭典與磁帶的異動只令**持有該份資料**的實例之查詢快取失效，
+/// 不再因為別處換了一張磁帶而全體作廢。
+public final class FactoryDictionary: @unchecked Sendable {
+  // MARK: Lifecycle
+
+  public init() {}
+
+  // MARK: Public
+
+  /// 預設共享實例（生產環境與舊有靜態 API 之落點）。
+  public static var shared = FactoryDictionary()
+
+  // Publish both resources together; preserve the cache invalidation generation.
+  private var assets: SengenFactoryAssetSnapshot = .combined(nil) {
+    didSet { dictionaryGeneration &+= 1 }
+  }
+
+  public var trie: VanguardTrie.TextMapTrie? {
+    get { assets.trie }
+    set { assets = .combined(newValue) }
+  }
+
+  public var functionalTrie: VanguardTrie.TextMapTrie? { assets.functionalTrie }
+  public var isComplete: Bool { assets.isComplete }
+
+  /// Parse both before publishing either. Content/role fingerprints are
+  /// verified by the asset producer and packaging path, not by this parser.
+  public func connectSplit(language: Data, functional: Data) throws {
+    let languageTrie = try VanguardTrie.TextMapTrie(data: language)
+    let functionalTrie = try VanguardTrie.TextMapTrie(data: functional)
+    installSplit(language: languageTrie, functional: functionalTrie)
+  }
+
+  // Also permits isolated missing-asset contract tests. The product loader
+  // must require a complete verified pair before accepting a release.
+  func installSplit(
+    language: VanguardTrie.TextMapTrie?,
+    functional: VanguardTrie.TextMapTrie?
+  ) {
+    assets = .split(language: language, functional: functional)
+  }
+
+  func trie(for entryType: VanguardTrie.Trie.EntryType) -> VanguardTrie.TextMapTrie? {
+    assets.trie(for: entryType)
+  }
+
+  func tries(for filterType: VanguardTrie.Trie.EntryType) -> [VanguardTrie.TextMapTrie] {
+    assets.tries(for: filterType)
+  }
+
+  var allTries: [VanguardTrie.TextMapTrie] { assets.allTries }
+
+  func reverseLookup(for value: String) -> [String]? {
+    assets.reverseLookup(for: value)
+  }
+
+  // MARK: Internal
+
+  var plainBopomofo = LXAssembly.LXPlainBopomofo()
+
+  /// 原廠辭典世代計數器。
+  private(set) var dictionaryGeneration: Int = 0
+  /// 磁帶資料世代計數器。
+  private(set) var cassetteGeneration: Int = 0
+
+  /// 磁帶資料（唯讀使用；中繼資料由 `LXCassette` 自身提供）。指派即遞增磁帶世代。
+  var cassette = LXAssembly.LXCassette() {
+    didSet {
+      cassetteGeneration &+= 1
+    }
+  }
+
+  /// 磁帶內容就地變更（而非整顆替換）時，由呼叫端明確遞增世代。
+  func bumpCassetteGeneration() {
+    cassetteGeneration &+= 1
+  }
+
+  /// 辭典內容就地變更時，由呼叫端明確遞增世代。
+  func bumpDictionaryGeneration() {
+    dictionaryGeneration &+= 1
+  }
+}
