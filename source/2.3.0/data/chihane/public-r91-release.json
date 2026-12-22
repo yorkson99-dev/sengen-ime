@@ -1,0 +1,19 @@
+{
+  "approved_scope": "PUBLIC_APP_AND_IDENTICAL_SOURCE_PACKAGE",
+  "asset_files": {
+    "ChihaneLanguage.txtMap": "602928c1b3237d988fee3dbae208176fb48de0fe3a879024a7bbe504a975ae6e",
+    "MOE/MOE-Idioms-Use-Statement.pdf": "ce154de2a9fb1eee4a591d2fa0d8cef2437f82e72d21fecdd5098d85d81ac8ad",
+    "MOE/MOE-Use-Statement.pdf": "0bb35da2444915b3b747e57b0b5833698b54dc439edb0e3b2873bef74bb259b6",
+    "MOE/SengenIdiomsManifest.json": "b90f1f0f8083bb80133d2af38dc286b76c316711170d07636a8a660cc3b9f05a",
+    "MOE/SengenLexiconSources.json": "9a272272938e2f72808894076e41ea9dddd02808f11bac7bc3a4af1a855edc5e",
+    "MOE/SengenMOEIndex.tsv": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "MOE/SengenMOEManifest.json": "f43e5816f8bf12a17e84cad1760d6f2f82e66097bcacead72975a62e3f16cead",
+    "MOE/dict_concised_2014_20260929.zip": "5bab99dac44ad7a6ccdcf481e770e8aca05ede7445c4cc25b8199e0e5df64cf2",
+    "SengenFunctional.txtMap": "ea86cd5de0030c27528ad86ce992381633ab40fe13647a9f8cb84d0625c11cbf",
+    "split-receipt.json": "4c5df20ffa9d1526b120e28122c755147e5038e915d21219333532820e424dee"
+  },
+  "asset_set": "t2-split-r91-public",
+  "schema": "sengen.t2.r91-public-approval.v1",
+  "source_archive_sha256": "c464277c93448bb238123191eb1ff06dbd2f2c7b4d235cdfbb7d0abcb685b681",
+  "source_rebuild_receipt_sha256": "65c834567d426d15af6ce89eb7ed29d24038dadf39eaf0dfbfaca19df6fcc9a7"
+}

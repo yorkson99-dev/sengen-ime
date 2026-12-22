@@ -8,7 +8,13 @@ Sengen is a macOS Zhuyin input method for Taiwanese Traditional Chinese, develop
 
 ## Release status
 
-Version 2.2.0 (build 23) is a public prerelease with improvements to selection memory, dense candidate lists, and uncommon readings. Download the universal [Setup ZIP](https://github.com/yorkson99-dev/sengen-ime/releases/tag/v2.2.0) and verify its SHA-256. See the [corresponding source](https://github.com/yorkson99-dev/sengen-ime/tree/v2.2.0/source/2.2.0) and [rebuild guide](docs/REBUILD_2.2.0.md). App and Setup are ad hoc signed and not notarized. The embedded system PKG is unsigned.
+**2.3.0 (Build 72) | Stable release**
+
+Yukiba composes with context and replays keystrokes to restore composition after Backspace. Selection memory supports paired promotion and demotion. Chihane adds 34,703 word–reading pairs. This release also updates candidate validation, in-place composition in standard fields, and composition performance.
+
+Download the universal [Setup ZIP](https://github.com/yorkson99-dev/sengen-ime/releases/tag/v2.3.0), extract it, and choose personal installation. App and Setup are ad hoc signed and have no Apple notarization. The embedded system PKG is unsigned. First activation can take about a second. Check for Updates has a known connection failure, with a fix planned for 2.3.1. Full physical Intel validation remains pending.
+
+[Corresponding source](source/2.3.0/) · [Rebuild and relink guide](docs/REBUILD_2.3.0.md)
 
 ## Features and design
 
@@ -21,7 +27,7 @@ SENGEN is the input method, YUKIBA its semantic engine, and CHIHANE its integrat
 
 ## Installation and feedback
 
-Download the versioned Setup ZIP from the [2.1.0 prerelease](https://github.com/yorkson99-dev/sengen-ime/releases/tag/v2.1.0). The ZIP contains arm64 and x86_64 binaries. Prefer personal installation. No Windows build is available.
+Download the versioned Setup ZIP from the [2.3.0](https://github.com/yorkson99-dev/sengen-ime/releases/tag/v2.3.0). The ZIP contains arm64 and x86_64 binaries. Prefer personal installation. No Windows build is available.
 
 Use [Issues](https://github.com/yorkson99-dev/sengen-ime/issues) for ordinary feedback, following the [reporting guide](CONTRIBUTING.md). For sensitive reports, see [SECURITY.md](SECURITY.md).
 

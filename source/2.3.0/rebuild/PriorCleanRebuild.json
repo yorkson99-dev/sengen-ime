@@ -1,0 +1,10 @@
+{
+  "schema": "sengen.t2.r91-public-clean-rebuild.v1",
+  "status": "REBUILT_FIXED_PAIR",
+  "archive_sha256": "d7c0b03f3a444a45e69ee1f3127b5b1ca59fe417e28414a3c60b36588ee3e7e9",
+  "external_build_inputs": 0,
+  "outputs": {
+    "R91-rebuilt.txtMap": "602928c1b3237d988fee3dbae208176fb48de0fe3a879024a7bbe504a975ae6e",
+    "rebuilt-functional/SengenFunctional.txtMap": "ea86cd5de0030c27528ad86ce992381633ab40fe13647a9f8cb84d0625c11cbf"
+  }
+}
