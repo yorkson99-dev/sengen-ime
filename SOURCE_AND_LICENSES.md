@@ -4,6 +4,12 @@
 
 主程式及相關元件涉及 MulanPSL-2.0、LGPLv3 等授權，部分相依元件採 MIT、BSD 等條款。詞庫、辭典、語言資料、品牌及圖像另依個別來源與適用條款。本頁不取代任何授權全文，也不將所有資產統一改列單一授權。
 
+## 2.3.1 對應來源與授權
+
+[Build 79 對應來源與逐檔清冊](source/2.3.1/) · [重建與 LGPL 重新連結](docs/REBUILD_2.3.1.md) · [完整第三方聲明](source/2.3.1/docs/third-party/SENGEN-RELEASE-NOTICES.txt)
+
+本版沿用 2.3.0 已發行的 R91 語言與功能資產及對應來源，指紋與適用授權不變。更新服務及操作介面、初始化實作的對應原始碼隨本版提供。Mozc 為鍵序重播設計參考，未直接引用其原始碼，已加入 App 開源致謝；既有授權全文維持不變。
+
 ## 2.3.0 對應來源與授權
 
 [Build 72 來源與逐檔清冊](source/2.3.0/) · [重建與 LGPL 重新連結](docs/REBUILD_2.3.0.md) · [完整第三方聲明](source/2.3.0/docs/third-party/SENGEN-RELEASE-NOTICES.txt)

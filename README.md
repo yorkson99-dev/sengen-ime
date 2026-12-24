@@ -8,20 +8,20 @@
 
 ## 目前版本
 
-**2.3.0（Build 72）｜正式發行**
+**2.3.1（Build 79）｜正式發行**
 
 適用於 Apple 晶片與 Intel Mac。
 
-- 雪牙依上下文組字，鍵序重播支援退格後恢復組字。選字記憶支援配對升權與降權。
-- 千羽新增 34,703 組詞音，更新候選字形與詞音檢查，改善一般輸入欄位的原位組字。
-- 本版調整組字與候選處理的效能。首次啟用可能約一秒。「檢查更新」有已知連線失敗，預計於 2.3.1 修正。Intel 實機完整驗收尚未完成。
+- 修復軟體更新檢查，經使用者同意才連線查詢 GitHub，仍由使用者自行下載。
+- 鍵序重播的觸發鍵可搭配數字及英文混輸；改善常用標點及提示文字大小設定。
+- 更新「關於」、模組架構圖及開源致謝，縮短首次啟用的等待時間。首次冷啟動仍可能約一秒，Intel 實機完整驗收尚未完成。
 
-下載並解壓縮 [SengenSetup-2.3.0.zip](https://github.com/yorkson99-dev/sengen-ime/releases/tag/v2.3.0)，開啟 Setup 後選擇個人安裝。App 與 Setup 採 Ad Hoc 簽章，未經 Apple 公證。內附系統 PKG 未簽署。
+下載並解壓縮 [SengenSetup-2.3.1.zip](https://github.com/yorkson99-dev/sengen-ime/releases/tag/v2.3.1)，開啟 Setup 後選擇個人安裝。App 與 Setup 採 Ad Hoc 簽章，未經 Apple 公證。內附系統 PKG 未簽署。
 
-- Setup ZIP SHA-256 `1ee7dc2d89e66c2fc14be510cdf90cec46d85de70719b4a9bd27a038800fd360`
-- [對應來源](https://github.com/yorkson99-dev/sengen-ime/tree/v2.3.0/source/2.3.0)
-- [重建與重新連結](https://github.com/yorkson99-dev/sengen-ime/blob/v2.3.0/docs/REBUILD_2.3.0.md)
-- [來源與授權](https://github.com/yorkson99-dev/sengen-ime/blob/v2.3.0/SOURCE_AND_LICENSES.md)
+- Setup ZIP SHA-256 `0ccc7a7ddec4f767b9b70b77fc065a0cd9c826d35ac7d86263c1ab8aeca02295`
+- [對應來源](https://github.com/yorkson99-dev/sengen-ime/tree/v2.3.1/source/2.3.1)
+- [重建與重新連結](https://github.com/yorkson99-dev/sengen-ime/blob/v2.3.1/docs/REBUILD_2.3.1.md)
+- [來源與授權](SOURCE_AND_LICENSES.md)
 
 ## 核心設計
 
@@ -49,7 +49,7 @@
 
 ## 安裝與回饋
 
-從 [2.3.0](https://github.com/yorkson99-dev/sengen-ime/releases/tag/v2.3.0)取得 Setup ZIP。先核對檔案指紋並選擇個人安裝。macOS 可能阻擋未公證軟體。Windows 尚無可安裝版本。
+從 [2.3.0](https://github.com/yorkson99-dev/sengen-ime/releases/tag/v2.3.1)取得 Setup ZIP。先核對檔案指紋並選擇個人安裝。macOS 可能阻擋未公證軟體。Windows 尚無可安裝版本。
 
 一般問題請依[回報指南](CONTRIBUTING.md)提交 [Issues](https://github.com/yorkson99-dev/sengen-ime/issues)。安全或隱私問題請先參閱[安全回報](SECURITY.md)。
 

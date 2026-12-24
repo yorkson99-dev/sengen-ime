@@ -1,0 +1,90 @@
+{
+  "version": "2.3.1",
+  "build": 79,
+  "approved_at": "2026-12-24T08:25:33+08:00",
+  "scope": "Maintainer-approved 2.3.1 patch; Build 78 accepted with cold-start reservation; Build 79 stage-free public packaging, same fixed R91 assets.",
+  "setup_sha256": "0ccc7a7ddec4f767b9b70b77fc065a0cd9c826d35ac7d86263c1ab8aeca02295",
+  "setup_bytes": 55792182,
+  "executable_sha256": "d76159636a4e008bedc1c27b89307562500b349703328f376e828d9409393384",
+  "rebuild_validation_inputs": {
+    "PriorCleanRebuild.json": {
+      "sha256": "337c2afb89791dbc55caa79b4a45b0e674edfa6564015eccd3b999e2416aa9bc",
+      "bytes": 439
+    },
+    "PriorCorrespondingSource.zip": {
+      "sha256": "d7c0b03f3a444a45e69ee1f3127b5b1ca59fe417e28414a3c60b36588ee3e7e9",
+      "bytes": 4233488
+    },
+    "CleanRebuild.json": {
+      "sha256": "65c834567d426d15af6ce89eb7ed29d24038dadf39eaf0dfbfaca19df6fcc9a7",
+      "bytes": 866
+    },
+    "Sengen-R91-CorrespondingSource.zip": {
+      "sha256": "c464277c93448bb238123191eb1ff06dbd2f2c7b4d235cdfbb7d0abcb685b681",
+      "bytes": 4233725
+    }
+  },
+  "assets": {
+    "t2-split-r91-public/ChihaneLanguage.txtMap": {
+      "source": "SengenPayload.zip",
+      "member": "Sengen.app/Contents/Resources/SengenMacOS_SengenMacOS.bundle/Contents/Resources/ChihaneLanguage.txtMap",
+      "sha256": "602928c1b3237d988fee3dbae208176fb48de0fe3a879024a7bbe504a975ae6e"
+    },
+    "t2-split-r91-public/MOE/MOE-Idioms-Use-Statement.pdf": {
+      "source": "SengenPayload.zip",
+      "member": "Sengen.app/Contents/Resources/SengenMacOS_SengenMacOS.bundle/Contents/Resources/MOE-Idioms-Use-Statement.pdf",
+      "sha256": "ce154de2a9fb1eee4a591d2fa0d8cef2437f82e72d21fecdd5098d85d81ac8ad"
+    },
+    "t2-split-r91-public/MOE/MOE-Use-Statement.pdf": {
+      "source": "SengenPayload.zip",
+      "member": "Sengen.app/Contents/Resources/SengenMacOS_SengenMacOS.bundle/Contents/Resources/MOE-Use-Statement.pdf",
+      "sha256": "0bb35da2444915b3b747e57b0b5833698b54dc439edb0e3b2873bef74bb259b6"
+    },
+    "t2-split-r91-public/MOE/SengenIdiomsManifest.json": {
+      "source": "SengenPayload.zip",
+      "member": "Sengen.app/Contents/Resources/SengenMacOS_SengenMacOS.bundle/Contents/Resources/SengenIdiomsManifest.json",
+      "sha256": "b90f1f0f8083bb80133d2af38dc286b76c316711170d07636a8a660cc3b9f05a"
+    },
+    "t2-split-r91-public/MOE/SengenLexiconSources.json": {
+      "source": "SengenPayload.zip",
+      "member": "Sengen.app/Contents/Resources/SengenMacOS_SengenMacOS.bundle/Contents/Resources/SengenLexiconSources.json",
+      "sha256": "9a272272938e2f72808894076e41ea9dddd02808f11bac7bc3a4af1a855edc5e"
+    },
+    "t2-split-r91-public/MOE/SengenMOEIndex.tsv": {
+      "source": "SengenPayload.zip",
+      "member": "Sengen.app/Contents/Resources/SengenMacOS_SengenMacOS.bundle/Contents/Resources/SengenMOEIndex.tsv",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "t2-split-r91-public/MOE/SengenMOEManifest.json": {
+      "source": "SengenPayload.zip",
+      "member": "Sengen.app/Contents/Resources/SengenMacOS_SengenMacOS.bundle/Contents/Resources/SengenMOEManifest.json",
+      "sha256": "f43e5816f8bf12a17e84cad1760d6f2f82e66097bcacead72975a62e3f16cead"
+    },
+    "t2-split-r91-public/MOE/dict_concised_2014_20260929.zip": {
+      "source": "SengenPayload.zip",
+      "member": "Sengen.app/Contents/Resources/SengenMacOS_SengenMacOS.bundle/Contents/Resources/dict_concised_2014_20260929.zip",
+      "sha256": "5bab99dac44ad7a6ccdcf481e770e8aca05ede7445c4cc25b8199e0e5df64cf2"
+    },
+    "t2-split-r91-public/SengenFunctional.txtMap": {
+      "source": "SengenPayload.zip",
+      "member": "Sengen.app/Contents/Resources/SengenMacOS_SengenMacOS.bundle/Contents/Resources/SengenFunctional.txtMap",
+      "sha256": "ea86cd5de0030c27528ad86ce992381633ab40fe13647a9f8cb84d0625c11cbf"
+    },
+    "t2-split-r91-public/common-exclusion-pairs.tsv": {
+      "source": "Sengen-R91-CorrespondingSource.zip",
+      "member": "policies/common-exclusion-pairs.tsv",
+      "sha256": "384ab0c064a2d4b4e6de3201f4494da142423b3921bb3b6ad611c42279695497"
+    },
+    "t2-split-r91-public/reading-admission.tsv": {
+      "source": "Sengen-R91-CorrespondingSource.zip",
+      "member": "policies/reading-admission.tsv",
+      "sha256": "db5104c186440b86a7faa6c33ee83b7a6db50311225d43cf5d790465abd00671"
+    },
+    "t2-split-r91-public/split-receipt.json": {
+      "source": "SengenPayload.zip",
+      "member": "Sengen.app/Contents/Resources/SengenMacOS_SengenMacOS.bundle/Contents/Resources/split-receipt.json",
+      "sha256": "4c5df20ffa9d1526b120e28122c755147e5038e915d21219333532820e424dee"
+    }
+  },
+  "verified": "R91 language and functional asset rebuild byte-identical; complete public product recompilation not performed"
+}
