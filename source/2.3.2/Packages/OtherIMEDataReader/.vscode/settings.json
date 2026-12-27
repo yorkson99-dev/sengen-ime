@@ -1,0 +1,18 @@
+{
+  "makefile.configureOnOpen": false,
+
+  "files.exclude": {
+    "Build": true,
+    ".build": true,
+    ".swiftpm": true,
+    "**/.build": true,
+    "**/.swiftpm": true
+  },
+  "search.exclude": {
+    "Build": true,
+    ".build": true,
+    ".swiftpm": true,
+    "**/.build": true,
+    "**/.swiftpm": true
+  }
+}

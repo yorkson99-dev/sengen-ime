@@ -1,0 +1,18 @@
+{
+  "archive_sha256": "c464277c93448bb238123191eb1ff06dbd2f2c7b4d235cdfbb7d0abcb685b681",
+  "changed_members": [
+    "PUBLIC-SOURCE.json",
+    "notices/SENGEN-RELEASE-NOTICES.txt"
+  ],
+  "notice_sha256": "0537e0dc247788712a500a83f4374b663965d66be9d70131282a964561675b69",
+  "outputs": {
+    "R91-rebuilt.txtMap": "602928c1b3237d988fee3dbae208176fb48de0fe3a879024a7bbe504a975ae6e",
+    "rebuilt-functional/SengenFunctional.txtMap": "ea86cd5de0030c27528ad86ce992381633ab40fe13647a9f8cb84d0625c11cbf"
+  },
+  "previous_archive_sha256": "d7c0b03f3a444a45e69ee1f3127b5b1ca59fe417e28414a3c60b36588ee3e7e9",
+  "previous_receipt_sha256": "337c2afb89791dbc55caa79b4a45b0e674edfa6564015eccd3b999e2416aa9bc",
+  "publication_authorized": false,
+  "schema": "sengen.t2.r91-notice-only-equivalence.v1",
+  "status": "REBUILD_INPUTS_BYTE_IDENTICAL",
+  "unchanged_member_count": 40
+}

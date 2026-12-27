@@ -4,6 +4,12 @@
 
 主程式及相關元件涉及 MulanPSL-2.0、LGPLv3 等授權，部分相依元件採 MIT、BSD 等條款。詞庫、辭典、語言資料、品牌及圖像另依個別來源與適用條款。本頁不取代任何授權全文，也不將所有資產統一改列單一授權。
 
+## 2.3.2 對應來源與授權
+
+[Build 96 對應來源與逐檔清冊](source/2.3.2/) · [重建與 LGPL 重新連結](docs/REBUILD_2.3.2.md) · [完整第三方聲明](source/2.3.2/docs/third-party/SENGEN-RELEASE-NOTICES.txt)
+
+本版只更新介面與正式版號。2.3.1 的雪牙、千羽 R91、個人化與功能字元資產，以及其對應來源、署名和適用授權均維持原狀。既有 R91 對應來源與驗證檔逐位元相同，相關聲明保留於同版來源及 App 實包；未增加開發中的語料或模型。
+
 ## 2.3.1 對應來源與授權
 
 [Build 79 對應來源與逐檔清冊](source/2.3.1/) · [重建與 LGPL 重新連結](docs/REBUILD_2.3.1.md) · [完整第三方聲明](source/2.3.1/docs/third-party/SENGEN-RELEASE-NOTICES.txt)

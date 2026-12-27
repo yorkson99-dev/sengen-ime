@@ -1,10 +1,10 @@
 # 川源輸入法｜快速入門
 
-**2.3.1 正式版（組建 79）**可由[版本頁](https://github.com/yorkson99-dev/sengen-ime/releases/tag/v2.3.1)下載。偏好設定的「關於 → 模組架構」可查看實際模組狀態。
+**2.3.2 正式版（組建 96）**可由[版本頁](https://github.com/yorkson99-dev/sengen-ime/releases/tag/v2.3.2)下載。偏好設定的「關於 → 模組架構」可查看實際模組狀態；點選雪牙、千羽卡片可直接開啟各自的技術說明。快捷鍵說明依實際選定的觸發鍵更新。
 
 ## 安裝
 
-從 [v2.3.1 發行頁](https://github.com/yorkson99-dev/sengen-ime/releases/tag/v2.3.1)取得固定 Setup ZIP，先核對 SHA-256。優先選擇僅為目前使用者安裝。個人安裝完成後可選「開啟設定」或「稍後設定」。全使用者安裝由原生 Installer 接手，內附系統 PKG 未簽署。
+從 [v2.3.2 發行頁](https://github.com/yorkson99-dev/sengen-ime/releases/tag/v2.3.2)取得固定 Setup ZIP，先核對 SHA-256。優先選擇僅為目前使用者安裝。個人安裝完成後可選「開啟設定」或「稍後設定」。全使用者安裝由原生 Installer 接手，內附系統 PKG 未簽署。
 
 App 與 Setup 採 Ad Hoc 簽章，未經 Apple 公證。macOS 可能阻擋未公證軟體；確認來源與指紋後，僅在系統政策允許時依 [Apple 官方說明](https://support.apple.com/zh-tw/102445) 個別允許開啟，保留 Gatekeeper 與 SIP。
 

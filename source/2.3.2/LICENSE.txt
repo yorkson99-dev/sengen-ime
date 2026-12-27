@@ -1,0 +1,173 @@
+川源輸入法｜MulanPSL-2.0 與上游授權正文
+
+本檔集中原上游繁體中文閱讀譯文、英文正文及簡體中文正文，以下原文完整保留，非重新授權。依第 6 條，英文與簡體中文具有同等法律效力，歧異時以簡體中文為準；繁體中文僅供閱讀。個別元件依原授權，並非全庫統一為 MulanPSL-2.0。詳 docs/third-party/SENGEN-RELEASE-NOTICES.txt（成品 ThirdPartyNotices/SENGEN-RELEASE-NOTICES.txt）及元件 LICENSE。
+
+===== 繁體中文閱讀譯文（非正文） =====
+
+補記：1) 唯音輸入法的核心引擎模組群（含護摩組字引擎 Homa；詳見各模組同捆的 LICENSE）使用 LGPLv3 授權，但對於 Swift 專案中的靜態鏈接之情形有額外准許。2) 本倉庫其餘內容、連同先鋒語料庫的資料建置程式，均以木蘭寬鬆授權條款第 2 版（MulanPSL-2.0）釋出。
+
+vChewing macOS: MulanPSL-2.0 License 木蘭寬鬆授權條款 第2版
+
+© 2021 and onwards The vChewing Project.
+唯音 macOS 程式研發：Shiki Suen。
+前代研發協力者 (v1.x)：Isaac Xen 與 Hiraku Wang。
+唯音詞庫維護：Shiki Suen。
+
+木蘭寬鬆授權條款 第 2 版
+
+2020 年 1 月 http://license.coscl.org.cn/MulanPSL2
+
+台端對「本軟體」之重製、使用、修改及散布，均應受木蘭寬鬆授權條款第 2 版（下稱「本授權條款」）下列條款之拘束：
+
+第 0 條（定義）
+本授權條款中之用語，定義如下：
+一、「本軟體」：指由「貢獻」所構成，並依本授權條款授權之程式及其相關說明文件之集合。
+二、「貢獻」：指任一「貢獻者」依本授權條款授權，受著作權法保護之著作。
+三、「貢獻者」：指將受著作權法保護之著作依本授權條款授權之自然人或「法人實體」。
+四、「法人實體」：指提出貢獻之機構及其「關係實體」。
+五、「關係實體」：指對本授權條款下之行為人而言，控制該機構、受該機構控制或與該機構受共同控制之機構。前述控制，指直接或間接持有受控者或共同受控者百分之五十以上之表決權、資金或其他有價證券。
+
+第 1 條（著作權授權）
+各「貢獻者」依本授權條款，授予台端永久、全球、無償、非專屬且不可撤銷之著作權授權，台端得重製、使用、修改及散布其「貢獻」，不問修改與否。
+
+第 2 條（專利權授權）
+各「貢獻者」依本授權條款，授予台端永久、全球、無償、非專屬且不可撤銷（依本條規定終止者除外）之專利權授權，得製造、委託製造、使用、要約販賣、販賣、輸入或以其他方式移轉其「貢獻」。
+前項專利權授權，僅限於「貢獻者」現有或將來擁有或控制，因其「貢獻」單獨存在、或其「貢獻」與授權時之「本軟體」結合而必然侵害之專利請求項，不包括對「貢獻」之修改或包含「貢獻」之其他結合。
+若台端或台端之「關係實體」直接或間接就「本軟體」或其中之「貢獻」，對任何人提起專利侵權訴訟（含反訴或交叉訴訟）或其他專利維權行動，主張其侵害專利權者，本授權條款授予台端關於「本軟體」之專利權授權，自台端提起訴訟或發起維權行動之日起失其效力。
+
+第 3 條（商標授權之排除）
+本授權條款不授予「貢獻者」之商品名稱、商標、服務標章或產品名稱之商標授權。但台端為履行第 4 條規定之標示義務所必要者，不在此限。
+
+第 4 條（散布之限制）
+台端得於任何媒介中，將「本軟體」以原始碼或可執行碼型態重新散布，不問修改與否。但台端應向接收者提供本授權條款之副本，並完整保留「本軟體」中之著作權、商標、專利及免責聲明。
+
+第 5 條（免責聲明與責任限制）
+「本軟體」及其「貢獻」均按「現狀」提供，不負任何明示或默示之擔保責任。
+在任何情況下，「貢獻者」或著作權人對於任何人因使用「本軟體」或其中之「貢獻」所生之任何直接或間接損害，不問其起因或依據何種法律主張，縱事前獲知該損害發生之可能性，均不負賠償責任。
+
+第 6 條（語言）
+本授權條款以簡體中文及英文雙語作成，簡體中文及英文版本具有同等法律效力。簡體中文與英文版本如有任何牴觸或不一致者，以簡體中文本為準。
+
+條款結束
+
+$ 在該專案內也用到了下述第三方:
+
+- Note that Hotenka Chinese Converter is rewritten by Shiki Suen (using Swift) from Nick Chen's Objective-C library "NCChineseConverter" (MIT License).
+
+===== English authoritative text (original upstream file) =====
+
+NOTE: 1) The core engine modules of the vChewing input method (including the Homa Compositor; see the LICENSE file shipped with each module) use LGPLv3 license with exceptions for static linking in Swift projects. 2) The rest of this repository, together with the data compiler of the Vanguard Corpus, is licensed under MulanPSL-2.0.
+
+vChewing macOS: MulanPSL-2.0 License
+
+© 2021 and onwards The vChewing Project.
+vChewing macOS Development: Shiki Suen.
+Previous development reinforcers (v1.x): Isaac Xen and Hiraku Wang.
+vChewing Phrase Database Maintained by Shiki Suen.
+
+Mulan Permissive Software License，Version 2 (Mulan PSL v2)
+
+January 2020 http://license.coscl.org.cn/MulanPSL2
+
+Your reproduction, use, modification and distribution of the Software shall be subject to Mulan PSL v2 (this License) with the following terms and conditions:
+
+0. Definition
+
+Software means the program and related documents which are licensed under this License and comprise all Contribution(s).
+
+Contribution means the copyrightable work licensed by a particular Contributor under this License.
+
+Contributor means the Individual or Legal Entity who licenses its copyrightable work under this License.
+
+Legal Entity means the entity making a Contribution and all its Affiliates.
+
+Affiliates means entities that control, are controlled by, or are under common control with the acting entity under this License, ‘control’ means direct or indirect ownership of at least fifty percent (50%) of the voting power, capital or other securities of controlled or commonly controlled entity.
+
+1. Grant of Copyright License
+
+Subject to the terms and conditions of this License, each Contributor hereby grants to you a perpetual, worldwide, royalty-free, non-exclusive, irrevocable copyright license to reproduce, use, modify, or distribute its Contribution, with modification or not.
+
+2. Grant of Patent License
+
+Subject to the terms and conditions of this License, each Contributor hereby grants to you a perpetual, worldwide, royalty-free, non-exclusive, irrevocable (except for revocation under this Section) patent license to make, have made, use, offer for sale, sell, import or otherwise transfer its Contribution, where such patent license is only limited to the patent claims owned or controlled by such Contributor now or in future which will be necessarily infringed by its Contribution alone, or by combination of the Contribution with the Software to which the Contribution was contributed. The patent license shall not apply to any modification of the Contribution, and any other combination which includes the Contribution. If you or your Affiliates directly or indirectly institute patent litigation (including a cross claim or counterclaim in a litigation) or other patent enforcement activities against any individual or entity by alleging that the Software or any Contribution in it infringes patents, then any patent license granted to you under this License for the Software shall terminate as of the date such litigation or activity is filed or taken.
+
+3. No Trademark License
+
+No trademark license is granted to use the trade names, trademarks, service marks, or product names of Contributor, except as required to fulfill notice requirements in section 4.
+
+4. Distribution Restriction
+
+You may distribute the Software in any medium with or without modification, whether in source or executable forms, provided that you provide recipients with a copy of this License and retain copyright, patent, trademark and disclaimer statements in the Software.
+
+5. Disclaimer of Warranty and Limitation of Liability
+
+THE SOFTWARE AND CONTRIBUTION IN IT ARE PROVIDED WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED. IN NO EVENT SHALL ANY CONTRIBUTOR OR COPYRIGHT HOLDER BE LIABLE TO YOU FOR ANY DAMAGES, INCLUDING, BUT NOT LIMITED TO ANY DIRECT, OR INDIRECT, SPECIAL OR CONSEQUENTIAL DAMAGES ARISING FROM YOUR USE OR INABILITY TO USE THE SOFTWARE OR THE CONTRIBUTION IN IT, NO MATTER HOW IT’S CAUSED OR BASED ON WHICH LEGAL THEORY, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+6. Language
+
+THIS LICENSE IS WRITTEN IN BOTH CHINESE AND ENGLISH, AND THE CHINESE VERSION AND ENGLISH VERSION SHALL HAVE THE SAME LEGAL EFFECT. IN THE CASE OF DIVERGENCE BETWEEN THE CHINESE AND ENGLISH VERSIONS, THE CHINESE VERSION SHALL PREVAIL.
+
+END OF THE TERMS AND CONDITIONS
+
+$ Some 3rd-Party Modules Used:
+
+- Note that Hotenka Chinese Converter is rewritten by Shiki Suen (using Swift) from Nick Chen's Objective-C library "NCChineseConverter" (MIT License).
+
+===== 簡體中文正文（原始授權文字） =====
+
+补记：1) 唯音输入法的核心引擎模组群（含护摩组字引擎 Homa；详见各模组同捆的 LICENSE）使用 LGPLv3 授权，但对于 Swift 专案中的静态链接之情形有额外准许。2) 本仓库其余内容、连同先锋语料库的资料建置程式，均以木兰宽松授权条款第 2 版（MulanPSL-2.0）释出。
+
+vChewing macOS: MulanPSL-2.0 License 木兰宽松授权条款 第2版
+
+© 2021 and onwards The vChewing Project.
+唯音 macOS 程式研发：Shiki Suen。
+前代研发协力者 (v1.x)：Isaac Xen 与 Hiraku Wang。
+唯音词库维护：Shiki Suen。
+
+木兰宽松许可证， 第2版
+
+2020年1月 http://license.coscl.org.cn/MulanPSL2
+
+您对“软件”的复制、使用、修改及分发受木兰宽松许可证，第2版（“本许可证”）的如下条款的约束：
+
+0.   定义
+
+“软件” 是指由“贡献”构成的许可在“本许可证”下的程序和相关文档的集合。
+
+“贡献” 是指由任一“贡献者”许可在“本许可证”下的受版权法保护的作品。
+
+“贡献者” 是指将受版权法保护的作品许可在“本许可证”下的自然人或“法人实体”。
+
+“法人实体” 是指提交贡献的机构及其“关联实体”。
+
+“关联实体” 是指，对“本许可证”下的行为方而言，控制、受控制或与其共同受控制的机构，此处的控制是指有受控方或共同受控方至少50%直接或间接的投票权、资金或其他有价证券。
+
+1.   授予版权许可
+
+每个“贡献者”根据“本许可证”授予您永久性的、全球性的、免费的、非独占的、不可撤销的版权许可，您可以复制、使用、修改、分发其“贡献”，不论修改与否。
+
+2.   授予专利许可
+
+每个“贡献者”根据“本许可证”授予您永久性的、全球性的、免费的、非独占的、不可撤销的（根据本条规定撤销除外）专利许可，供您制造、委托制造、使用、许诺销售、销售、进口其“贡献”或以其他方式转移其“贡献”。前述专利许可仅限于“贡献者”现在或将来拥有或控制的其“贡献”本身或其“贡献”与许可“贡献”时的“软件”结合而将必然会侵犯的专利权利要求，不包括对“贡献”的修改或包含“贡献”的其他结合。如果您或您的“关联实体”直接或间接地，就“软件”或其中的“贡献”对任何人发起专利侵权诉讼（包括反诉或交叉诉讼）或其他专利维权行动，指控其侵犯专利权，则“本许可证”授予您对“软件”的专利许可自您提起诉讼或发起维权行动之日终止。
+
+3.   无商标许可
+
+“本许可证”不提供对“贡献者”的商品名称、商标、服务标志或产品名称的商标许可，但您为满足第4条规定的声明义务而必须使用除外。
+
+4.   分发限制
+
+您可以在任何媒介中将“软件”以源程序形式或可执行形式重新分发，不论修改与否，但您必须向接收者提供“本许可证”的副本，并保留“软件”中的版权、商标、专利及免责声明。
+
+5.   免责声明与责任限制
+
+“软件”及其中的“贡献”在提供时不带任何明示或默示的担保。在任何情况下，“贡献者”或版权所有者不对任何人因使用“软件”或其中的“贡献”而引发的任何直接或间接损失承担责任，不论因何种原因导致或者基于何种法律理论，即使其曾被建议有此种损失的可能性。
+
+6.   语言
+
+“本许可证”以中英文双语表述，中英文版本具有同等法律效力。如果中英文版本存在任何冲突不一致，以中文版为准。
+
+条款结束
+
+$ 在本专案内也用到了下述第三方模组:
+
+- Note that Hotenka Chinese Converter is rewritten by Shiki Suen (using Swift) from Nick Chen's Objective-C library "NCChineseConverter" (MIT License).
